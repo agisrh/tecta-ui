@@ -3,11 +3,11 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:tecta_ui/tecta_ui.dart';
 
 void main() {
-  group('TectaAlert Widget Tests', () {
+  group('TcAlert Widget Tests', () {
     testWidgets('renders message correctly', (WidgetTester tester) async {
       await tester.pumpWidget(
         const MaterialApp(
-          home: Scaffold(body: TectaAlert(message: 'Alert message content')),
+          home: Scaffold(body: TcAlert(message: 'Alert message content')),
         ),
       );
 
@@ -18,7 +18,7 @@ void main() {
       await tester.pumpWidget(
         const MaterialApp(
           home: Scaffold(
-            body: TectaAlert(title: 'Alert Title', message: 'Alert message content'),
+            body: TcAlert(title: 'Alert Title', message: 'Alert message content'),
           ),
         ),
       );
@@ -32,7 +32,7 @@ void main() {
       await tester.pumpWidget(
         MaterialApp(
           home: Scaffold(
-            body: TectaAlert(message: 'Alert with close', onClose: () => closed = true),
+            body: TcAlert(message: 'Alert with close', onClose: () => closed = true),
           ),
         ),
       );
@@ -48,8 +48,8 @@ void main() {
       await tester.pumpWidget(
         const MaterialApp(
           home: Scaffold(
-            body: TectaAlert(
-              variant: TectaAlertVariant.banner,
+            body: TcAlert(
+              variant: TcAlertVariant.banner,
               title: 'Banner Title',
               message: 'Banner message content',
             ),
@@ -62,14 +62,14 @@ void main() {
     });
   });
 
-  group('TectaAccordion Widget Tests', () {
+  group('TcAccordion Widget Tests', () {
     testWidgets('renders collapsed accordion header and expands on tap', (
       WidgetTester tester,
     ) async {
       await tester.pumpWidget(
         const MaterialApp(
           home: Scaffold(
-            body: TectaAccordion(
+            body: TcAccordion(
               title: 'Accordion Title',
               child: Text('Accordion Expanded Content'),
             ),
@@ -89,11 +89,11 @@ void main() {
     });
   });
 
-  group('TectaAvatar Widget Tests', () {
+  group('TcAvatar Widget Tests', () {
     testWidgets('renders initials text fallback in uppercase', (WidgetTester tester) async {
       await tester.pumpWidget(
         const MaterialApp(
-          home: Scaffold(body: TectaAvatar(text: 'jd')),
+          home: Scaffold(body: TcAvatar(text: 'jd')),
         ),
       );
 
@@ -103,7 +103,7 @@ void main() {
     testWidgets('renders icon correctly', (WidgetTester tester) async {
       await tester.pumpWidget(
         const MaterialApp(
-          home: Scaffold(body: TectaAvatar(icon: Icon(Icons.star))),
+          home: Scaffold(body: TcAvatar(icon: Icon(Icons.star))),
         ),
       );
 
@@ -114,7 +114,7 @@ void main() {
       await tester.pumpWidget(
         MaterialApp(
           home: Scaffold(
-            body: TectaAvatar(text: 'A', badge: TectaAvatarBadge.online()),
+            body: TcAvatar(text: 'A', badge: TcAvatarBadge.online()),
           ),
         ),
       );
@@ -123,16 +123,16 @@ void main() {
     });
   });
 
-  group('TectaAvatarGroup Widget Tests', () {
+  group('TcAvatarGroup Widget Tests', () {
     testWidgets('renders all children when length is under max limit', (WidgetTester tester) async {
       await tester.pumpWidget(
         const MaterialApp(
           home: Scaffold(
-            body: TectaAvatarGroup(
+            body: TcAvatarGroup(
               children: [
-                TectaAvatar(text: 'A'),
-                TectaAvatar(text: 'B'),
-                TectaAvatar(text: 'C'),
+                TcAvatar(text: 'A'),
+                TcAvatar(text: 'B'),
+                TcAvatar(text: 'C'),
               ],
             ),
           ),
@@ -151,13 +151,13 @@ void main() {
       await tester.pumpWidget(
         const MaterialApp(
           home: Scaffold(
-            body: TectaAvatarGroup(
+            body: TcAvatarGroup(
               max: 2,
               children: [
-                TectaAvatar(text: 'A'),
-                TectaAvatar(text: 'B'),
-                TectaAvatar(text: 'C'),
-                TectaAvatar(text: 'D'),
+                TcAvatar(text: 'A'),
+                TcAvatar(text: 'B'),
+                TcAvatar(text: 'C'),
+                TcAvatar(text: 'D'),
               ],
             ),
           ),
@@ -172,13 +172,13 @@ void main() {
     });
   });
 
-  group('TectaBadge Widget Tests', () {
+  group('TcBadge Widget Tests', () {
     testWidgets('renders badge standard variant with count and caps at max', (
       WidgetTester tester,
     ) async {
       await tester.pumpWidget(
         const MaterialApp(
-          home: Scaffold(body: TectaBadge(count: 10, max: 9, child: Icon(Icons.mail))),
+          home: Scaffold(body: TcBadge(count: 10, max: 9, child: Icon(Icons.mail))),
         ),
       );
 
@@ -191,7 +191,7 @@ void main() {
       await tester.pumpWidget(
         const MaterialApp(
           home: Scaffold(
-            body: TectaBadge(label: 'NEW', child: Icon(Icons.mail)),
+            body: TcBadge(label: 'NEW', child: Icon(Icons.mail)),
           ),
         ),
       );
@@ -203,7 +203,7 @@ void main() {
       await tester.pumpWidget(
         const MaterialApp(
           home: Scaffold(
-            body: TectaBadge(variant: TectaBadgeVariant.dot, count: 5, child: Icon(Icons.mail)),
+            body: TcBadge(variant: TcBadgeVariant.dot, count: 5, child: Icon(Icons.mail)),
           ),
         ),
       );
@@ -216,7 +216,7 @@ void main() {
     testWidgets('hides badge when count is 0 and showZero is false', (WidgetTester tester) async {
       await tester.pumpWidget(
         const MaterialApp(
-          home: Scaffold(body: TectaBadge(count: 0, showZero: false, child: Icon(Icons.mail))),
+          home: Scaffold(body: TcBadge(count: 0, showZero: false, child: Icon(Icons.mail))),
         ),
       );
 
@@ -226,7 +226,7 @@ void main() {
     testWidgets('shows badge when count is 0 and showZero is true', (WidgetTester tester) async {
       await tester.pumpWidget(
         const MaterialApp(
-          home: Scaffold(body: TectaBadge(count: 0, showZero: true, child: Icon(Icons.mail))),
+          home: Scaffold(body: TcBadge(count: 0, showZero: true, child: Icon(Icons.mail))),
         ),
       );
 
@@ -235,13 +235,13 @@ void main() {
     });
   });
 
-  group('TectaButton Widget Tests', () {
+  group('TcButton Widget Tests', () {
     testWidgets('renders label and triggers onPressed', (WidgetTester tester) async {
       bool pressed = false;
       await tester.pumpWidget(
         MaterialApp(
           home: Scaffold(
-            body: TectaButton(label: 'Test Button', onPressed: () => pressed = true),
+            body: TcButton(label: 'Test Button', onPressed: () => pressed = true),
           ),
         ),
       );
@@ -259,7 +259,7 @@ void main() {
       await tester.pumpWidget(
         MaterialApp(
           home: Scaffold(
-            body: TectaButton(
+            body: TcButton(
               label: 'Test Button',
               loading: true,
               onPressed: () => pressed = true,
@@ -275,13 +275,13 @@ void main() {
     });
   });
 
-  group('TectaIconButton Widget Tests', () {
+  group('TcIconButton Widget Tests', () {
     testWidgets('renders icon and triggers onPressed', (WidgetTester tester) async {
       bool pressed = false;
       await tester.pumpWidget(
         MaterialApp(
           home: Scaffold(
-            body: TectaIconButton(icon: const Icon(Icons.add), onPressed: () => pressed = true),
+            body: TcIconButton(icon: const Icon(Icons.add), onPressed: () => pressed = true),
           ),
         ),
       );
@@ -293,13 +293,13 @@ void main() {
     });
   });
 
-  group('TectaFab Widget Tests', () {
+  group('TcFab Widget Tests', () {
     testWidgets('renders circular FAB correctly', (WidgetTester tester) async {
       bool pressed = false;
       await tester.pumpWidget(
         MaterialApp(
           home: Scaffold(
-            body: TectaFab(icon: const Icon(Icons.add), onPressed: () => pressed = true),
+            body: TcFab(icon: const Icon(Icons.add), onPressed: () => pressed = true),
           ),
         ),
       );
@@ -314,7 +314,7 @@ void main() {
       await tester.pumpWidget(
         const MaterialApp(
           home: Scaffold(
-            body: TectaFab(icon: Icon(Icons.add), label: 'Add Item', onPressed: null),
+            body: TcFab(icon: Icon(Icons.add), label: 'Add Item', onPressed: null),
           ),
         ),
       );
@@ -329,8 +329,8 @@ void main() {
           home: Scaffold(
             body: Column(
               children: [
-                TectaFab(icon: Icon(Icons.add), variant: TectaButtonVariant.outlined),
-                TectaFab(icon: Icon(Icons.add), variant: TectaButtonVariant.soft),
+                TcFab(icon: Icon(Icons.add), variant: TcButtonVariant.outlined),
+                TcFab(icon: Icon(Icons.add), variant: TcButtonVariant.soft),
               ],
             ),
           ),
@@ -341,7 +341,7 @@ void main() {
     });
   });
 
-  group('TectaCheckbox Widget Tests', () {
+  group('TcCheckbox Widget Tests', () {
     testWidgets('renders unchecked state and handles tap to toggle', (WidgetTester tester) async {
       bool? checked = false;
       await tester.pumpWidget(
@@ -349,7 +349,7 @@ void main() {
           home: Scaffold(
             body: StatefulBuilder(
               builder: (context, setState) {
-                return TectaCheckbox(
+                return TcCheckbox(
                   value: checked,
                   onChanged: (val) {
                     setState(() {
@@ -367,7 +367,7 @@ void main() {
       expect(find.byIcon(Icons.check), findsNothing);
 
       // Tap to toggle
-      await tester.tap(find.byType(TectaCheckbox));
+      await tester.tap(find.byType(TcCheckbox));
       await tester.pumpAndSettle();
 
       expect(checked, true);
@@ -376,7 +376,7 @@ void main() {
 
     testWidgets('renders checked state correctly', (WidgetTester tester) async {
       await tester.pumpWidget(
-        const MaterialApp(home: Scaffold(body: TectaCheckbox(value: true, onChanged: null))),
+        const MaterialApp(home: Scaffold(body: TcCheckbox(value: true, onChanged: null))),
       );
 
       expect(find.byIcon(Icons.check), findsOneWidget);
@@ -384,7 +384,7 @@ void main() {
 
     testWidgets('renders indeterminate state correctly', (WidgetTester tester) async {
       await tester.pumpWidget(
-        const MaterialApp(home: Scaffold(body: TectaCheckbox(value: null, onChanged: null))),
+        const MaterialApp(home: Scaffold(body: TcCheckbox(value: null, onChanged: null))),
       );
 
       expect(find.byIcon(Icons.remove), findsOneWidget);
@@ -397,7 +397,7 @@ void main() {
           home: Scaffold(
             body: StatefulBuilder(
               builder: (context, setState) {
-                return TectaCheckbox(
+                return TcCheckbox(
                   value: checked,
                   label: 'My Label',
                   onChanged: (val) {
@@ -426,7 +426,7 @@ void main() {
       await tester.pumpWidget(
         MaterialApp(
           home: Scaffold(
-            body: TectaCheckbox(value: false, onChanged: null, label: 'Disabled Label'),
+            body: TcCheckbox(value: false, onChanged: null, label: 'Disabled Label'),
           ),
         ),
       );
@@ -438,7 +438,7 @@ void main() {
     });
   });
 
-  group('TectaChip Widget Tests', () {
+  group('TcChip Widget Tests', () {
     testWidgets('renders label and supports leading and trailing delete icons', (
       WidgetTester tester,
     ) async {
@@ -446,7 +446,7 @@ void main() {
       await tester.pumpWidget(
         MaterialApp(
           home: Scaffold(
-            body: TectaChip(
+            body: TcChip(
               label: 'Test Chip',
               icon: const Icon(Icons.mood),
               onDelete: () => deleted = true,
@@ -469,7 +469,7 @@ void main() {
       await tester.pumpWidget(
         MaterialApp(
           home: Scaffold(
-            body: TectaChip(label: 'Tappable Chip', onTap: () => tapped = true),
+            body: TcChip(label: 'Tappable Chip', onTap: () => tapped = true),
           ),
         ),
       );
@@ -487,7 +487,7 @@ void main() {
       await tester.pumpWidget(
         MaterialApp(
           home: Scaffold(
-            body: TectaChip(
+            body: TcChip(
               label: 'Disabled Chip',
               isEnabled: false,
               onTap: () => tapped = true,
@@ -510,7 +510,7 @@ void main() {
     });
   });
 
-  group('TectaRadio Widget Tests', () {
+  group('TcRadio Widget Tests', () {
     testWidgets('renders selection state and triggers onChanged when clicked', (
       WidgetTester tester,
     ) async {
@@ -518,7 +518,7 @@ void main() {
       await tester.pumpWidget(
         MaterialApp(
           home: Scaffold(
-            body: TectaRadio<String>(
+            body: TcRadio<String>(
               value: 'B',
               groupValue: selectedVal,
               onChanged: (val) => selectedVal = val,
@@ -527,7 +527,7 @@ void main() {
         ),
       );
 
-      await tester.tap(find.byType(TectaRadio<String>));
+      await tester.tap(find.byType(TcRadio<String>));
       await tester.pump();
       expect(selectedVal, 'B');
     });
@@ -539,7 +539,7 @@ void main() {
       await tester.pumpWidget(
         MaterialApp(
           home: Scaffold(
-            body: TectaRadio<String>(
+            body: TcRadio<String>(
               value: 'B',
               groupValue: selectedVal,
               label: 'Radio B',
@@ -560,7 +560,7 @@ void main() {
       await tester.pumpWidget(
         MaterialApp(
           home: Scaffold(
-            body: TectaRadio<String>(
+            body: TcRadio<String>(
               value: 'B',
               groupValue: selectedVal,
               label: 'Radio B',
@@ -576,7 +576,7 @@ void main() {
     });
   });
 
-  group('TectaSwitch Widget Tests', () {
+  group('TcSwitch Widget Tests', () {
     testWidgets('renders selection state and triggers onChanged when clicked', (
       WidgetTester tester,
     ) async {
@@ -584,12 +584,12 @@ void main() {
       await tester.pumpWidget(
         MaterialApp(
           home: Scaffold(
-            body: TectaSwitch(value: active, onChanged: (val) => active = val),
+            body: TcSwitch(value: active, onChanged: (val) => active = val),
           ),
         ),
       );
 
-      await tester.tap(find.byType(TectaSwitch));
+      await tester.tap(find.byType(TcSwitch));
       await tester.pump();
       expect(active, true);
     });
@@ -601,7 +601,7 @@ void main() {
       await tester.pumpWidget(
         MaterialApp(
           home: Scaffold(
-            body: TectaSwitch(
+            body: TcSwitch(
               value: active,
               label: 'Toggle Me',
               onChanged: (val) => active = val,
@@ -621,7 +621,7 @@ void main() {
       await tester.pumpWidget(
         MaterialApp(
           home: Scaffold(
-            body: TectaSwitch(value: active, label: 'Toggle Me', onChanged: null),
+            body: TcSwitch(value: active, label: 'Toggle Me', onChanged: null),
           ),
         ),
       );
@@ -632,14 +632,14 @@ void main() {
     });
   });
 
-  group('TectaTextField Widget Tests', () {
+  group('TcTextField Widget Tests', () {
     testWidgets('renders standard input field and enters text', (WidgetTester tester) async {
       final controller = TextEditingController();
       String text = '';
       await tester.pumpWidget(
         MaterialApp(
           home: Scaffold(
-            body: TectaTextField(controller: controller, onChanged: (val) => text = val),
+            body: TcTextField(controller: controller, onChanged: (val) => text = val),
           ),
         ),
       );
@@ -656,8 +656,8 @@ void main() {
           home: Scaffold(
             body: Column(
               children: [
-                TectaTextField(label: 'Email Label', helperText: 'Enter valid email'),
-                TectaTextField(errorText: 'Invalid email address'),
+                TcTextField(label: 'Email Label', helperText: 'Enter valid email'),
+                TcTextField(errorText: 'Invalid email address'),
               ],
             ),
           ),
@@ -676,7 +676,7 @@ void main() {
       await tester.pumpWidget(
         MaterialApp(
           home: Scaffold(
-            body: TectaTextField<String>(
+            body: TcTextField<String>(
               selectedValue: selected,
               onSelectChanged: (val) => selected = val,
               items: const [
@@ -701,7 +701,7 @@ void main() {
 
     testWidgets('supports multiline inputs', (WidgetTester tester) async {
       await tester.pumpWidget(
-        const MaterialApp(home: Scaffold(body: TectaTextField(maxLines: 5))),
+        const MaterialApp(home: Scaffold(body: TcTextField(maxLines: 5))),
       );
 
       final textField = tester.widget<TextField>(find.byType(TextField));
@@ -709,12 +709,12 @@ void main() {
     });
   });
 
-  group('TectaSnackbar Widget Tests', () {
+  group('TcSnackbar Widget Tests', () {
     testWidgets('renders message and title correctly', (WidgetTester tester) async {
       await tester.pumpWidget(
         const MaterialApp(
           home: Scaffold(
-            body: TectaSnackbar(title: 'Test Title', message: 'Test Message content'),
+            body: TcSnackbar(title: 'Test Title', message: 'Test Message content'),
           ),
         ),
       );
@@ -730,7 +730,7 @@ void main() {
       await tester.pumpWidget(
         MaterialApp(
           home: Scaffold(
-            body: TectaSnackbar(message: 'Dismiss me', onClose: () => closed = true),
+            body: TcSnackbar(message: 'Dismiss me', onClose: () => closed = true),
           ),
         ),
       );
@@ -748,9 +748,9 @@ void main() {
       await tester.pumpWidget(
         MaterialApp(
           home: Scaffold(
-            body: TectaSnackbar(
+            body: TcSnackbar(
               message: 'Check out action',
-              variant: TectaSnackbarVariant.success,
+              variant: TcSnackbarVariant.success,
               action: TextButton(onPressed: () => actionTapped = true, child: const Text('Undo')),
             ),
           ),
@@ -768,15 +768,15 @@ void main() {
     });
   });
 
-  group('TectaLabel Widget Tests', () {
+  group('TcLabel Widget Tests', () {
     testWidgets('renders text and supports start/end icons', (WidgetTester tester) async {
       await tester.pumpWidget(
         const MaterialApp(
           home: Scaffold(
-            body: TectaLabel(
+            body: TcLabel(
               text: 'Active',
-              variant: TectaLabelVariant.filled,
-              color: TectaColors.successMain,
+              variant: TcLabelVariant.filled,
+              color: TcColors.successMain,
               startIcon: Icon(Icons.star),
               endIcon: Icon(Icons.arrow_forward),
             ),
@@ -795,10 +795,10 @@ void main() {
           home: Scaffold(
             body: Column(
               children: [
-                TectaLabel(text: 'Filled', variant: TectaLabelVariant.filled),
-                TectaLabel(text: 'Outlined', variant: TectaLabelVariant.outlined),
-                TectaLabel(text: 'Soft', variant: TectaLabelVariant.soft),
-                TectaLabel(text: 'Inverted', variant: TectaLabelVariant.inverted),
+                TcLabel(text: 'Filled', variant: TcLabelVariant.filled),
+                TcLabel(text: 'Outlined', variant: TcLabelVariant.outlined),
+                TcLabel(text: 'Soft', variant: TcLabelVariant.soft),
+                TcLabel(text: 'Inverted', variant: TcLabelVariant.inverted),
               ],
             ),
           ),
@@ -812,13 +812,13 @@ void main() {
     });
   });
 
-  group('TectaUpload Widget Tests', () {
-    testWidgets('TectaUploadBox renders title and triggers onTap', (WidgetTester tester) async {
+  group('TcUpload Widget Tests', () {
+    testWidgets('TcUploadBox renders title and triggers onTap', (WidgetTester tester) async {
       bool tapped = false;
       await tester.pumpWidget(
         MaterialApp(
           home: Scaffold(
-            body: TectaUploadBox(
+            body: TcUploadBox(
               title: 'Upload File Header',
               subtitle: 'Drag here or browse.',
               onTap: () => tapped = true,
@@ -830,20 +830,20 @@ void main() {
       expect(find.text('Upload File Header'), findsOneWidget);
       expect(find.textContaining('browse', findRichText: true), findsOneWidget);
 
-      await tester.tap(find.byType(TectaUploadBox));
+      await tester.tap(find.byType(TcUploadBox));
       await tester.pump();
 
       expect(tapped, true);
     });
 
-    testWidgets('TectaUploadAvatar renders empty upload state and triggers onTap', (
+    testWidgets('TcUploadAvatar renders empty upload state and triggers onTap', (
       WidgetTester tester,
     ) async {
       bool tapped = false;
       await tester.pumpWidget(
         MaterialApp(
           home: Scaffold(
-            body: TectaUploadAvatar(onTap: () => tapped = true, guidelines: 'Test constraints'),
+            body: TcUploadAvatar(onTap: () => tapped = true, guidelines: 'Test constraints'),
           ),
         ),
       );
@@ -859,7 +859,7 @@ void main() {
     });
   });
 
-  group('TectaDialog Widget Tests', () {
+  group('TcDialog Widget Tests', () {
     testWidgets('renders dialog title, content, actions, and close button', (WidgetTester tester) async {
       bool closed = false;
       bool okTapped = false;
@@ -867,7 +867,7 @@ void main() {
       await tester.pumpWidget(
         MaterialApp(
           home: Scaffold(
-            body: TectaDialog(
+            body: TcDialog(
               title: 'Confirm Operation',
               content: const Text('Are you sure you want to proceed?'),
               onClose: () => closed = true,
@@ -897,7 +897,7 @@ void main() {
       expect(closed, true);
     });
 
-    testWidgets('launches dialog via showTectaDialog helper', (WidgetTester tester) async {
+    testWidgets('launches dialog via showTcDialog helper', (WidgetTester tester) async {
       await tester.pumpWidget(
         MaterialApp(
           home: Scaffold(
@@ -905,9 +905,9 @@ void main() {
               builder: (context) {
                 return ElevatedButton(
                   onPressed: () {
-                    showTectaDialog(
+                    showTcDialog(
                       context,
-                      child: const TectaDialog(
+                      child: const TcDialog(
                         title: 'Launched Modal',
                         content: Text('Dialog content text'),
                       ),
@@ -930,12 +930,12 @@ void main() {
     });
   });
 
-  group('TectaBottomSheet Widget Tests', () {
+  group('TcBottomSheet Widget Tests', () {
     testWidgets('renders bottom sheet title and content', (WidgetTester tester) async {
       await tester.pumpWidget(
         MaterialApp(
           home: Scaffold(
-            body: TectaBottomSheet(
+            body: TcBottomSheet(
               title: 'Options Panel',
               content: const Text('Sheet body text content'),
             ),
@@ -954,7 +954,7 @@ void main() {
       await tester.pumpWidget(
         MaterialApp(
           home: Scaffold(
-            body: TectaBottomSheet(
+            body: TcBottomSheet(
               title: 'Header actions',
               actions: [
                 TextButton(
@@ -974,7 +974,7 @@ void main() {
       expect(actionTapped, true);
     });
 
-    testWidgets('launches bottom sheet via showTectaBottomSheet helper', (WidgetTester tester) async {
+    testWidgets('launches bottom sheet via showTcBottomSheet helper', (WidgetTester tester) async {
       await tester.pumpWidget(
         MaterialApp(
           home: Scaffold(
@@ -982,9 +982,9 @@ void main() {
               builder: (context) {
                 return ElevatedButton(
                   onPressed: () {
-                    showTectaBottomSheet(
+                    showTcBottomSheet(
                       context,
-                      child: const TectaBottomSheet(
+                      child: const TcBottomSheet(
                         title: 'Modal Sheet Title',
                         content: Text('Body Text'),
                       ),
@@ -1014,10 +1014,10 @@ void main() {
               builder: (context) {
                 return ElevatedButton(
                   onPressed: () {
-                    showTectaBottomSheet(
+                    showTcBottomSheet(
                       context,
                       isScrollControlled: true,
-                      child: const TectaBottomSheet(
+                      child: const TcBottomSheet(
                         title: 'Scroll Controlled',
                         content: Text('Draggable content body'),
                       ),
@@ -1038,13 +1038,13 @@ void main() {
     });
   });
 
-  group('TectaCard Widget Tests', () {
+  group('TcCard Widget Tests', () {
     testWidgets('renders header, content, and triggers onTap', (WidgetTester tester) async {
       bool tapped = false;
       await tester.pumpWidget(
         MaterialApp(
           home: Scaffold(
-            body: TectaCard(
+            body: TcCard(
               onTap: () => tapped = true,
               header: const Text('Header Area'),
               content: const Text('Body Content'),
@@ -1062,13 +1062,13 @@ void main() {
     });
   });
 
-  group('TectaTooltip Widget Tests', () {
+  group('TcTooltip Widget Tests', () {
     testWidgets('shows tooltip on long-press interaction', (WidgetTester tester) async {
       await tester.pumpWidget(
         const MaterialApp(
           home: Scaffold(
             body: Center(
-              child: TectaTooltip(
+              child: TcTooltip(
                 message: 'Hover Tip Note',
                 child: Text('Hover Target'),
               ),
@@ -1098,7 +1098,7 @@ void main() {
         const MaterialApp(
           home: Scaffold(
             body: Center(
-              child: TectaTooltip(
+              child: TcTooltip(
                 message: 'Tap Tip Note',
                 triggerOnTap: true,
                 child: Text('Tap Target'),
@@ -1126,13 +1126,13 @@ void main() {
     });
   });
 
-  group('TectaRating Widget Tests', () {
+  group('TcRating Widget Tests', () {
     testWidgets('renders stars and triggers onRatingChanged on click', (WidgetTester tester) async {
       double selectedRating = 0.0;
       await tester.pumpWidget(
         MaterialApp(
           home: Scaffold(
-            body: TectaRating(
+            body: TcRating(
               rating: 3.0,
               onRatingChanged: (val) => selectedRating = val,
             ),
@@ -1151,18 +1151,18 @@ void main() {
     });
   });
 
-  group('TectaTimeline Widget Tests', () {
+  group('TcTimeline Widget Tests', () {
     testWidgets('renders list timeline items with connector lines', (WidgetTester tester) async {
       await tester.pumpWidget(
         const MaterialApp(
           home: Scaffold(
-            body: TectaTimeline(
+            body: TcTimeline(
               children: [
-                TectaTimelineItem(
+                TcTimelineItem(
                   title: 'Step One',
                   subtitle: 'Initial task start',
                 ),
-                TectaTimelineItem(
+                TcTimelineItem(
                   title: 'Step Two',
                   subtitle: 'Task finalized',
                 ),
@@ -1179,13 +1179,13 @@ void main() {
     });
   });
 
-  group('TectaSlider Widget Tests', () {
+  group('TcSlider Widget Tests', () {
     testWidgets('renders slider value and handles drag change', (WidgetTester tester) async {
       double value = 0.5;
       await tester.pumpWidget(
         MaterialApp(
           home: Scaffold(
-            body: TectaSlider(
+            body: TcSlider(
               value: value,
               onChanged: (val) => value = val,
             ),
@@ -1203,17 +1203,17 @@ void main() {
     });
   });
 
-  group('TectaTabs Widget Tests', () {
+  group('TcTabs Widget Tests', () {
     testWidgets('renders all tab labels and triggers callback on tap', (WidgetTester tester) async {
       int selected = 0;
       await tester.pumpWidget(
         MaterialApp(
           home: Scaffold(
-            body: TectaTabs(
+            body: TcTabs(
               selectedIndex: selected,
               tabs: const [
-                TectaTab(label: 'Tab 1', badge: '5'),
-                TectaTab(label: 'Tab 2'),
+                TcTab(label: 'Tab 1', badge: '5'),
+                TcTab(label: 'Tab 2'),
               ],
               onTabChanged: (val) => selected = val,
             ),
@@ -1232,12 +1232,12 @@ void main() {
     });
   });
 
-  group('TectaSkeleton Widget Tests', () {
+  group('TcSkeleton Widget Tests', () {
     testWidgets('renders skeleton layout correctly', (WidgetTester tester) async {
       await tester.pumpWidget(
         const MaterialApp(
           home: Scaffold(
-            body: TectaSkeleton(
+            body: TcSkeleton(
               width: 50,
               height: 50,
               shape: BoxShape.circle,
@@ -1246,17 +1246,17 @@ void main() {
         ),
       );
 
-      expect(find.byType(TectaSkeleton), findsOneWidget);
+      expect(find.byType(TcSkeleton), findsOneWidget);
     });
   });
 
-  group('TectaEmptyState Widget Tests', () {
+  group('TcEmptyState Widget Tests', () {
     testWidgets('renders title, description and triggers action button tap', (WidgetTester tester) async {
       bool actionTapped = false;
       await tester.pumpWidget(
         MaterialApp(
           home: Scaffold(
-            body: TectaEmptyState(
+            body: TcEmptyState(
               title: 'No Data',
               description: 'Please reload the page',
               action: TextButton(
@@ -1278,23 +1278,23 @@ void main() {
     });
   });
 
-  group('TectaProgress Widget Tests', () {
+  group('TcProgress Widget Tests', () {
     testWidgets('renders linear and circular progress indicators', (WidgetTester tester) async {
       await tester.pumpWidget(
         const MaterialApp(
           home: Scaffold(
             body: Column(
               children: [
-                TectaLinearProgress(value: 0.5),
-                TectaCircularProgress(value: 0.5),
+                TcLinearProgress(value: 0.5),
+                TcCircularProgress(value: 0.5),
               ],
             ),
           ),
         ),
       );
 
-      expect(find.byType(TectaLinearProgress), findsOneWidget);
-      expect(find.byType(TectaCircularProgress), findsOneWidget);
+      expect(find.byType(TcLinearProgress), findsOneWidget);
+      expect(find.byType(TcCircularProgress), findsOneWidget);
     });
 
     testWidgets('renders linear and circular progress with multi-color cycling list', (WidgetTester tester) async {
@@ -1303,10 +1303,10 @@ void main() {
           home: Scaffold(
             body: Column(
               children: [
-                TectaLinearProgress(
+                TcLinearProgress(
                   colors: [Colors.red, Colors.blue, Colors.green],
                 ),
-                TectaCircularProgress(
+                TcCircularProgress(
                   colors: [Colors.red, Colors.blue, Colors.green],
                 ),
               ],
@@ -1315,29 +1315,29 @@ void main() {
         ),
       );
 
-      expect(find.byType(TectaLinearProgress), findsOneWidget);
-      expect(find.byType(TectaCircularProgress), findsOneWidget);
+      expect(find.byType(TcLinearProgress), findsOneWidget);
+      expect(find.byType(TcCircularProgress), findsOneWidget);
     });
   });
 
-  group('TectaDivider Widget Tests', () {
+  group('TcDivider Widget Tests', () {
     testWidgets('renders horizontal divider correctly', (WidgetTester tester) async {
       await tester.pumpWidget(
         const MaterialApp(
           home: Scaffold(
-            body: TectaDivider(),
+            body: TcDivider(),
           ),
         ),
       );
 
-      expect(find.byType(TectaDivider), findsOneWidget);
+      expect(find.byType(TcDivider), findsOneWidget);
     });
 
     testWidgets('renders label inside divider correctly', (WidgetTester tester) async {
       await tester.pumpWidget(
         const MaterialApp(
           home: Scaffold(
-            body: TectaDivider(
+            body: TcDivider(
               label: Text('SEPARATOR'),
             ),
           ),
@@ -1353,9 +1353,9 @@ void main() {
           home: Scaffold(
             body: SizedBox(
               height: 100,
-              child: TectaDivider(
+              child: TcDivider(
                 orientation: Axis.vertical,
-                style: TectaDividerStyle.dashed,
+                style: TcDividerStyle.dashed,
                 color: Colors.red,
               ),
             ),
@@ -1363,48 +1363,48 @@ void main() {
         ),
       );
 
-      expect(find.byType(TectaDivider), findsOneWidget);
+      expect(find.byType(TcDivider), findsOneWidget);
     });
   });
 
-  group('TectaCalendar Widget Tests', () {
+  group('TcCalendar Widget Tests', () {
     testWidgets('renders inline calendar successfully', (WidgetTester tester) async {
       await tester.pumpWidget(
         MaterialApp(
           home: Scaffold(
-            body: TectaCalendar(
+            body: TcCalendar(
               selectedDate: DateTime(2026, 7, 22),
             ),
           ),
         ),
       );
 
-      expect(find.byType(TectaCalendar), findsOneWidget);
+      expect(find.byType(TcCalendar), findsOneWidget);
       expect(find.text('July 2026'), findsOneWidget);
       expect(find.text('22'), findsOneWidget);
     });
 
     testWidgets('renders calendar event indicators including dots and plus sign', (WidgetTester tester) async {
       final events = [
-        TectaCalendarEvent(
+        TcCalendarEvent(
           id: '1',
           title: 'Event 1',
           color: Colors.red,
           date: DateTime(2026, 7, 10),
         ),
-        TectaCalendarEvent(
+        TcCalendarEvent(
           id: '2',
           title: 'Event 2',
           color: Colors.blue,
           date: DateTime(2026, 7, 10),
         ),
-        TectaCalendarEvent(
+        TcCalendarEvent(
           id: '3',
           title: 'Event 3',
           color: Colors.green,
           date: DateTime(2026, 7, 10),
         ),
-        TectaCalendarEvent(
+        TcCalendarEvent(
           id: '4',
           title: 'Event 4',
           color: Colors.yellow,
@@ -1415,7 +1415,7 @@ void main() {
       await tester.pumpWidget(
         MaterialApp(
           home: Scaffold(
-            body: TectaCalendar(
+            body: TcCalendar(
               selectedDate: DateTime(2026, 7, 22),
               events: events,
             ),
@@ -1424,7 +1424,7 @@ void main() {
       );
 
       // Verify that calendar renders
-      expect(find.byType(TectaCalendar), findsOneWidget);
+      expect(find.byType(TcCalendar), findsOneWidget);
       // Verify '+' text is rendered on July 10, 2026 because there are 4 events
       expect(find.text('+'), findsOneWidget);
     });
@@ -1433,7 +1433,7 @@ void main() {
       await tester.pumpWidget(
         MaterialApp(
           home: Scaffold(
-            body: TectaCalendar(
+            body: TcCalendar(
               selectedDate: DateTime(2026, 7, 22),
               weekendHeaderTextStyle: const TextStyle(color: Colors.purple),
               weekendDayTextStyle: const TextStyle(color: Colors.deepOrange),
@@ -1442,17 +1442,17 @@ void main() {
         ),
       );
 
-      expect(find.byType(TectaCalendar), findsOneWidget);
+      expect(find.byType(TcCalendar), findsOneWidget);
     });
   });
 
-  group('TectaMonthYearPicker Widget Tests', () {
+  group('TcMonthYearPicker Widget Tests', () {
     testWidgets('renders month picker and handles selection', (WidgetTester tester) async {
       int? selectedMonth;
       await tester.pumpWidget(
         MaterialApp(
           home: Scaffold(
-            body: TectaMonthPicker(
+            body: TcMonthPicker(
               selectedMonth: 5,
               onMonthSelected: (month) => selectedMonth = month,
             ),
@@ -1471,7 +1471,7 @@ void main() {
       await tester.pumpWidget(
         MaterialApp(
           home: Scaffold(
-            body: TectaYearPicker(
+            body: TcYearPicker(
               selectedYear: 2026,
               onYearSelected: (year) => selectedYear = year,
             ),
@@ -1486,12 +1486,12 @@ void main() {
     });
   });
 
-  group('TectaTimePicker Widget Tests', () {
+  group('TcTimePicker Widget Tests', () {
     testWidgets('renders time picker wheels', (WidgetTester tester) async {
       await tester.pumpWidget(
         MaterialApp(
           home: Scaffold(
-            body: TectaTimePicker(
+            body: TcTimePicker(
               initialTime: const TimeOfDay(hour: 10, minute: 30),
               onTimeChanged: (time) {},
             ),
@@ -1499,7 +1499,7 @@ void main() {
         ),
       );
 
-      expect(find.byType(TectaTimePicker), findsOneWidget);
+      expect(find.byType(TcTimePicker), findsOneWidget);
     });
 
     testWidgets('renders dial-style clock face and responds to tap input', (WidgetTester tester) async {
@@ -1507,16 +1507,16 @@ void main() {
       await tester.pumpWidget(
         MaterialApp(
           home: Scaffold(
-            body: TectaTimePicker(
+            body: TcTimePicker(
               initialTime: const TimeOfDay(hour: 10, minute: 30),
-              style: TectaTimePickerStyle.dial,
+              style: TcTimePickerStyle.dial,
               onTimeChanged: (time) => changedTime = time,
             ),
           ),
         ),
       );
 
-      expect(find.byType(TectaTimePicker), findsOneWidget);
+      expect(find.byType(TcTimePicker), findsOneWidget);
       expect(find.text('10'), findsOneWidget);
       expect(find.text('30'), findsOneWidget);
 
@@ -1525,7 +1525,7 @@ void main() {
       await tester.pump();
 
       final center = tester.getCenter(find.descendant(
-        of: find.byType(TectaTimePicker),
+        of: find.byType(TcTimePicker),
         matching: find.byType(CustomPaint),
       ).first);
       await tester.tapAt(Offset(center.dx + 60, center.dy));
@@ -1535,18 +1535,18 @@ void main() {
     });
   });
 
-  group('TectaSegmentedControl Widget Tests', () {
+  group('TcSegmentedControl Widget Tests', () {
     testWidgets('renders all options and handles value change on tap', (WidgetTester tester) async {
       int selected = 0;
       final options = const [
-        TectaSegmentedOption(label: 'Left'),
-        TectaSegmentedOption(label: 'Right'),
+        TcSegmentedOption(label: 'Left'),
+        TcSegmentedOption(label: 'Right'),
       ];
 
       await tester.pumpWidget(
         MaterialApp(
           home: Scaffold(
-            body: TectaSegmentedControl(
+            body: TcSegmentedControl(
               options: options,
               selectedIndex: selected,
               onValueChanged: (val) => selected = val,
@@ -1567,14 +1567,14 @@ void main() {
     testWidgets('does not trigger onValueChanged when disabled', (WidgetTester tester) async {
       int selected = 0;
       final options = const [
-        TectaSegmentedOption(label: 'Left'),
-        TectaSegmentedOption(label: 'Right'),
+        TcSegmentedOption(label: 'Left'),
+        TcSegmentedOption(label: 'Right'),
       ];
 
       await tester.pumpWidget(
         MaterialApp(
           home: Scaffold(
-            body: TectaSegmentedControl(
+            body: TcSegmentedControl(
               options: options,
               selectedIndex: selected,
               isEnabled: false,
@@ -1591,18 +1591,18 @@ void main() {
     });
   });
 
-  group('TectaDropdownMenu Widget Tests', () {
+  group('TcDropdownMenu Widget Tests', () {
     testWidgets('renders child trigger and shows menu items on tap', (WidgetTester tester) async {
       int? selectedIndex;
       final items = const [
-        TectaDropdownItem(label: 'Action 1'),
-        TectaDropdownItem(label: 'Action 2'),
+        TcDropdownItem(label: 'Action 1'),
+        TcDropdownItem(label: 'Action 2'),
       ];
 
       await tester.pumpWidget(
         MaterialApp(
           home: Scaffold(
-            body: TectaDropdownMenu(
+            body: TcDropdownMenu(
               items: items,
               onItemSelected: (index) => selectedIndex = index,
               child: const Text('TRIGGER'),

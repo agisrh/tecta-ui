@@ -17,7 +17,7 @@ class LabelPlaygroundDocs extends StatelessWidget {
         children: [
           _buildRow('Property', 'Type', 'Description', isHeader: true),
           _buildRow('text', 'String', 'The status label message text'),
-          _buildRow('variant', 'TectaLabelVariant', 'Layout variants: filled, outlined, soft (default), inverted'),
+          _buildRow('variant', 'TcLabelVariant', 'Layout variants: filled, outlined, soft (default), inverted'),
           _buildRow('color', 'Color', 'Accent theme color (defaults to primaryMain)'),
         ],
       ),

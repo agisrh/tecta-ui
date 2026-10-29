@@ -1,1 +1,11 @@
-include: package:flutter_lints/flutter.yaml
+analyzer:
+  errors:
+    constant_identifier_names: ignore
+  exclude:
+    - build/**
+
+linter:
+  rules:
+    public_member_api_docs: false
+    avoid_print: true
+    prefer_single_quotes: true

@@ -1,7 +1,20 @@
-## 0.0.6
+## 0.1.0
+
+**Breaking changes**
+* Renamed every public class from the `Tecta` prefix to `Tc` (for example `TectaButton` → `TcButton`, `TectaColors` → `TcColors`, `TectaTheme` → `TcTheme`). Source files were renamed to match (`tecta_button.dart` → `tc_button.dart`). The package import stays `package:tecta_ui/tecta_ui.dart`; to migrate, replace `Tecta` with `Tc` in class names.
+
+**Features**
 * Added support for dynamic primary and secondary colors in design system components.
-* Refactored component default colors to fallback to `Theme.of(context).colorScheme.primary` or `Theme.of(context).colorScheme.secondary` instead of hardcoded `TectaColors` constants.
-* Updated `TectaTheme` to support custom brand colors via `buildTheme(primaryColor: ..., secondaryColor: ...)`.
+* Component default colors now fall back to `Theme.of(context).colorScheme.primary` or `Theme.of(context).colorScheme.secondary` instead of hardcoded `TcColors` constants.
+* `TcTheme.buildTheme` accepts custom brand colors via `primaryColor` and `secondaryColor`.
+* Added `TcColorScheme`.
+* Added `TcDateTimePicker` component.
+* Added `TcChoiceChip` and `TcChoiceChipGroup` components.
+* Added `TcGradientText` component.
+
+**Chores**
+* Updated analysis options and switched the dev lint package to `very_good_analysis`.
+* Updated the example app and documentation to the new `Tc` names.
 
 ## 0.0.5
 * Enhanced package documentation and installation guides to direct users to pub.dev.

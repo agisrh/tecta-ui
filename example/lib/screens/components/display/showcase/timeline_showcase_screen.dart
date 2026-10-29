@@ -17,8 +17,8 @@ class TimelineShowcasePage extends StatelessWidget {
           : AppBar(
               title: Text(
                 'Timeline',
-                style: TectaTypography.h4.copyWith(
-                  color: isDark ? Colors.white : TectaColors.grey800,
+                style: TcTypography.h4.copyWith(
+                  color: isDark ? Colors.white : TcColors.grey800,
                 ),
               ),
               leading: IconButton(
@@ -37,84 +37,84 @@ class TimelineShowcasePage extends StatelessWidget {
         sections: [
           ShowcaseSection(
             title: 'Delivery Tracking (Solid Line, Outlined Indicator)',
-            note: 'TectaTimelineItem supports title, subtitle, time metadata, along with outlined circle node indicators.',
-            code: '''TectaTimeline(
+            note: 'TcTimelineItem supports title, subtitle, time metadata, along with outlined circle node indicators.',
+            code: '''TcTimeline(
   children: [
-    TectaTimelineItem(
+    TcTimelineItem(
       title: 'Order Placed',
       subtitle: 'Your order has been received.',
       time: '09:30 AM',
-      indicatorType: TectaTimelineIndicatorType.outlined,
-      indicatorColor: TectaColors.primaryMain,
+      indicatorType: TcTimelineIndicatorType.outlined,
+      indicatorColor: TcColors.primaryMain,
     ),
   ],
 )''',
-            overview: const TectaTimeline(
+            overview: const TcTimeline(
               children: [
-                TectaTimelineItem(
+                TcTimelineItem(
                   title: 'Order Placed',
                   subtitle: 'Your order has been received and confirmed',
                   time: '09:30 AM',
-                  indicatorType: TectaTimelineIndicatorType.outlined,
-                  indicatorColor: TectaColors.primaryMain,
+                  indicatorType: TcTimelineIndicatorType.outlined,
+                  indicatorColor: TcColors.primaryMain,
                 ),
-                TectaTimelineItem(
+                TcTimelineItem(
                   title: 'Processing',
                   subtitle: 'Item picked and packed at sorting facility',
                   time: '11:15 AM',
-                  indicatorType: TectaTimelineIndicatorType.outlined,
-                  indicatorColor: TectaColors.infoMain,
+                  indicatorType: TcTimelineIndicatorType.outlined,
+                  indicatorColor: TcColors.infoMain,
                 ),
-                TectaTimelineItem(
+                TcTimelineItem(
                   title: 'Out for Delivery',
                   subtitle: 'Courier is delivering your package now',
                   time: '02:00 PM',
-                  indicatorType: TectaTimelineIndicatorType.outlined,
-                  indicatorColor: TectaColors.warningMain,
+                  indicatorType: TcTimelineIndicatorType.outlined,
+                  indicatorColor: TcColors.warningMain,
                 ),
-                TectaTimelineItem(
+                TcTimelineItem(
                   title: 'Delivered',
                   subtitle: 'Successfully handed over to receptionist',
                   time: '03:45 PM',
-                  indicatorType: TectaTimelineIndicatorType.outlined,
-                  indicatorColor: TectaColors.successMain,
+                  indicatorType: TcTimelineIndicatorType.outlined,
+                  indicatorColor: TcColors.successMain,
                 ),
               ],
             ),
           ),
           ShowcaseSection(
             title: 'Project Progress (Dashed Line, Soft Indicator)',
-            note: 'Set lineType to TectaTimelineLineType.dashed and indicatorType to TectaTimelineIndicatorType.soft to render soft status backdrops.',
-            code: '''TectaTimelineItem(
+            note: 'Set lineType to TcTimelineLineType.dashed and indicatorType to TcTimelineIndicatorType.soft to render soft status backdrops.',
+            code: '''TcTimelineItem(
   title: 'Planning',
-  indicatorType: TectaTimelineIndicatorType.soft,
-  lineType: TectaTimelineLineType.dashed,
+  indicatorType: TcTimelineIndicatorType.soft,
+  lineType: TcTimelineLineType.dashed,
 )''',
-            overview: const TectaTimeline(
+            overview: const TcTimeline(
               children: [
-                TectaTimelineItem(
+                TcTimelineItem(
                   title: 'Requirement Analysis',
                   subtitle: 'Sprint planning and backlog grooming',
                   time: 'Mon',
-                  indicatorType: TectaTimelineIndicatorType.soft,
-                  lineType: TectaTimelineLineType.dashed,
-                  indicatorColor: TectaColors.primaryMain,
+                  indicatorType: TcTimelineIndicatorType.soft,
+                  lineType: TcTimelineLineType.dashed,
+                  indicatorColor: TcColors.primaryMain,
                 ),
-                TectaTimelineItem(
+                TcTimelineItem(
                   title: 'UI Design Refinement',
                   subtitle: 'Figma mockups approved by steering committee',
                   time: 'Tue',
-                  indicatorType: TectaTimelineIndicatorType.soft,
-                  lineType: TectaTimelineLineType.dashed,
-                  indicatorColor: TectaColors.infoMain,
+                  indicatorType: TcTimelineIndicatorType.soft,
+                  lineType: TcTimelineLineType.dashed,
+                  indicatorColor: TcColors.infoMain,
                 ),
-                TectaTimelineItem(
+                TcTimelineItem(
                   title: 'Component Development',
                   subtitle: 'Coding custom widget components in Flutter',
                   time: 'Wed',
-                  indicatorType: TectaTimelineIndicatorType.soft,
-                  lineType: TectaTimelineLineType.dashed,
-                  indicatorColor: TectaColors.warningMain,
+                  indicatorType: TcTimelineIndicatorType.soft,
+                  lineType: TcTimelineLineType.dashed,
+                  indicatorColor: TcColors.warningMain,
                 ),
               ],
             ),

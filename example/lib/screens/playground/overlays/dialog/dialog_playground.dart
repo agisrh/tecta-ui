@@ -24,17 +24,17 @@ class _DialogPlaygroundState extends State<DialogPlayground> {
 import 'package:flutter/material.dart';
 
 Widget build(BuildContext context) {
-  return TectaButton(
+  return TcButton(
     label: 'Show Dialog',
     onPressed: () {
-      showTectaDialog(
+      showTcDialog(
         context,
-        child: TectaDialog(
+        child: TcDialog(
           title: 'Confirm Delete',
           content: Text('Are you sure you want to permanently delete this item?'),
           actions: [
-            TectaButton(label: 'Cancel', onPressed: () {}),
-            TectaButton(label: 'Confirm', onPressed: () {}),
+            TcButton(label: 'Cancel', onPressed: () {}),
+            TcButton(label: 'Confirm', onPressed: () {}),
           ],
         ),
       );
@@ -50,24 +50,24 @@ Widget build(BuildContext context) {
   }
 
   void _showDialog() {
-    showTectaDialog(
+    showTcDialog(
       context,
-      child: TectaDialog(
+      child: TcDialog(
         title: _titleText,
         content: Padding(
           padding: const EdgeInsets.only(top: 8.0),
           child: Text(_contentText),
         ),
         actions: [
-          TectaButton(
+          TcButton(
             label: 'Cancel',
-            color: TectaColors.grey300,
+            color: TcColors.grey300,
             onPressed: () => Navigator.pop(context),
           ),
           const SizedBox(width: 8),
-          TectaButton(
+          TcButton(
             label: 'Confirm',
-            color: TectaColors.primaryMain,
+            color: TcColors.primaryMain,
             onPressed: () => Navigator.pop(context),
           ),
         ],
@@ -84,9 +84,9 @@ Widget build(BuildContext context) {
       docContent: const DialogPlaygroundDocs(),
       onCodeChanged: _onCodeChanged,
       preview: Center(
-        child: TectaButton(
+        child: TcButton(
           label: 'Show Dialog',
-          color: TectaColors.primaryMain,
+          color: TcColors.primaryMain,
           onPressed: _showDialog,
         ),
       ),

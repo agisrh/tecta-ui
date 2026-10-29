@@ -16,10 +16,10 @@ class PickerPlaygroundDocs extends StatelessWidget {
         border: TableBorder.all(color: const Color(0xFF333333), width: 0.5),
         children: [
           _buildRow('Function', 'Returns', 'Description', isHeader: true),
-          _buildRow('showTectaDatePicker', 'Future<DateTime?>', 'Shows a modern date picker dialog box'),
-          _buildRow('showTectaTimePicker', 'Future<TimeOfDay?>', 'Shows a premium scroll wheel time picker dialog'),
-          _buildRow('showTectaMonthPicker', 'Future<int?>', 'Shows a dialog to pick a calendar month'),
-          _buildRow('showTectaYearPicker', 'Future<int?>', 'Shows a dialog to select a calendar year'),
+          _buildRow('showTcDatePicker', 'Future<DateTime?>', 'Shows a modern date picker dialog box'),
+          _buildRow('showTcTimePicker', 'Future<TimeOfDay?>', 'Shows a premium scroll wheel time picker dialog'),
+          _buildRow('showTcMonthPicker', 'Future<int?>', 'Shows a dialog to pick a calendar month'),
+          _buildRow('showTcYearPicker', 'Future<int?>', 'Shows a dialog to select a calendar year'),
         ],
       ),
     );

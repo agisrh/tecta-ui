@@ -1,11 +1,11 @@
 import 'package:tecta_ui/tecta_ui.dart';
 
 class AlertPlaygroundParser {
-  static TectaAlertSeverity parseSeverity(String code, TectaAlertSeverity defaultValue) {
-    final match = RegExp(r'TectaAlertSeverity\.([a-zA-Z]+)').firstMatch(code);
+  static TcAlertSeverity parseSeverity(String code, TcAlertSeverity defaultValue) {
+    final match = RegExp(r'TcAlertSeverity\.([a-zA-Z]+)').firstMatch(code);
     if (match != null) {
       final val = match.group(1);
-      return TectaAlertSeverity.values.firstWhere(
+      return TcAlertSeverity.values.firstWhere(
         (e) => e.toString().split('.').last == val,
         orElse: () => defaultValue,
       );
@@ -13,11 +13,11 @@ class AlertPlaygroundParser {
     return defaultValue;
   }
 
-  static TectaAlertVariant parseVariant(String code, TectaAlertVariant defaultValue) {
-    final match = RegExp(r'TectaAlertVariant\.([a-zA-Z]+)').firstMatch(code);
+  static TcAlertVariant parseVariant(String code, TcAlertVariant defaultValue) {
+    final match = RegExp(r'TcAlertVariant\.([a-zA-Z]+)').firstMatch(code);
     if (match != null) {
       final val = match.group(1);
-      return TectaAlertVariant.values.firstWhere(
+      return TcAlertVariant.values.firstWhere(
         (e) => e.toString().split('.').last == val,
         orElse: () => defaultValue,
       );

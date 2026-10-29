@@ -67,10 +67,10 @@ class _PlaygroundShellState extends State<PlaygroundShell> {
 
   void _copyToClipboard() {
     Clipboard.setData(ClipboardData(text: _codeController.text));
-    TectaSnackbar.show(
+    TcSnackbar.show(
       context,
       message: 'Code snippet copied to clipboard!',
-      variant: TectaSnackbarVariant.success,
+      variant: TcSnackbarVariant.success,
       alignment: Alignment.bottomCenter,
     );
   }
@@ -200,7 +200,7 @@ class _PlaygroundShellState extends State<PlaygroundShell> {
                 if (isSelected)
                   const Icon(
                     Icons.check_rounded,
-                    color: TectaColors.primaryMain,
+                    color: TcColors.primaryMain,
                     size: 14,
                   ),
               ],
@@ -364,7 +364,7 @@ class _PlaygroundShellState extends State<PlaygroundShell> {
                                 Row(
                                   children: [
                                     const Icon(Icons.menu_book_rounded,
-                                        size: 16, color: TectaColors.primaryMain),
+                                        size: 16, color: TcColors.primaryMain),
                                     const SizedBox(width: 8),
                                     Text(
                                       'API REFERENCE',
@@ -508,7 +508,7 @@ class _PlaygroundShellState extends State<PlaygroundShell> {
                                 child: ConstrainedBox(
                                   constraints: const BoxConstraints(maxWidth: 600),
                                   child: Theme(
-                                    data: TectaTheme.lightTheme,
+                                    data: TcTheme.lightTheme,
                                     child: widget.preview,
                                   ),
                                 ),

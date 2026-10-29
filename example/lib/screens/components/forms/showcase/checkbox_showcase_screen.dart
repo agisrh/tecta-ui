@@ -33,30 +33,30 @@ class _CheckboxShowcasePageState extends State<CheckboxShowcasePage> {
   bool _buttonStyleSelected2 = true;
 
   static final List<Color> _colors = [
-    TectaColors.primaryMain,
-    TectaColors.secondaryMain,
-    TectaColors.infoMain,
-    TectaColors.successMain,
-    TectaColors.warningMain,
-    TectaColors.errorMain,
+    TcColors.primaryMain,
+    TcColors.secondaryMain,
+    TcColors.infoMain,
+    TcColors.successMain,
+    TcColors.warningMain,
+    TcColors.errorMain,
   ];
 
   final Map<Color, bool?> _colorsChecked = {
-    TectaColors.primaryMain: true,
-    TectaColors.secondaryMain: true,
-    TectaColors.infoMain: true,
-    TectaColors.successMain: true,
-    TectaColors.warningMain: true,
-    TectaColors.errorMain: true,
+    TcColors.primaryMain: true,
+    TcColors.secondaryMain: true,
+    TcColors.infoMain: true,
+    TcColors.successMain: true,
+    TcColors.warningMain: true,
+    TcColors.errorMain: true,
   };
 
   String _getColorName(Color color) {
-    if (color == TectaColors.primaryMain) return 'Primary';
-    if (color == TectaColors.secondaryMain) return 'Secondary';
-    if (color == TectaColors.infoMain) return 'Info';
-    if (color == TectaColors.successMain) return 'Success';
-    if (color == TectaColors.warningMain) return 'Warning';
-    if (color == TectaColors.errorMain) return 'Error';
+    if (color == TcColors.primaryMain) return 'Primary';
+    if (color == TcColors.secondaryMain) return 'Secondary';
+    if (color == TcColors.infoMain) return 'Info';
+    if (color == TcColors.successMain) return 'Success';
+    if (color == TcColors.warningMain) return 'Warning';
+    if (color == TcColors.errorMain) return 'Error';
     return 'Custom';
   }
 
@@ -71,8 +71,8 @@ class _CheckboxShowcasePageState extends State<CheckboxShowcasePage> {
           : AppBar(
               title: Text(
                 'Checkbox',
-                style: TectaTypography.h4.copyWith(
-                  color: isDark ? Colors.white : TectaColors.grey800,
+                style: TcTypography.h4.copyWith(
+                  color: isDark ? Colors.white : TcColors.grey800,
                 ),
               ),
               leading: IconButton(
@@ -91,25 +91,25 @@ class _CheckboxShowcasePageState extends State<CheckboxShowcasePage> {
         sections: [
           ShowcaseSection(
             title: 'Basic Checkboxes',
-            note: 'TectaCheckbox supports checked, unchecked, and indeterminate (null) states, along with standard interactive and disabled variations.',
+            note: 'TcCheckbox supports checked, unchecked, and indeterminate (null) states, along with standard interactive and disabled variations.',
             code: '''// Basic states
-TectaCheckbox(
+TcCheckbox(
   value: _basicUnchecked,
   onChanged: (val) => setState(() => _basicUnchecked = val),
 )
 
-TectaCheckbox(
+TcCheckbox(
   value: _basicChecked,
   onChanged: (val) => setState(() => _basicChecked = val),
 )
 
-TectaCheckbox(
+TcCheckbox(
   value: null, // Indeterminate
   onChanged: (val) => {},
 )
 
 // Disabled
-const TectaCheckbox(
+const TcCheckbox(
   value: true,
   onChanged: null,
 )''',
@@ -117,23 +117,23 @@ const TectaCheckbox(
               spacing: 24,
               runSpacing: 16,
               children: [
-                TectaCheckbox(
+                TcCheckbox(
                   value: _basicUnchecked,
                   onChanged: (val) => setState(() => _basicUnchecked = val),
                 ),
-                TectaCheckbox(
+                TcCheckbox(
                   value: _basicChecked,
                   onChanged: (val) => setState(() => _basicChecked = val),
                 ),
-                TectaCheckbox(
+                TcCheckbox(
                   value: _basicIndeterminate,
                   onChanged: (val) => setState(() => _basicIndeterminate = val),
                 ),
-                const TectaCheckbox(
+                const TcCheckbox(
                   value: false,
                   onChanged: null,
                 ),
-                const TectaCheckbox(
+                const TcCheckbox(
                   value: true,
                   onChanged: null,
                 ),
@@ -142,33 +142,33 @@ const TectaCheckbox(
           ),
           ShowcaseSection(
             title: 'Sizes',
-            note: 'TectaCheckbox is available in medium and small size options to fit into different density requirements.',
-            code: '''TectaCheckbox(
+            note: 'TcCheckbox is available in medium and small size options to fit into different density requirements.',
+            code: '''TcCheckbox(
   value: _sizeMedium,
-  size: TectaCheckboxSize.medium,
+  size: TcCheckboxSize.medium,
   label: 'Medium Size',
   onChanged: (val) => setState(() => _sizeMedium = val),
 )
 
-TectaCheckbox(
+TcCheckbox(
   value: _sizeSmall,
-  size: TectaCheckboxSize.small,
+  size: TcCheckboxSize.small,
   label: 'Small Size',
   onChanged: (val) => setState(() => _sizeSmall = val),
 )''',
             overview: Row(
               children: [
-                TectaCheckbox(
+                TcCheckbox(
                   value: _sizeMedium,
                   onChanged: (val) => setState(() => _sizeMedium = val),
-                  size: TectaCheckboxSize.medium,
+                  size: TcCheckboxSize.medium,
                   label: 'Medium',
                 ),
                 const SizedBox(width: 32),
-                TectaCheckbox(
+                TcCheckbox(
                   value: _sizeSmall,
                   onChanged: (val) => setState(() => _sizeSmall = val),
-                  size: TectaCheckboxSize.small,
+                  size: TcCheckboxSize.small,
                   label: 'Small',
                 ),
               ],
@@ -186,10 +186,10 @@ InkWell(
     padding: const EdgeInsets.symmetric(horizontal: 16.0, vertical: 12.0),
     decoration: BoxDecoration(
       color: _buttonStyle 
-          ? TectaColors.primaryMain.withValues(alpha: 0.08) 
+          ? TcColors.primaryMain.withValues(alpha: 0.08) 
           : Colors.transparent,
       border: Border.all(
-        color: _buttonStyle ? TectaColors.primaryMain : TectaColors.grey300,
+        color: _buttonStyle ? TcColors.primaryMain : TcColors.grey300,
         width: 1.5,
       ),
       borderRadius: BorderRadius.circular(10.0),
@@ -199,7 +199,7 @@ InkWell(
       children: [
         Icon(
           _buttonStyle ? Icons.check_box_outlined : Icons.check_box_outline_blank,
-          color: _buttonStyle ? TectaColors.primaryMain : TectaColors.grey500,
+          color: _buttonStyle ? TcColors.primaryMain : TcColors.grey500,
         ),
         const SizedBox(width: 10.0),
         Text('Option'),
@@ -219,12 +219,12 @@ InkWell(
                     padding: const EdgeInsets.symmetric(horizontal: 20.0, vertical: 14.0),
                     decoration: BoxDecoration(
                       color: _buttonStyleSelected1
-                          ? TectaColors.primaryMain.withValues(alpha: isDark ? 0.12 : 0.08)
+                          ? TcColors.primaryMain.withValues(alpha: isDark ? 0.12 : 0.08)
                           : (isDark ? Colors.white.withValues(alpha: 0.04) : Colors.white),
                       border: Border.all(
                         color: _buttonStyleSelected1
-                            ? TectaColors.primaryMain
-                            : (isDark ? Colors.white.withValues(alpha: 0.1) : TectaColors.grey300),
+                            ? TcColors.primaryMain
+                            : (isDark ? Colors.white.withValues(alpha: 0.1) : TcColors.grey300),
                         width: 1.5,
                       ),
                       borderRadius: BorderRadius.circular(10.0),
@@ -234,7 +234,7 @@ InkWell(
                       children: [
                         Icon(
                           _buttonStyleSelected1 ? Icons.check_box_outlined : Icons.check_box_outline_blank,
-                          color: _buttonStyleSelected1 ? TectaColors.primaryMain : TectaColors.grey500,
+                          color: _buttonStyleSelected1 ? TcColors.primaryMain : TcColors.grey500,
                           size: 18,
                         ),
                         const SizedBox(width: 12),
@@ -244,8 +244,8 @@ InkWell(
                             fontSize: 14,
                             fontWeight: _buttonStyleSelected1 ? FontWeight.w700 : FontWeight.w500,
                             color: _buttonStyleSelected1
-                                ? TectaColors.primaryMain
-                                : (isDark ? Colors.white70 : TectaColors.grey800),
+                                ? TcColors.primaryMain
+                                : (isDark ? Colors.white70 : TcColors.grey800),
                           ),
                         ),
                       ],
@@ -260,12 +260,12 @@ InkWell(
                     padding: const EdgeInsets.symmetric(horizontal: 20.0, vertical: 14.0),
                     decoration: BoxDecoration(
                       color: _buttonStyleSelected2
-                          ? TectaColors.primaryMain.withValues(alpha: isDark ? 0.12 : 0.08)
+                          ? TcColors.primaryMain.withValues(alpha: isDark ? 0.12 : 0.08)
                           : (isDark ? Colors.white.withValues(alpha: 0.04) : Colors.white),
                       border: Border.all(
                         color: _buttonStyleSelected2
-                            ? TectaColors.primaryMain
-                            : (isDark ? Colors.white.withValues(alpha: 0.1) : TectaColors.grey300),
+                            ? TcColors.primaryMain
+                            : (isDark ? Colors.white.withValues(alpha: 0.1) : TcColors.grey300),
                         width: 1.5,
                       ),
                       borderRadius: BorderRadius.circular(10.0),
@@ -275,7 +275,7 @@ InkWell(
                       children: [
                         Icon(
                           _buttonStyleSelected2 ? Icons.check_box_outlined : Icons.check_box_outline_blank,
-                          color: _buttonStyleSelected2 ? TectaColors.primaryMain : TectaColors.grey500,
+                          color: _buttonStyleSelected2 ? TcColors.primaryMain : TcColors.grey500,
                           size: 18,
                         ),
                         const SizedBox(width: 12),
@@ -285,8 +285,8 @@ InkWell(
                             fontSize: 14,
                             fontWeight: _buttonStyleSelected2 ? FontWeight.w700 : FontWeight.w500,
                             color: _buttonStyleSelected2
-                                ? TectaColors.primaryMain
-                                : (isDark ? Colors.white70 : TectaColors.grey800),
+                                ? TcColors.primaryMain
+                                : (isDark ? Colors.white70 : TcColors.grey800),
                           ),
                         ),
                       ],
@@ -299,39 +299,39 @@ InkWell(
           ShowcaseSection(
             title: 'Label Placement',
             note: 'Configure where the label text is placed relative to the checkbox (top, start, bottom, end).',
-            code: '''TectaCheckbox(
+            code: '''TcCheckbox(
   value: _placementStart,
   label: 'Start Placement',
-  labelPlacement: TectaCheckboxLabelPlacement.start,
+  labelPlacement: TcCheckboxLabelPlacement.start,
   onChanged: (val) => {},
 )''',
             overview: Wrap(
               spacing: 24,
               runSpacing: 16,
               children: [
-                TectaCheckbox(
+                TcCheckbox(
                   value: _placementTop,
                   onChanged: (val) => setState(() => _placementTop = val),
                   label: 'Top',
-                  labelPlacement: TectaCheckboxLabelPlacement.top,
+                  labelPlacement: TcCheckboxLabelPlacement.top,
                 ),
-                TectaCheckbox(
+                TcCheckbox(
                   value: _placementStart,
                   onChanged: (val) => setState(() => _placementStart = val),
                   label: 'Start',
-                  labelPlacement: TectaCheckboxLabelPlacement.start,
+                  labelPlacement: TcCheckboxLabelPlacement.start,
                 ),
-                TectaCheckbox(
+                TcCheckbox(
                   value: _placementBottom,
                   onChanged: (val) => setState(() => _placementBottom = val),
                   label: 'Bottom',
-                  labelPlacement: TectaCheckboxLabelPlacement.bottom,
+                  labelPlacement: TcCheckboxLabelPlacement.bottom,
                 ),
-                TectaCheckbox(
+                TcCheckbox(
                   value: _placementEnd,
                   onChanged: (val) => setState(() => _placementEnd = val),
                   label: 'End',
-                  labelPlacement: TectaCheckboxLabelPlacement.end,
+                  labelPlacement: TcCheckboxLabelPlacement.end,
                 ),
               ],
             ),
@@ -339,14 +339,14 @@ InkWell(
           ShowcaseSection(
             title: 'Custom Styles',
             note: 'Override border radius, border thickness, colors, and specific dimensions freely to align with custom branding guidelines.',
-            code: '''TectaCheckbox(
+            code: '''TcCheckbox(
   value: _customRound,
   borderRadiusOverride: 50.0, // Circle
   label: 'Rounded (Circle)',
   onChanged: (val) => {},
 )
 
-TectaCheckbox(
+TcCheckbox(
   value: _customColor,
   activeBgColorOverride: Colors.amber,
   activeBorderColorOverride: Colors.orange,
@@ -358,20 +358,20 @@ TectaCheckbox(
               spacing: 24,
               runSpacing: 16,
               children: [
-                TectaCheckbox(
+                TcCheckbox(
                   value: _customRound,
                   onChanged: (val) => setState(() => _customRound = val),
                   borderRadiusOverride: 50.0,
                   label: 'Rounded',
                 ),
-                TectaCheckbox(
+                TcCheckbox(
                   value: _customThick,
                   onChanged: (val) => setState(() => _customThick = val),
                   borderWidthOverride: 3.0,
-                  color: TectaColors.errorMain,
+                  color: TcColors.errorMain,
                   label: 'Thick Border',
                 ),
-                TectaCheckbox(
+                TcCheckbox(
                   value: _customColor,
                   onChanged: (val) => setState(() => _customColor = val),
                   activeBgColorOverride: Colors.amber,
@@ -379,13 +379,13 @@ TectaCheckbox(
                   checkMarkColorOverride: Colors.black,
                   label: 'Custom Colors',
                 ),
-                TectaCheckbox(
+                TcCheckbox(
                   value: _customSizeSpacing,
                   onChanged: (val) => setState(() => _customSizeSpacing = val),
                   boxSizeOverride: 28.0,
                   iconSizeOverride: 20.0,
                   spacingOverride: 16.0,
-                  color: TectaColors.infoMain,
+                  color: TcColors.infoMain,
                   label: 'Custom Size',
                 ),
               ],
@@ -393,10 +393,10 @@ TectaCheckbox(
           ),
           ShowcaseSection(
             title: 'Color Palettes',
-            note: 'TectaCheckbox is fully integrated with semantic theme color palettes including Primary, Secondary, Info, Success, Warning, and Error.',
-            code: '''TectaCheckbox(
+            note: 'TcCheckbox is fully integrated with semantic theme color palettes including Primary, Secondary, Info, Success, Warning, and Error.',
+            code: '''TcCheckbox(
   value: true,
-  color: TectaColors.successMain,
+  color: TcColors.successMain,
   label: 'Success Color',
   onChanged: (val) => {},
 )''',
@@ -404,7 +404,7 @@ TectaCheckbox(
               spacing: 20,
               runSpacing: 16,
               children: _colors.map((col) {
-                return TectaCheckbox(
+                return TcCheckbox(
                   value: _colorsChecked[col],
                   onChanged: (val) => setState(() => _colorsChecked[col] = val),
                   color: col,

@@ -9,10 +9,10 @@ class TooltipPlaygroundParser {
     return defaultMessage;
   }
 
-  static TectaTooltipPosition parsePosition(String code, TectaTooltipPosition defaultPosition) {
-    if (code.contains('TectaTooltipPosition.bottom')) return TectaTooltipPosition.bottom;
-    if (code.contains('TectaTooltipPosition.left')) return TectaTooltipPosition.left;
-    if (code.contains('TectaTooltipPosition.right')) return TectaTooltipPosition.right;
-    return TectaTooltipPosition.top;
+  static TcTooltipPosition parsePosition(String code, TcTooltipPosition defaultPosition) {
+    if (code.contains('TcTooltipPosition.bottom')) return TcTooltipPosition.bottom;
+    if (code.contains('TcTooltipPosition.left')) return TcTooltipPosition.left;
+    if (code.contains('TcTooltipPosition.right')) return TcTooltipPosition.right;
+    return TcTooltipPosition.top;
   }
 }

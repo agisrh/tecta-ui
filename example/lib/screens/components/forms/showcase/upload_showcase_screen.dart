@@ -14,10 +14,10 @@ class _UploadShowcasePageState extends State<UploadShowcasePage> {
   ImageProvider? _selectedAvatar;
 
   void _showSimulatedPicker(String widgetName) {
-    TectaSnackbar.show(
+    TcSnackbar.show(
       context,
       message: 'Simulated file picker triggered for $widgetName!',
-      variant: TectaSnackbarVariant.info,
+      variant: TcSnackbarVariant.info,
       alignment: Alignment.bottomCenter,
     );
   }
@@ -33,8 +33,8 @@ class _UploadShowcasePageState extends State<UploadShowcasePage> {
           : AppBar(
               title: Text(
                 'Upload',
-                style: TectaTypography.h4.copyWith(
-                  color: isDark ? Colors.white : TectaColors.grey800,
+                style: TcTypography.h4.copyWith(
+                  color: isDark ? Colors.white : TcColors.grey800,
                 ),
               ),
               leading: IconButton(
@@ -53,18 +53,18 @@ class _UploadShowcasePageState extends State<UploadShowcasePage> {
         sections: [
           ShowcaseSection(
             title: 'Dropzone Box Upload',
-            note: 'TectaUploadBox provides a dashed dropzone boundary layout with interactive hover/click triggers designed for multi-file attachments.',
-            code: '''TectaUploadBox(
+            note: 'TcUploadBox provides a dashed dropzone boundary layout with interactive hover/click triggers designed for multi-file attachments.',
+            code: '''TcUploadBox(
   onTap: () => triggerFilePicker(),
 )''',
-            overview: TectaUploadBox(
-              onTap: () => _showSimulatedPicker('TectaUploadBox'),
+            overview: TcUploadBox(
+              onTap: () => _showSimulatedPicker('TcUploadBox'),
             ),
           ),
           ShowcaseSection(
             title: 'Avatar Upload Picker',
             note: 'Upload avatar widget designed for profile configuration layouts. Supports inline previews, action hover rings, and easy reset states.',
-            code: '''TectaUploadAvatar(
+            code: '''TcUploadAvatar(
   image: _selectedAvatar,
   onTap: () {
     setState(() {
@@ -75,10 +75,10 @@ class _UploadShowcasePageState extends State<UploadShowcasePage> {
             overview: Center(
               child: Column(
                 children: [
-                  TectaUploadAvatar(
+                  TcUploadAvatar(
                     image: _selectedAvatar,
                     onTap: () {
-                      _showSimulatedPicker('TectaUploadAvatar');
+                      _showSimulatedPicker('TcUploadAvatar');
                       setState(() {
                         _selectedAvatar = const NetworkImage(
                           'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200',
@@ -96,8 +96,8 @@ class _UploadShowcasePageState extends State<UploadShowcasePage> {
                       },
                       child: Text(
                         'Reset Avatar',
-                        style: TectaTypography.caption.copyWith(
-                          color: TectaColors.errorMain,
+                        style: TcTypography.caption.copyWith(
+                          color: TcColors.errorMain,
                           fontWeight: FontWeight.bold,
                         ),
                       ),

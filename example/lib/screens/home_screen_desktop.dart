@@ -51,7 +51,7 @@ class ShowcaseDesktopView extends StatelessWidget {
                       fontWeight: FontWeight.w500,
                       color: Theme.of(context).brightness == Brightness.dark
                           ? Colors.white70
-                          : TectaColors.grey800,
+                          : TcColors.grey800,
                     ),
                   ),
                   Padding(
@@ -62,7 +62,7 @@ class ShowcaseDesktopView extends StatelessWidget {
                         fontSize: 13,
                         color: Theme.of(context).brightness == Brightness.dark
                             ? Colors.white30
-                            : TectaColors.grey400,
+                            : TcColors.grey400,
                       ),
                     ),
                   ),
@@ -71,7 +71,7 @@ class ShowcaseDesktopView extends StatelessWidget {
                     style: const TextStyle(
                       fontSize: 13,
                       fontWeight: FontWeight.w500,
-                      color: TectaColors.secondaryMain,
+                      color: TcColors.secondaryMain,
                     ),
                   ),
                 ],
@@ -85,7 +85,7 @@ class ShowcaseDesktopView extends StatelessWidget {
                   fontWeight: FontWeight.w900,
                   color: Theme.of(context).brightness == Brightness.dark
                       ? Colors.white
-                      : TectaColors.grey800,
+                      : TcColors.grey800,
                   letterSpacing: -1.0,
                 ),
               ),
@@ -98,7 +98,7 @@ class ShowcaseDesktopView extends StatelessWidget {
                     fontSize: 15,
                     color: Theme.of(context).brightness == Brightness.dark
                         ? Colors.white54
-                        : TectaColors.grey600,
+                        : TcColors.grey600,
                     fontWeight: FontWeight.w400,
                   ),
                 ),
@@ -133,7 +133,7 @@ class ShowcaseDesktopView extends StatelessWidget {
 
   Widget _buildTopNavigationBar(BuildContext context) {
     final isDark = Theme.of(context).brightness == Brightness.dark;
-    final textColor = isDark ? Colors.white : TectaColors.grey800;
+    final textColor = isDark ? Colors.white : TcColors.grey800;
 
     return Container(
       height: 64,
@@ -149,17 +149,17 @@ class ShowcaseDesktopView extends StatelessWidget {
       child: Row(
         mainAxisAlignment: MainAxisAlignment.spaceBetween,
         children: [
-          // Logo Tecta UI
+          // Logo Tc UI
           Row(
             children: [
               Icon(
                 SolarLinearIcons.star,
-                color: isDark ? const Color(0xFFFF8C42) : TectaColors.primaryMain,
+                color: isDark ? const Color(0xFFFF8C42) : TcColors.primaryMain,
                 size: 24,
               ),
               const SizedBox(width: 12),
               Text(
-                'Tecta UI',
+                'Tc UI',
                 style: TextStyle(
                   fontSize: 18,
                   fontWeight: FontWeight.w800,
@@ -171,7 +171,7 @@ class ShowcaseDesktopView extends StatelessWidget {
               Container(
                 padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
                 decoration: BoxDecoration(
-                  color: (isDark ? const Color(0xFFFF8C42) : TectaColors.primaryMain)
+                  color: (isDark ? const Color(0xFFFF8C42) : TcColors.primaryMain)
                       .withValues(alpha: 0.15),
                   borderRadius: BorderRadius.circular(6),
                 ),
@@ -180,7 +180,7 @@ class ShowcaseDesktopView extends StatelessWidget {
                   style: TextStyle(
                     fontSize: 10,
                     fontWeight: FontWeight.w700,
-                    color: isDark ? const Color(0xFFFF8C42) : TectaColors.primaryMain,
+                    color: isDark ? const Color(0xFFFF8C42) : TcColors.primaryMain,
                   ),
                 ),
               ),
@@ -204,10 +204,10 @@ class ShowcaseDesktopView extends StatelessWidget {
                         fontSize: 14,
                         fontWeight: isSelected ? FontWeight.w700 : FontWeight.w500,
                         color: isSelected
-                            ? TectaColors.secondaryMain
+                            ? TcColors.secondaryMain
                             : (Theme.of(context).brightness == Brightness.dark
                                 ? Colors.white70
-                                : TectaColors.grey700),
+                                : TcColors.grey700),
                       ),
                     ),
                   ),
@@ -218,7 +218,7 @@ class ShowcaseDesktopView extends StatelessWidget {
           IconButton(
             icon: Icon(
               isDark ? SolarLinearIcons.sun : SolarLinearIcons.moon,
-              color: isDark ? const Color(0xFFFF8C42) : TectaColors.primaryMain,
+              color: isDark ? const Color(0xFFFF8C42) : TcColors.primaryMain,
             ),
             onPressed: () {
               themeNotifier.value = isDark ? ThemeMode.light : ThemeMode.dark;
@@ -253,7 +253,7 @@ class ShowcaseDesktopView extends StatelessWidget {
                   style: const TextStyle(
                     fontSize: 11,
                     fontWeight: FontWeight.w800,
-                    color: TectaColors.grey500,
+                    color: TcColors.grey500,
                     letterSpacing: 1.0,
                   ),
                 ),
@@ -269,7 +269,7 @@ class ShowcaseDesktopView extends StatelessWidget {
                       padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
                       decoration: BoxDecoration(
                         color: isSelected
-                            ? (isDark ? const Color(0xFFFF8C42) : TectaColors.primaryMain)
+                            ? (isDark ? const Color(0xFFFF8C42) : TcColors.primaryMain)
                                 .withValues(alpha: 0.1)
                             : Colors.transparent,
                         borderRadius: BorderRadius.circular(8),
@@ -280,8 +280,8 @@ class ShowcaseDesktopView extends StatelessWidget {
                             item.icon,
                             size: 18,
                             color: isSelected
-                                ? (isDark ? const Color(0xFFFF8C42) : TectaColors.primaryMain)
-                                : TectaColors.grey500,
+                                ? (isDark ? const Color(0xFFFF8C42) : TcColors.primaryMain)
+                                : TcColors.grey500,
                           ),
                           const SizedBox(width: 14),
                           Expanded(
@@ -291,8 +291,8 @@ class ShowcaseDesktopView extends StatelessWidget {
                                 fontSize: 13,
                                 fontWeight: isSelected ? FontWeight.w700 : FontWeight.w600,
                                 color: isSelected
-                                    ? (isDark ? const Color(0xFFFF8C42) : TectaColors.primaryMain)
-                                    : (isDark ? Colors.white70 : TectaColors.grey800),
+                                    ? (isDark ? const Color(0xFFFF8C42) : TcColors.primaryMain)
+                                    : (isDark ? Colors.white70 : TcColors.grey800),
                               ),
                             ),
                           ),
@@ -323,7 +323,7 @@ class ShowcaseDesktopView extends StatelessWidget {
                   child: Container(
                     color: Theme.of(context).brightness == Brightness.dark
                         ? const Color(0xFF161616)
-                        : TectaColors.grey50,
+                        : TcColors.grey50,
                     child: _buildMainContent(context),
                   ),
                 ),

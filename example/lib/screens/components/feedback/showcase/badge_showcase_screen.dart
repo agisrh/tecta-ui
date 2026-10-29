@@ -11,7 +11,7 @@ class BadgeShowcasePage extends StatelessWidget {
     final theme = Theme.of(context);
     final isDark = theme.brightness == Brightness.dark;
 
-    const Widget mailIcon = Icon(SolarLinearIcons.letter, color: TectaColors.primaryMain, size: 24);
+    const Widget mailIcon = Icon(SolarLinearIcons.letter, color: TcColors.primaryMain, size: 24);
 
     return Scaffold(
       appBar: MediaQuery.of(context).size.width >= 1024
@@ -19,8 +19,8 @@ class BadgeShowcasePage extends StatelessWidget {
           : AppBar(
               title: Text(
                 'Badge',
-                style: TectaTypography.h4.copyWith(
-                  color: isDark ? Colors.white : TectaColors.grey800,
+                style: TcTypography.h4.copyWith(
+                  color: isDark ? Colors.white : TcColors.grey800,
                 ),
               ),
               leading: IconButton(
@@ -39,9 +39,9 @@ class BadgeShowcasePage extends StatelessWidget {
         sections: [
           ShowcaseSection(
             title: 'Standard Count Badges',
-            note: 'TectaBadge displays numerical notification counts overlaid on top of a target child widget.',
-            code: '''TectaBadge(
-  color: TectaColors.primaryMain,
+            note: 'TcBadge displays numerical notification counts overlaid on top of a target child widget.',
+            code: '''TcBadge(
+  color: TcColors.primaryMain,
   count: 4,
   child: Icon(Icons.mail),
 )''',
@@ -49,38 +49,38 @@ class BadgeShowcasePage extends StatelessWidget {
               spacing: 28,
               runSpacing: 20,
               children: [
-                const TectaBadge(color: TectaColors.primaryMain, count: 4, child: mailIcon),
-                const TectaBadge(color: TectaColors.secondaryMain, count: 8, child: mailIcon),
-                const TectaBadge(color: TectaColors.successMain, count: 12, child: mailIcon),
-                const TectaBadge(color: TectaColors.errorMain, count: 99, child: mailIcon),
+                const TcBadge(color: TcColors.primaryMain, count: 4, child: mailIcon),
+                const TcBadge(color: TcColors.secondaryMain, count: 8, child: mailIcon),
+                const TcBadge(color: TcColors.successMain, count: 12, child: mailIcon),
+                const TcBadge(color: TcColors.errorMain, count: 99, child: mailIcon),
               ],
             ),
           ),
           ShowcaseSection(
             title: 'Dot Badges',
-            note: 'Use TectaBadgeVariant.dot to display simplified indicator status dots without displaying numbers.',
-            code: '''TectaBadge(
-  variant: TectaBadgeVariant.dot,
-  color: TectaColors.errorMain,
+            note: 'Use TcBadgeVariant.dot to display simplified indicator status dots without displaying numbers.',
+            code: '''TcBadge(
+  variant: TcBadgeVariant.dot,
+  color: TcColors.errorMain,
   child: Icon(Icons.mail),
 )''',
             overview: Wrap(
               spacing: 28,
               runSpacing: 20,
               children: [
-                const TectaBadge(
-                  variant: TectaBadgeVariant.dot,
-                  color: TectaColors.primaryMain,
+                const TcBadge(
+                  variant: TcBadgeVariant.dot,
+                  color: TcColors.primaryMain,
                   child: mailIcon,
                 ),
-                const TectaBadge(
-                  variant: TectaBadgeVariant.dot,
-                  color: TectaColors.successMain,
+                const TcBadge(
+                  variant: TcBadgeVariant.dot,
+                  color: TcColors.successMain,
                   child: mailIcon,
                 ),
-                const TectaBadge(
-                  variant: TectaBadgeVariant.dot,
-                  color: TectaColors.errorMain,
+                const TcBadge(
+                  variant: TcBadgeVariant.dot,
+                  color: TcColors.errorMain,
                   child: mailIcon,
                 ),
               ],
@@ -89,7 +89,7 @@ class BadgeShowcasePage extends StatelessWidget {
           ShowcaseSection(
             title: 'Maximum Values',
             note: 'Add cap values to avoid text overflow inside standard badges. Exceeding values render as "+".',
-            code: '''TectaBadge(
+            code: '''TcBadge(
   count: 100,
   max: 99,
   child: Icon(Icons.mail),
@@ -98,14 +98,14 @@ class BadgeShowcasePage extends StatelessWidget {
               spacing: 36,
               runSpacing: 20,
               children: [
-                const TectaBadge(
-                  color: TectaColors.errorMain,
+                const TcBadge(
+                  color: TcColors.errorMain,
                   count: 100,
                   max: 99,
                   child: mailIcon,
                 ),
-                const TectaBadge(
-                  color: TectaColors.errorMain,
+                const TcBadge(
+                  color: TcColors.errorMain,
                   count: 1000,
                   max: 999,
                   child: mailIcon,
@@ -116,9 +116,9 @@ class BadgeShowcasePage extends StatelessWidget {
           ShowcaseSection(
             title: 'Badge Overlaps',
             note: 'Toggle isOverlapCircle parameter to position badges cleanly along circular child edges vs square corners.',
-            code: '''TectaBadge(
+            code: '''TcBadge(
   isOverlapCircle: true,
-  variant: TectaBadgeVariant.dot,
+  variant: TcBadgeVariant.dot,
   child: Container(shape: BoxShape.circle),
 )''',
             overview: Wrap(
@@ -126,28 +126,28 @@ class BadgeShowcasePage extends StatelessWidget {
               runSpacing: 20,
               children: [
                 // Rectangular target - Standard overlap
-                TectaBadge(
-                  color: TectaColors.infoMain,
-                  variant: TectaBadgeVariant.dot,
+                TcBadge(
+                  color: TcColors.infoMain,
+                  variant: TcBadgeVariant.dot,
                   child: Container(
                     width: 40,
                     height: 40,
                     decoration: BoxDecoration(
-                      color: TectaColors.warningMain,
+                      color: TcColors.warningMain,
                       borderRadius: BorderRadius.circular(4.0),
                     ),
                   ),
                 ),
                 // Circular target - Overlap Circle
-                TectaBadge(
-                  color: TectaColors.infoMain,
-                  variant: TectaBadgeVariant.dot,
+                TcBadge(
+                  color: TcColors.infoMain,
+                  variant: TcBadgeVariant.dot,
                   isOverlapCircle: true,
                   child: Container(
                     width: 40,
                     height: 40,
                     decoration: const BoxDecoration(
-                      color: TectaColors.warningMain,
+                      color: TcColors.warningMain,
                       shape: BoxShape.circle,
                     ),
                   ),

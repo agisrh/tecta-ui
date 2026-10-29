@@ -10,8 +10,8 @@ class AlertPlaygroundDocs extends StatelessWidget {
       children: [
         _buildDocRow('title', 'String', 'Main header title'),
         _buildDocRow('message', 'String', 'Description content inside warning'),
-        _buildDocRow('severity', 'TectaAlertSeverity', 'info, success, warning, error'),
-        _buildDocRow('variant', 'TectaAlertVariant', 'soft, border, solid'),
+        _buildDocRow('severity', 'TcAlertSeverity', 'info, success, warning, error'),
+        _buildDocRow('variant', 'TcAlertVariant', 'soft, border, solid'),
         _buildDocRow('isClosable', 'bool', 'Appends close button to header if enabled'),
       ],
     );

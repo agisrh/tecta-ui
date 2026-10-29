@@ -17,9 +17,9 @@ class TypographyPlayground extends StatefulWidget {
 }
 
 class _TypographyPlaygroundState extends State<TypographyPlayground> {
-  TextStyle _textStyle = TectaTypography.h1;
+  TextStyle _textStyle = TcTypography.h1;
   String _textString = 'The quick brown fox jumps over the lazy dog';
-  String _styleName = 'TectaTypography.h1';
+  String _styleName = 'TcTypography.h1';
 
   final String _defaultCode = '''import 'package:tecta_ui/tecta_ui.dart';
 import 'package:flutter/material.dart';
@@ -27,15 +27,15 @@ import 'package:flutter/material.dart';
 Widget build(BuildContext context) {
   return Text(
     text: 'The quick brown fox jumps over the lazy dog',
-    style: TectaTypography.h1,
+    style: TcTypography.h1,
   );
 }''';
 
   void _onCodeChanged(String code) {
     setState(() {
-      _textStyle = TypographyPlaygroundParser.parseStyle(code, TectaTypography.h1);
+      _textStyle = TypographyPlaygroundParser.parseStyle(code, TcTypography.h1);
       _textString = TypographyPlaygroundParser.parseText(code, 'The quick brown fox jumps over the lazy dog');
-      _styleName = TypographyPlaygroundParser.parseStyleName(code, 'TectaTypography.h1');
+      _styleName = TypographyPlaygroundParser.parseStyleName(code, 'TcTypography.h1');
     });
   }
 

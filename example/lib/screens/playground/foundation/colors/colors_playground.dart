@@ -18,7 +18,7 @@ class ColorsPlayground extends StatefulWidget {
 
 class _ColorsPlaygroundState extends State<ColorsPlayground> {
   // Parsed Visual States
-  Color _colorValue = TectaColors.primaryMain;
+  Color _colorValue = TcColors.primaryMain;
   String _colorName = 'primaryMain';
   double _colorWidth = 200.0;
   double _colorHeight = 200.0;
@@ -32,7 +32,7 @@ Widget build(BuildContext context) {
     width: 200,
     height: 200,
     decoration: BoxDecoration(
-      color: TectaColors.primaryMain,
+      color: TcColors.primaryMain,
       borderRadius: BorderRadius.circular(16),
     ),
   );
@@ -79,7 +79,7 @@ Widget build(BuildContext context) {
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 Text(
-                  'TectaColors.$_colorName',
+                  'TcColors.$_colorName',
                   style: const TextStyle(
                     color: Colors.white,
                     fontSize: 12,

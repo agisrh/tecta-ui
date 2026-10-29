@@ -14,8 +14,8 @@ class ShadowsShowcasePage extends StatelessWidget {
       appBar: MediaQuery.of(context).size.width >= 1024 ? null : AppBar(
         title: Text(
           'Shadows',
-          style: TectaTypography.h4.copyWith(
-            color: TectaColors.grey800,
+          style: TcTypography.h4.copyWith(
+            color: TcColors.grey800,
           ),
         ),
         leading: IconButton(
@@ -31,24 +31,24 @@ class ShadowsShowcasePage extends StatelessWidget {
         sections: [
           ShowcaseSection(
             title: 'Standard Custom Shadows',
-            note: 'TectaShadows provides elevation shadows ranging from z1 (subtle card shadows) up to z24 (floating action buttons or dialog overlays).',
+            note: 'TcShadows provides elevation shadows ranging from z1 (subtle card shadows) up to z24 (floating action buttons or dialog overlays).',
             code: '''// Box decoration with standard shadow elevation
 Container(
   decoration: BoxDecoration(
     color: Colors.white,
-    boxShadow: TectaShadows.z1, // z1, z4, z8, z12, z16, z20, z24
+    boxShadow: TcShadows.z1, // z1, z4, z8, z12, z16, z20, z24
   ),
 )''',
             overview: _buildShadowGrid(
               context: context,
               items: [
-                _ShadowItem('z1', TectaShadows.z1),
-                _ShadowItem('z4', TectaShadows.z4),
-                _ShadowItem('z8', TectaShadows.z8),
-                _ShadowItem('z12', TectaShadows.z12),
-                _ShadowItem('z16', TectaShadows.z16),
-                _ShadowItem('z20', TectaShadows.z20),
-                _ShadowItem('z24', TectaShadows.z24),
+                _ShadowItem('z1', TcShadows.z1),
+                _ShadowItem('z4', TcShadows.z4),
+                _ShadowItem('z8', TcShadows.z8),
+                _ShadowItem('z12', TcShadows.z12),
+                _ShadowItem('z16', TcShadows.z16),
+                _ShadowItem('z20', TcShadows.z20),
+                _ShadowItem('z24', TcShadows.z24),
               ],
             ),
           ),
@@ -59,15 +59,15 @@ Container(
 Container(
   decoration: BoxDecoration(
     color: Colors.white,
-    boxShadow: TectaShadows.card, // card (z8), dialog (z16), dropdown (z12)
+    boxShadow: TcShadows.card, // card (z8), dialog (z16), dropdown (z12)
   ),
 )''',
             overview: _buildShadowGrid(
               context: context,
               items: [
-                _ShadowItem('Card (z8)', TectaShadows.card),
-                _ShadowItem('Dialog (z16)', TectaShadows.dialog),
-                _ShadowItem('Dropdown (z12)', TectaShadows.dropdown),
+                _ShadowItem('Card (z8)', TcShadows.card),
+                _ShadowItem('Dialog (z16)', TcShadows.dialog),
+                _ShadowItem('Dropdown (z12)', TcShadows.dropdown),
               ],
             ),
           ),
@@ -77,22 +77,22 @@ Container(
 Container(
   decoration: BoxDecoration(
     color: Colors.white,
-    boxShadow: TectaShadows.primary, // primary, secondary, success, warning, error, info
+    boxShadow: TcShadows.primary, // primary, secondary, success, warning, error, info
   ),
 )''',
             overview: _buildShadowGrid(
               context: context,
               items: [
-                _ShadowItem('Primary', TectaShadows.primary, labelColor: TectaColors.primaryMain),
+                _ShadowItem('Primary', TcShadows.primary, labelColor: TcColors.primaryMain),
                 _ShadowItem(
                   'Secondary',
-                  TectaShadows.secondary,
-                  labelColor: TectaColors.secondaryMain,
+                  TcShadows.secondary,
+                  labelColor: TcColors.secondaryMain,
                 ),
-                _ShadowItem('Success', TectaShadows.success, labelColor: TectaColors.successMain),
-                _ShadowItem('Warning', TectaShadows.warning, labelColor: TectaColors.warningMain),
-                _ShadowItem('Error', TectaShadows.error, labelColor: TectaColors.errorMain),
-                _ShadowItem('Info', TectaShadows.info, labelColor: TectaColors.infoMain),
+                _ShadowItem('Success', TcShadows.success, labelColor: TcColors.successMain),
+                _ShadowItem('Warning', TcShadows.warning, labelColor: TcColors.warningMain),
+                _ShadowItem('Error', TcShadows.error, labelColor: TcColors.errorMain),
+                _ShadowItem('Info', TcShadows.info, labelColor: TcColors.infoMain),
               ],
             ),
           ),
@@ -124,8 +124,8 @@ Container(
                 child: Text(
                   item.name,
                   textAlign: TextAlign.center,
-                  style: TectaTypography.subtitle1.copyWith(
-                    color: item.labelColor ?? TectaColors.grey800,
+                  style: TcTypography.subtitle1.copyWith(
+                    color: item.labelColor ?? TcColors.grey800,
                     fontWeight: FontWeight.w700,
                   ),
                 ),

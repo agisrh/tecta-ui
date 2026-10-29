@@ -21,7 +21,7 @@ ShowcaseCategory buildFormsCategory() {
         description:
             'Interactive trigger elements used to perform actions, submit forms, or initiate key user flows.',
         icon: Icons.smart_button_outlined,
-        iconColor: TectaColors.successMain,
+        iconColor: TcColors.successMain,
         builder: (context) => const ButtonShowcasePage(),
       ),
       ShowcaseItem(
@@ -29,7 +29,7 @@ ShowcaseCategory buildFormsCategory() {
         description:
             'Selection controls allowing users to select one or multiple independent options from a list.',
         icon: Icons.check_box_outlined,
-        iconColor: TectaColors.warningMain,
+        iconColor: TcColors.warningMain,
         builder: (context) => const CheckboxShowcasePage(),
       ),
       ShowcaseItem(
@@ -37,7 +37,7 @@ ShowcaseCategory buildFormsCategory() {
         description:
             'Single-select controls used when users must choose exactly one option from a mutually exclusive set.',
         icon: Icons.radio_button_checked,
-        iconColor: TectaColors.infoMain,
+        iconColor: TcColors.infoMain,
         builder: (context) => const RadioShowcasePage(),
       ),
       ShowcaseItem(
@@ -45,7 +45,7 @@ ShowcaseCategory buildFormsCategory() {
         description:
             'Binary toggle controls designed to instantly activate or deactivate settings and preferences.',
         icon: Icons.toggle_on_outlined,
-        iconColor: TectaColors.successMain,
+        iconColor: TcColors.successMain,
         builder: (context) => const SwitchShowcasePage(),
       ),
       ShowcaseItem(
@@ -53,7 +53,7 @@ ShowcaseCategory buildFormsCategory() {
         description:
             'Input controls enabling users to type, edit, and validate textual data with custom helper and error states.',
         icon: Icons.edit_note_rounded,
-        iconColor: TectaColors.warningMain,
+        iconColor: TcColors.warningMain,
         builder: (context) => const TextFieldShowcasePage(),
       ),
       ShowcaseItem(
@@ -61,7 +61,7 @@ ShowcaseCategory buildFormsCategory() {
         description:
             'File selection and dropzone components supporting file pickers, attachment previews, and upload states.',
         icon: Icons.upload_file_outlined,
-        iconColor: TectaColors.infoMain,
+        iconColor: TcColors.infoMain,
         builder: (context) => const UploadShowcasePage(),
       ),
       ShowcaseItem(
@@ -69,7 +69,7 @@ ShowcaseCategory buildFormsCategory() {
         description:
             'Linear set of connected buttons used to toggle between closely related options or filter view modes.',
         icon: Icons.splitscreen_outlined,
-        iconColor: TectaColors.primaryMain,
+        iconColor: TcColors.primaryMain,
         builder: (context) => const SegmentedControlShowcasePage(),
       ),
       ShowcaseItem(
@@ -77,7 +77,7 @@ ShowcaseCategory buildFormsCategory() {
         description:
             'Star-based evaluation controls allowing users to provide or view qualitative numeric reviews.',
         icon: Icons.star_rate_rounded,
-        iconColor: TectaColors.warningMain,
+        iconColor: TcColors.warningMain,
         builder: (context) => const RatingShowcasePage(),
       ),
       ShowcaseItem(
@@ -85,7 +85,7 @@ ShowcaseCategory buildFormsCategory() {
         description:
             'Interactive track controls that enable smooth or stepped selection across a continuous range of values.',
         icon: Icons.linear_scale_rounded,
-        iconColor: TectaColors.successMain,
+        iconColor: TcColors.successMain,
         builder: (context) => const SliderShowcasePage(),
       ),
       ShowcaseItem(
@@ -93,7 +93,7 @@ ShowcaseCategory buildFormsCategory() {
         description:
             'Modal and inline pickers designed for intuitive date, range, and time selection across workflows.',
         icon: Icons.calendar_month_outlined,
-        iconColor: TectaColors.infoMain,
+        iconColor: TcColors.infoMain,
         builder: (context) => const PickerShowcasePage(),
       ),
     ],

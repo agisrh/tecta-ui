@@ -16,8 +16,8 @@ class TypographyShowcasePage extends StatelessWidget {
           : AppBar(
               title: Text(
                 'Typography',
-                style: TectaTypography.h4.copyWith(
-                  color: TectaColors.grey800,
+                style: TcTypography.h4.copyWith(
+                  color: TcColors.grey800,
                 ),
               ),
               leading: IconButton(
@@ -38,18 +38,18 @@ class TypographyShowcasePage extends StatelessWidget {
             title: 'Headings (H1 - H6)',
             note:
                 'Use heading styles sparingly — only one H1 per page. H1–H3 are best for page and section titles; H4–H6 work well for card headers and group labels.',
-            code: '''Text('Heading 1', style: TectaTypography.h1)
-Text('Heading 2', style: TectaTypography.h2)
-Text('Heading 3', style: TectaTypography.h3)
-Text('Heading 4', style: TectaTypography.h4)
-Text('Heading 5', style: TectaTypography.h5)
-Text('Heading 6', style: TectaTypography.h6)''',
+            code: '''Text('Heading 1', style: TcTypography.h1)
+Text('Heading 2', style: TcTypography.h2)
+Text('Heading 3', style: TcTypography.h3)
+Text('Heading 4', style: TcTypography.h4)
+Text('Heading 5', style: TcTypography.h5)
+Text('Heading 6', style: TcTypography.h6)''',
             overview: Column(
               children: [
                 _buildTypographyCard(
                   context: context,
                   variantName: 'H1 - Display',
-                  style: TectaTypography.h1,
+                  style: TcTypography.h1,
                   desc: 'Size: 40, Bold (700)',
                   sampleText: 'Lorem Ipsum',
                 ),
@@ -57,7 +57,7 @@ Text('Heading 6', style: TectaTypography.h6)''',
                 _buildTypographyCard(
                   context: context,
                   variantName: 'H2 - Title Large',
-                  style: TectaTypography.h2,
+                  style: TcTypography.h2,
                   desc: 'Size: 32, Bold (700)',
                   sampleText: 'Lorem Ipsum Dolor',
                 ),
@@ -65,7 +65,7 @@ Text('Heading 6', style: TectaTypography.h6)''',
                 _buildTypographyCard(
                   context: context,
                   variantName: 'H3 - Title Medium',
-                  style: TectaTypography.h3,
+                  style: TcTypography.h3,
                   desc: 'Size: 24, Bold (700)',
                   sampleText: 'Consectetur Adipiscing',
                 ),
@@ -73,7 +73,7 @@ Text('Heading 6', style: TectaTypography.h6)''',
                 _buildTypographyCard(
                   context: context,
                   variantName: 'H4 - Title Small',
-                  style: TectaTypography.h4,
+                  style: TcTypography.h4,
                   desc: 'Size: 20, Bold (700)',
                   sampleText: 'Sed Do Eiusmod Tempor',
                 ),
@@ -81,7 +81,7 @@ Text('Heading 6', style: TectaTypography.h6)''',
                 _buildTypographyCard(
                   context: context,
                   variantName: 'H5 - Subtitle 1',
-                  style: TectaTypography.h5,
+                  style: TcTypography.h5,
                   desc: 'Size: 18, SemiBold (600)',
                   sampleText: 'Incididunt Ut Labore',
                 ),
@@ -89,7 +89,7 @@ Text('Heading 6', style: TectaTypography.h6)''',
                 _buildTypographyCard(
                   context: context,
                   variantName: 'H6 - Subtitle 2',
-                  style: TectaTypography.h6,
+                  style: TcTypography.h6,
                   desc: 'Size: 16, SemiBold (600)',
                   sampleText: 'Et Dolore Magna Aliqua',
                 ),
@@ -100,14 +100,14 @@ Text('Heading 6', style: TectaTypography.h6)''',
             title: 'Subtitles',
             note:
                 'Subtitle styles are designed to accompany headings — not replace them. subtitle1 is ideal for section intros, while subtitle2 pairs well with form labels and metadata rows.',
-            code: '''Text('Subtitle 1', style: TectaTypography.subtitle1)
-Text('Subtitle 2', style: TectaTypography.subtitle2)''',
+            code: '''Text('Subtitle 1', style: TcTypography.subtitle1)
+Text('Subtitle 2', style: TcTypography.subtitle2)''',
             overview: Column(
               children: [
                 _buildTypographyCard(
                   context: context,
                   variantName: 'Subtitle 1',
-                  style: TectaTypography.subtitle1,
+                  style: TcTypography.subtitle1,
                   desc: 'Size: 16, SemiBold (600)',
                   sampleText: 'Ut Enim Ad Minim Veniam',
                 ),
@@ -115,7 +115,7 @@ Text('Subtitle 2', style: TectaTypography.subtitle2)''',
                 _buildTypographyCard(
                   context: context,
                   variantName: 'Subtitle 2',
-                  style: TectaTypography.subtitle2,
+                  style: TcTypography.subtitle2,
                   desc: 'Size: 14, SemiBold (600)',
                   sampleText: 'Quis Nostrud Exercitation',
                 ),
@@ -125,14 +125,14 @@ Text('Subtitle 2', style: TectaTypography.subtitle2)''',
           ShowcaseSection(
             title: 'Body Text',
             note: 'Body text variants handle normal reading paragraphs. body1 is standard for larger viewport page articles, while body2 is optimized for dashboard elements, forms, and general listings.',
-            code: '''Text('Body 1', style: TectaTypography.body1)
-Text('Body 2', style: TectaTypography.body2)''',
+            code: '''Text('Body 1', style: TcTypography.body1)
+Text('Body 2', style: TcTypography.body2)''',
             overview: Column(
               children: [
                 _buildTypographyCard(
                   context: context,
                   variantName: 'Body 1',
-                  style: TectaTypography.body1,
+                  style: TcTypography.body1,
                   desc: 'Size: 16, Regular (400)',
                   sampleText:
                       'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.',
@@ -141,7 +141,7 @@ Text('Body 2', style: TectaTypography.body2)''',
                 _buildTypographyCard(
                   context: context,
                   variantName: 'Body 2',
-                  style: TectaTypography.body2,
+                  style: TcTypography.body2,
                   desc: 'Size: 14, Regular (400)',
                   sampleText:
                       'Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.',
@@ -153,14 +153,14 @@ Text('Body 2', style: TectaTypography.body2)''',
             title: 'Caption & Overline',
             note:
                 'Avoid using caption or overline as standalone body copy — these are supplementary styles intended for timestamps, helper hints, and tag labels where space is constrained.',
-            code: '''Text('Caption', style: TectaTypography.caption)
-Text('OVERLINE', style: TectaTypography.overline)''',
+            code: '''Text('Caption', style: TcTypography.caption)
+Text('OVERLINE', style: TcTypography.overline)''',
             overview: Column(
               children: [
                 _buildTypographyCard(
                   context: context,
                   variantName: 'Caption',
-                  style: TectaTypography.caption,
+                  style: TcTypography.caption,
                   desc: 'Size: 12, Regular (400)',
                   sampleText: 'Duis aute irure dolor in reprehenderit in voluptate.',
                 ),
@@ -168,7 +168,7 @@ Text('OVERLINE', style: TectaTypography.overline)''',
                 _buildTypographyCard(
                   context: context,
                   variantName: 'Overline',
-                  style: TectaTypography.overline,
+                  style: TcTypography.overline,
                   desc: 'Size: 12, Bold (700), Spaced',
                   sampleText: 'LOREM IPSUM DOLOR SIT',
                 ),
@@ -191,7 +191,7 @@ Text('OVERLINE', style: TectaTypography.overline)''',
 
     // Resolve color dynamically for the showcase text
     final resolvedStyle = style.copyWith(
-      color: TectaColors.grey700,
+      color: TcColors.grey700,
     );
 
     return Container(
@@ -199,7 +199,7 @@ Text('OVERLINE', style: TectaTypography.overline)''',
       decoration: BoxDecoration(
         color: theme.cardColor,
         borderRadius: BorderRadius.circular(16.0),
-        border: Border.all(color: TectaColors.grey200),
+        border: Border.all(color: TcColors.grey200),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -209,8 +209,8 @@ Text('OVERLINE', style: TectaTypography.overline)''',
             children: [
               Text(
                 variantName,
-                style: (theme.textTheme.labelMedium ?? TectaTypography.subtitle2).copyWith(
-                  color: TectaColors.grey500,
+                style: (theme.textTheme.labelMedium ?? TcTypography.subtitle2).copyWith(
+                  color: TcColors.grey500,
                   fontWeight: FontWeight.w600,
                   fontSize: 12,
                 ),
@@ -219,15 +219,15 @@ Text('OVERLINE', style: TectaTypography.overline)''',
                 child: Text(
                   desc,
                   textAlign: TextAlign.right,
-                  style: (theme.textTheme.labelMedium ?? TectaTypography.subtitle2).copyWith(
-                    color: TectaColors.grey500,
+                  style: (theme.textTheme.labelMedium ?? TcTypography.subtitle2).copyWith(
+                    color: TcColors.grey500,
                     fontSize: 12,
                   ),
                 ),
               ),
             ],
           ),
-          Divider(height: 24, thickness: 0.8, color: TectaColors.grey300.withValues(alpha: 0.4)),
+          Divider(height: 24, thickness: 0.8, color: TcColors.grey300.withValues(alpha: 0.4)),
           Text(
             sampleText,
             style: resolvedStyle,

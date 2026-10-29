@@ -22,35 +22,35 @@ class _SegmentedControlShowcasePageState extends State<SegmentedControlShowcaseP
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
       decoration: BoxDecoration(
-        color: isSelected ? TectaColors.primaryMain : TectaColors.grey200,
+        color: isSelected ? TcColors.primaryMain : TcColors.grey200,
         borderRadius: BorderRadius.circular(6),
       ),
       child: Text(
         text,
-        style: TectaTypography.caption.copyWith(
+        style: TcTypography.caption.copyWith(
           fontSize: 10,
           fontWeight: FontWeight.bold,
-          color: isSelected ? Colors.white : TectaColors.grey600,
+          color: isSelected ? Colors.white : TcColors.grey600,
         ),
       ),
     );
   }
 
-  final List<TectaSegmentedOption> _standardOptions = const [
-    TectaSegmentedOption(label: 'Day'),
-    TectaSegmentedOption(label: 'Week'),
-    TectaSegmentedOption(label: 'Month'),
+  final List<TcSegmentedOption> _standardOptions = const [
+    TcSegmentedOption(label: 'Day'),
+    TcSegmentedOption(label: 'Week'),
+    TcSegmentedOption(label: 'Month'),
   ];
 
-  final List<TectaSegmentedOption> _iconOptions = const [
-    TectaSegmentedOption(label: 'List', icon: Icons.format_list_bulleted),
-    TectaSegmentedOption(label: 'Grid', icon: Icons.grid_view_rounded),
+  final List<TcSegmentedOption> _iconOptions = const [
+    TcSegmentedOption(label: 'List', icon: Icons.format_list_bulleted),
+    TcSegmentedOption(label: 'Grid', icon: Icons.grid_view_rounded),
   ];
 
-  final List<TectaSegmentedOption> _customOptions = const [
-    TectaSegmentedOption(label: 'Personal'),
-    TectaSegmentedOption(label: 'Work'),
-    TectaSegmentedOption(label: 'Shared'),
+  final List<TcSegmentedOption> _customOptions = const [
+    TcSegmentedOption(label: 'Personal'),
+    TcSegmentedOption(label: 'Work'),
+    TcSegmentedOption(label: 'Shared'),
   ];
 
   void _showFeedback(String message) {
@@ -71,8 +71,8 @@ class _SegmentedControlShowcasePageState extends State<SegmentedControlShowcaseP
           : AppBar(
               title: Text(
                 'Segmented Control',
-                style: TectaTypography.h4.copyWith(
-                  color: isDark ? Colors.white : TectaColors.grey800,
+                style: TcTypography.h4.copyWith(
+                  color: isDark ? Colors.white : TcColors.grey800,
                 ),
               ),
               leading: IconButton(
@@ -91,19 +91,19 @@ class _SegmentedControlShowcasePageState extends State<SegmentedControlShowcaseP
         sections: [
           ShowcaseSection(
             title: 'Standard Segmented Control',
-            note: 'A clean tab switch replacement that lets users choose between options dynamically. TectaSegmentedControl includes premium sliding layouts.',
-            code: '''TectaSegmentedControl(
+            note: 'A clean tab switch replacement that lets users choose between options dynamically. TcSegmentedControl includes premium sliding layouts.',
+            code: '''TcSegmentedControl(
   options: const [
-    TectaSegmentedOption(label: 'Day'),
-    TectaSegmentedOption(label: 'Week'),
-    TectaSegmentedOption(label: 'Month'),
+    TcSegmentedOption(label: 'Day'),
+    TcSegmentedOption(label: 'Week'),
+    TcSegmentedOption(label: 'Month'),
   ],
   selectedIndex: _standardIndex,
   onValueChanged: (index) => setState(() => _standardIndex = index),
 )''',
             overview: SizedBox(
               width: 320,
-              child: TectaSegmentedControl(
+              child: TcSegmentedControl(
                 options: _standardOptions,
                 selectedIndex: _standardIndex,
                 onValueChanged: (index) {
@@ -116,17 +116,17 @@ class _SegmentedControlShowcasePageState extends State<SegmentedControlShowcaseP
           ShowcaseSection(
             title: 'With Icons',
             note: 'Add icons to clarify options or create pure icon switches with modern indicators.',
-            code: '''TectaSegmentedControl(
+            code: '''TcSegmentedControl(
   options: const [
-    TectaSegmentedOption(label: 'List', icon: Icons.format_list_bulleted),
-    TectaSegmentedOption(label: 'Grid', icon: Icons.grid_view_rounded),
+    TcSegmentedOption(label: 'List', icon: Icons.format_list_bulleted),
+    TcSegmentedOption(label: 'Grid', icon: Icons.grid_view_rounded),
   ],
   selectedIndex: _iconIndex,
   onValueChanged: (index) => setState(() => _iconIndex = index),
 )''',
             overview: SizedBox(
               width: 240,
-              child: TectaSegmentedControl(
+              child: TcSegmentedControl(
                 options: _iconOptions,
                 selectedIndex: _iconIndex,
                 onValueChanged: (index) {
@@ -139,7 +139,7 @@ class _SegmentedControlShowcasePageState extends State<SegmentedControlShowcaseP
           ShowcaseSection(
             title: 'Custom Palette (Purple & Orange)',
             note: 'Easily override standard styling tokens: background, indicator, text, and active text colors.',
-            code: '''TectaSegmentedControl(
+            code: '''TcSegmentedControl(
   options: _options,
   selectedIndex: _index,
   backgroundColor: Colors.deepPurple.shade50,
@@ -154,7 +154,7 @@ class _SegmentedControlShowcasePageState extends State<SegmentedControlShowcaseP
               children: [
                 SizedBox(
                   width: 300,
-                  child: TectaSegmentedControl(
+                  child: TcSegmentedControl(
                     options: _customOptions,
                     selectedIndex: _customIndex,
                     backgroundColor: isDark ? Colors.deepPurple.withValues(alpha: 0.15) : Colors.deepPurple.shade50,
@@ -169,7 +169,7 @@ class _SegmentedControlShowcasePageState extends State<SegmentedControlShowcaseP
                 ),
                 SizedBox(
                   width: 300,
-                  child: TectaSegmentedControl(
+                  child: TcSegmentedControl(
                     options: _standardOptions,
                     selectedIndex: _standardIndex,
                     backgroundColor: isDark ? Colors.orange.withValues(alpha: 0.15) : Colors.orange.shade50,
@@ -187,7 +187,7 @@ class _SegmentedControlShowcasePageState extends State<SegmentedControlShowcaseP
           ShowcaseSection(
             title: 'With Count Badges',
             note: 'Incorporate custom trailing or leading widgets (like numerical badges) inside segmented options.',
-            code: '''TectaSegmentedOption(
+            code: '''TcSegmentedOption(
   label: 'All',
   trailing: Container(
     padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
@@ -196,17 +196,17 @@ class _SegmentedControlShowcasePageState extends State<SegmentedControlShowcaseP
 )''',
             overview: SizedBox(
               width: 420,
-              child: TectaSegmentedControl(
+              child: TcSegmentedControl(
                 options: [
-                  TectaSegmentedOption(
+                  TcSegmentedOption(
                     label: 'All',
                     trailing: _buildBadge('10', _badgeIndex == 0),
                   ),
-                  TectaSegmentedOption(
+                  TcSegmentedOption(
                     label: 'Active',
                     trailing: _buildBadge('6', _badgeIndex == 1),
                   ),
-                  TectaSegmentedOption(
+                  TcSegmentedOption(
                     label: 'System',
                     trailing: _buildBadge('4', _badgeIndex == 2),
                   ),
@@ -221,7 +221,7 @@ class _SegmentedControlShowcasePageState extends State<SegmentedControlShowcaseP
           ShowcaseSection(
             title: 'Fully Custom Pill Size',
             note: 'Pass height, padding, border radius, and indicator corner geometry configuration to create pill switches.',
-            code: '''TectaSegmentedControl(
+            code: '''TcSegmentedControl(
   options: _options,
   height: 48.0,
   outerPadding: 6.0,
@@ -231,7 +231,7 @@ class _SegmentedControlShowcasePageState extends State<SegmentedControlShowcaseP
 )''',
             overview: SizedBox(
               width: 360,
-              child: TectaSegmentedControl(
+              child: TcSegmentedControl(
                 options: _customOptions,
                 selectedIndex: _customSizeIndex,
                 onValueChanged: (index) {
@@ -242,24 +242,24 @@ class _SegmentedControlShowcasePageState extends State<SegmentedControlShowcaseP
                 itemPadding: const EdgeInsets.symmetric(horizontal: 16.0),
                 borderRadius: BorderRadius.circular(24.0),
                 indicatorBorderRadius: BorderRadius.circular(20.0),
-                backgroundColor: TectaColors.primaryMain.withValues(alpha: 0.1),
-                indicatorColor: TectaColors.primaryMain,
+                backgroundColor: TcColors.primaryMain.withValues(alpha: 0.1),
+                indicatorColor: TcColors.primaryMain,
                 selectedTextColor: Colors.white,
-                textColor: TectaColors.primaryMain,
+                textColor: TcColors.primaryMain,
               ),
             ),
           ),
           ShowcaseSection(
             title: 'Disabled State',
             note: 'Set isEnabled flag to false to freeze interaction overlays while preserving active selection highlights.',
-            code: '''TectaSegmentedControl(
+            code: '''TcSegmentedControl(
   options: _options,
   isEnabled: false,
   onValueChanged: (index) => {},
 )''',
             overview: SizedBox(
               width: 320,
-              child: TectaSegmentedControl(
+              child: TcSegmentedControl(
                 options: _standardOptions,
                 selectedIndex: _disabledIndex,
                 isEnabled: false,

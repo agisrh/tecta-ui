@@ -12,10 +12,10 @@ class ProgressShowcasePage extends StatelessWidget {
     final isDark = theme.brightness == Brightness.dark;
 
     final googleColors = [
-      TectaColors.infoMain,
-      TectaColors.errorMain,
-      TectaColors.warningMain,
-      TectaColors.successMain,
+      TcColors.infoMain,
+      TcColors.errorMain,
+      TcColors.warningMain,
+      TcColors.successMain,
     ];
 
     return Scaffold(
@@ -24,8 +24,8 @@ class ProgressShowcasePage extends StatelessWidget {
           : AppBar(
               title: Text(
                 'Progress',
-                style: TectaTypography.h4.copyWith(
-                  color: isDark ? Colors.white : TectaColors.grey800,
+                style: TcTypography.h4.copyWith(
+                  color: isDark ? Colors.white : TcColors.grey800,
                 ),
               ),
               leading: IconButton(
@@ -45,14 +45,14 @@ class ProgressShowcasePage extends StatelessWidget {
           ShowcaseSection(
             title: 'Google Multi-Color Spinners',
             note: 'Pass a list of colors to cycle track colors smoothly during continuous animation rotations.',
-            code: '''TectaCircularProgress(
+            code: '''TcCircularProgress(
   size: 40,
   strokeWidth: 4,
   colors: [Colors.blue, Colors.red, Colors.yellow, Colors.green],
 )''',
             overview: Row(
               children: [
-                TectaCircularProgress(size: 40, strokeWidth: 4, colors: googleColors),
+                TcCircularProgress(size: 40, strokeWidth: 4, colors: googleColors),
                 const SizedBox(width: 32),
                 Expanded(
                   child: Column(
@@ -60,10 +60,10 @@ class ProgressShowcasePage extends StatelessWidget {
                     children: [
                       Text(
                         'Cycling linear progress bar track:',
-                        style: TextStyle(fontSize: 12, color: isDark ? Colors.white54 : TectaColors.grey500),
+                        style: TextStyle(fontSize: 12, color: isDark ? Colors.white54 : TcColors.grey500),
                       ),
                       const SizedBox(height: 8),
-                      TectaLinearProgress(height: 6, colors: googleColors),
+                      TcLinearProgress(height: 6, colors: googleColors),
                     ],
                   ),
                 ),
@@ -74,31 +74,31 @@ class ProgressShowcasePage extends StatelessWidget {
             title: 'Circular Indicators',
             note: 'Support custom sizes, stroke thickness, solid colors, and determinate values.',
             code: '''// Indeterminate
-TectaCircularProgress(size: 40, color: Colors.blue)
+TcCircularProgress(size: 40, color: Colors.blue)
 
 // Determinate (75%)
-TectaCircularProgress(value: 0.75, size: 40)''',
+TcCircularProgress(value: 0.75, size: 40)''',
             overview: Wrap(
               spacing: 24,
               runSpacing: 16,
               crossAxisAlignment: WrapCrossAlignment.center,
               children: [
-                const TectaCircularProgress(size: 24, strokeWidth: 3),
-                const TectaCircularProgress(
+                const TcCircularProgress(size: 24, strokeWidth: 3),
+                const TcCircularProgress(
                   size: 40,
                   strokeWidth: 4,
-                  color: TectaColors.infoMain,
+                  color: TcColors.infoMain,
                 ),
-                const TectaCircularProgress(
+                const TcCircularProgress(
                   size: 56,
                   strokeWidth: 5,
-                  color: TectaColors.successMain,
+                  color: TcColors.successMain,
                 ),
-                TectaCircularProgress(
+                TcCircularProgress(
                   value: 0.75,
                   size: 44,
                   strokeWidth: 4.5,
-                  color: TectaColors.warningMain,
+                  color: TcColors.warningMain,
                 ),
               ],
             ),
@@ -107,23 +107,23 @@ TectaCircularProgress(value: 0.75, size: 40)''',
             title: 'Linear Indicators',
             note: 'Linear tracks with standard or custom heights and optional determinate values to track process completion.',
             code: '''// Indeterminate linear
-TectaLinearProgress(height: 4)
+TcLinearProgress(height: 4)
 
 // Determinate linear (40%)
-TectaLinearProgress(value: 0.40, color: Colors.green)''',
+TcLinearProgress(value: 0.40, color: Colors.green)''',
             overview: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                const TectaLinearProgress(),
+                const TcLinearProgress(),
                 const SizedBox(height: 16),
-                const TectaLinearProgress(color: TectaColors.infoMain, height: 4),
+                const TcLinearProgress(color: TcColors.infoMain, height: 4),
                 const SizedBox(height: 24),
                 Text(
                   'Upload progress: 85%',
-                  style: TextStyle(fontSize: 12, color: isDark ? Colors.white54 : TectaColors.grey500),
+                  style: TextStyle(fontSize: 12, color: isDark ? Colors.white54 : TcColors.grey500),
                 ),
                 const SizedBox(height: 8),
-                const TectaLinearProgress(value: 0.85, color: TectaColors.successMain, height: 8),
+                const TcLinearProgress(value: 0.85, color: TcColors.successMain, height: 8),
               ],
             ),
           ),

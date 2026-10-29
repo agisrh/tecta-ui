@@ -17,8 +17,8 @@ class LabelShowcasePage extends StatelessWidget {
           : AppBar(
               title: Text(
                 'Label',
-                style: TectaTypography.h4.copyWith(
-                  color: isDark ? Colors.white : TectaColors.grey800,
+                style: TcTypography.h4.copyWith(
+                  color: isDark ? Colors.white : TcColors.grey800,
                 ),
               ),
               leading: IconButton(
@@ -37,34 +37,34 @@ class LabelShowcasePage extends StatelessWidget {
         sections: [
           ShowcaseSection(
             title: 'Visual Variants',
-            note: 'TectaLabel is a badge indicator available in four variants: Filled (high contrast), Outlined (clean borders), Soft (tinted opacity background), and Inverted.',
+            note: 'TcLabel is a badge indicator available in four variants: Filled (high contrast), Outlined (clean borders), Soft (tinted opacity background), and Inverted.',
             code: '''// Filled
-TectaLabel(variant: TectaLabelVariant.filled, label: 'Filled')
+TcLabel(variant: TcLabelVariant.filled, label: 'Filled')
 
 // Outlined
-TectaLabel(variant: TectaLabelVariant.outlined, label: 'Outlined')
+TcLabel(variant: TcLabelVariant.outlined, label: 'Outlined')
 
 // Soft
-TectaLabel(variant: TectaLabelVariant.soft, label: 'Soft')
+TcLabel(variant: TcLabelVariant.soft, label: 'Soft')
 
 // Inverted
-TectaLabel(variant: TectaLabelVariant.inverted, label: 'Inverted')''',
+TcLabel(variant: TcLabelVariant.inverted, label: 'Inverted')''',
             overview: Wrap(
               spacing: 12,
               runSpacing: 12,
               crossAxisAlignment: WrapCrossAlignment.center,
               children: [
-                const TectaLabel(text: 'Primary Filled', variant: TectaLabelVariant.filled, color: TectaColors.primaryMain),
-                const TectaLabel(text: 'Primary Outlined', variant: TectaLabelVariant.outlined, color: TectaColors.primaryMain),
-                const TectaLabel(text: 'Primary Soft', variant: TectaLabelVariant.soft, color: TectaColors.primaryMain),
-                const TectaLabel(text: 'Primary Inverted', variant: TectaLabelVariant.inverted, color: TectaColors.primaryMain),
+                const TcLabel(text: 'Primary Filled', variant: TcLabelVariant.filled, color: TcColors.primaryMain),
+                const TcLabel(text: 'Primary Outlined', variant: TcLabelVariant.outlined, color: TcColors.primaryMain),
+                const TcLabel(text: 'Primary Soft', variant: TcLabelVariant.soft, color: TcColors.primaryMain),
+                const TcLabel(text: 'Primary Inverted', variant: TcLabelVariant.inverted, color: TcColors.primaryMain),
               ],
             ),
           ),
           ShowcaseSection(
             title: 'With Icons',
             note: 'Prepend startIcon or append endIcon to highlight warnings, statuses, or category indicators.',
-            code: '''TectaLabel(
+            code: '''TcLabel(
   text: 'Success',
   startIcon: Icon(Icons.check),
 )''',
@@ -73,22 +73,22 @@ TectaLabel(variant: TectaLabelVariant.inverted, label: 'Inverted')''',
               runSpacing: 12,
               crossAxisAlignment: WrapCrossAlignment.center,
               children: const [
-                TectaLabel(
+                TcLabel(
                   text: 'Approved',
-                  variant: TectaLabelVariant.filled,
-                  color: TectaColors.successMain,
+                  variant: TcLabelVariant.filled,
+                  color: TcColors.successMain,
                   startIcon: Icon(Icons.check_circle_rounded),
                 ),
-                TectaLabel(
+                TcLabel(
                   text: 'Alert Triggered',
-                  variant: TectaLabelVariant.outlined,
-                  color: TectaColors.errorMain,
+                  variant: TcLabelVariant.outlined,
+                  color: TcColors.errorMain,
                   startIcon: Icon(Icons.warning_amber_rounded),
                 ),
-                TectaLabel(
+                TcLabel(
                   text: 'Share Info',
-                  variant: TectaLabelVariant.soft,
-                  color: TectaColors.infoMain,
+                  variant: TcLabelVariant.soft,
+                  color: TcColors.infoMain,
                   endIcon: Icon(Icons.share_outlined),
                 ),
               ],
@@ -97,18 +97,18 @@ TectaLabel(variant: TectaLabelVariant.inverted, label: 'Inverted')''',
           ShowcaseSection(
             title: 'Semantic Palette Tones',
             note: 'Avail all design system semantic colors: Primary, Secondary, Success, Info, Warning, Error.',
-            code: '''TectaLabel(
+            code: '''TcLabel(
   text: 'Warning',
-  color: TectaColors.warningMain,
+  color: TcColors.warningMain,
 )''',
             overview: Wrap(
               spacing: 10,
               runSpacing: 10,
               children: [
-                const TectaLabel(text: 'Info Status', variant: TectaLabelVariant.soft, color: TectaColors.infoMain),
-                const TectaLabel(text: 'Success Completed', variant: TectaLabelVariant.soft, color: TectaColors.successMain),
-                const TectaLabel(text: 'Warning Pending', variant: TectaLabelVariant.soft, color: TectaColors.warningMain),
-                const TectaLabel(text: 'Critical Error', variant: TectaLabelVariant.soft, color: TectaColors.errorMain),
+                const TcLabel(text: 'Info Status', variant: TcLabelVariant.soft, color: TcColors.infoMain),
+                const TcLabel(text: 'Success Completed', variant: TcLabelVariant.soft, color: TcColors.successMain),
+                const TcLabel(text: 'Warning Pending', variant: TcLabelVariant.soft, color: TcColors.warningMain),
+                const TcLabel(text: 'Critical Error', variant: TcLabelVariant.soft, color: TcColors.errorMain),
               ],
             ),
           ),

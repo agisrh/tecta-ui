@@ -25,7 +25,7 @@ class _SwitchPlaygroundState extends State<SwitchPlayground> {
 import 'package:flutter/material.dart';
 
 Widget build(BuildContext context) {
-  return TectaSwitch(
+  return TcSwitch(
     label: 'Enable Dark Mode',
     value: false,
     onChanged: (val) {},
@@ -51,7 +51,7 @@ Widget build(BuildContext context) {
       preview: Column(
         mainAxisSize: MainAxisSize.min,
         children: [
-          TectaSwitch(
+          TcSwitch(
             label: _labelText,
             value: _checkedValue,
             onChanged: _disabledValue

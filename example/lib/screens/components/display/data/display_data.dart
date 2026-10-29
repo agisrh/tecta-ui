@@ -18,7 +18,7 @@ ShowcaseCategory buildDisplayCategory() {
         description:
             'Compact interactive elements used to represent inputs, attributes, filters, or actions in a clean and organized layout.',
         icon: Icons.tag_outlined,
-        iconColor: TectaColors.errorMain,
+        iconColor: TcColors.errorMain,
         builder: (context) => const ChipShowcasePage(),
       ),
       ShowcaseItem(
@@ -26,7 +26,7 @@ ShowcaseCategory buildDisplayCategory() {
         description:
             'Visual badges used to highlight statuses, categories, or key metadata, providing instant context at a quick glance.',
         icon: Icons.label_important_outline,
-        iconColor: TectaColors.secondaryMain,
+        iconColor: TcColors.secondaryMain,
         builder: (context) => const LabelShowcasePage(),
       ),
       ShowcaseItem(
@@ -34,7 +34,7 @@ ShowcaseCategory buildDisplayCategory() {
         description:
             'Collapsible content panels that allow users to expand and collapse sections, saving vertical screen real estate.',
         icon: Icons.view_day_outlined,
-        iconColor: TectaColors.primaryMain,
+        iconColor: TcColors.primaryMain,
         builder: (context) => const AccordionShowcasePage(),
       ),
       ShowcaseItem(
@@ -42,7 +42,7 @@ ShowcaseCategory buildDisplayCategory() {
         description:
             'Flexible container surfaces used to group related information, media, and actions into distinct visual modules.',
         icon: Icons.credit_card_outlined,
-        iconColor: TectaColors.secondaryMain,
+        iconColor: TcColors.secondaryMain,
         builder: (context) => const CardShowcasePage(),
       ),
       ShowcaseItem(
@@ -50,7 +50,7 @@ ShowcaseCategory buildDisplayCategory() {
         description:
             'Thin visual rules used to separate content sections, establish visual grouping, and improve overall layout readability.',
         icon: Icons.horizontal_rule_rounded,
-        iconColor: TectaColors.grey500,
+        iconColor: TcColors.grey500,
         builder: (context) => const DividerShowcasePage(),
       ),
       ShowcaseItem(
@@ -58,7 +58,7 @@ ShowcaseCategory buildDisplayCategory() {
         description:
             'Navigation controls that organize content across different views or sub-pages within the same high-level context.',
         icon: Icons.tab_unselected_rounded,
-        iconColor: TectaColors.primaryMain,
+        iconColor: TcColors.primaryMain,
         builder: (context) => const TabsShowcasePage(),
       ),
       ShowcaseItem(
@@ -66,7 +66,7 @@ ShowcaseCategory buildDisplayCategory() {
         description:
             'Chronological step indicators designed to display process workflows, order tracking, or historical event progress.',
         icon: Icons.timeline_rounded,
-        iconColor: TectaColors.secondaryMain,
+        iconColor: TcColors.secondaryMain,
         builder: (context) => const TimelineShowcasePage(),
       ),
     ],

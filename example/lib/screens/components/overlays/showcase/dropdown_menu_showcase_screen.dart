@@ -11,25 +11,25 @@ class DropdownMenuShowcasePage extends StatefulWidget {
 }
 
 class _DropdownMenuShowcasePageState extends State<DropdownMenuShowcasePage> {
-  final List<TectaDropdownItem> _contextItems = const [
-    TectaDropdownItem(label: 'Edit', icon: Icons.edit_outlined),
-    TectaDropdownItem(label: 'Share', icon: Icons.share_outlined),
-    TectaDropdownItem(label: 'Delete', icon: Icons.delete_outline, isDestructive: true),
+  final List<TcDropdownItem> _contextItems = const [
+    TcDropdownItem(label: 'Edit', icon: Icons.edit_outlined),
+    TcDropdownItem(label: 'Share', icon: Icons.share_outlined),
+    TcDropdownItem(label: 'Delete', icon: Icons.delete_outline, isDestructive: true),
   ];
 
-  final List<TectaDropdownItem> _profileItems = [
-    const TectaDropdownItem(label: 'My Profile', icon: Icons.person_outline),
-    const TectaDropdownItem(label: 'Account Settings', icon: Icons.settings_outlined),
-    TectaDropdownItem.divider(),
-    const TectaDropdownItem(label: 'Logout', icon: Icons.logout_rounded, isDestructive: true),
+  final List<TcDropdownItem> _profileItems = [
+    const TcDropdownItem(label: 'My Profile', icon: Icons.person_outline),
+    const TcDropdownItem(label: 'Account Settings', icon: Icons.settings_outlined),
+    TcDropdownItem.divider(),
+    const TcDropdownItem(label: 'Logout', icon: Icons.logout_rounded, isDestructive: true),
   ];
 
-  final List<TectaDropdownItem> _disabledItems = [
-    const TectaDropdownItem(label: 'Download PDF', icon: Icons.picture_as_pdf_outlined),
-    const TectaDropdownItem(
+  final List<TcDropdownItem> _disabledItems = [
+    const TcDropdownItem(label: 'Download PDF', icon: Icons.picture_as_pdf_outlined),
+    const TcDropdownItem(
         label: 'Download CSV (Premium)', icon: Icons.table_chart_outlined, isEnabled: false),
-    TectaDropdownItem.divider(),
-    const TectaDropdownItem(label: 'Print', icon: Icons.print_outlined),
+    TcDropdownItem.divider(),
+    const TcDropdownItem(label: 'Print', icon: Icons.print_outlined),
   ];
 
   void _showFeedback(String message) {
@@ -50,8 +50,8 @@ class _DropdownMenuShowcasePageState extends State<DropdownMenuShowcasePage> {
           : AppBar(
               title: Text(
                 'Dropdown Menu',
-                style: TectaTypography.h4.copyWith(
-                  color: isDark ? Colors.white : TectaColors.grey800,
+                style: TcTypography.h4.copyWith(
+                  color: isDark ? Colors.white : TcColors.grey800,
                 ),
               ),
               leading: IconButton(
@@ -70,11 +70,11 @@ class _DropdownMenuShowcasePageState extends State<DropdownMenuShowcasePage> {
         sections: [
           ShowcaseSection(
             title: 'Contextual Actions',
-            note: 'TectaDropdownMenu attaches contextual operation panels anchored to specific interactive trigger widgets.',
-            code: '''TectaDropdownMenu(
+            note: 'TcDropdownMenu attaches contextual operation panels anchored to specific interactive trigger widgets.',
+            code: '''TcDropdownMenu(
   items: const [
-    TectaDropdownItem(label: 'Edit', icon: Icons.edit),
-    TectaDropdownItem(label: 'Delete', isDestructive: true),
+    TcDropdownItem(label: 'Edit', icon: Icons.edit),
+    TcDropdownItem(label: 'Delete', isDestructive: true),
   ],
   onItemSelected: (index) => handleSelection(index),
   child: Icon(Icons.more_vert),
@@ -82,8 +82,8 @@ class _DropdownMenuShowcasePageState extends State<DropdownMenuShowcasePage> {
             overview: Row(
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
               children: [
-                Text('Card options trigger:', style: TextStyle(color: isDark ? Colors.white70 : TectaColors.grey700)),
-                TectaDropdownMenu(
+                Text('Card options trigger:', style: TextStyle(color: isDark ? Colors.white70 : TcColors.grey700)),
+                TcDropdownMenu(
                   items: _contextItems,
                   onItemSelected: (index) {
                     _showFeedback('Selected Action: ${_contextItems[index].label}');
@@ -91,10 +91,10 @@ class _DropdownMenuShowcasePageState extends State<DropdownMenuShowcasePage> {
                   child: Container(
                     padding: const EdgeInsets.all(8.0),
                     decoration: BoxDecoration(
-                      color: isDark ? Colors.white.withValues(alpha: 0.1) : TectaColors.grey200,
+                      color: isDark ? Colors.white.withValues(alpha: 0.1) : TcColors.grey200,
                       shape: BoxShape.circle,
                     ),
-                    child: Icon(Icons.more_vert_rounded, size: 20, color: isDark ? Colors.white70 : TectaColors.grey700),
+                    child: Icon(Icons.more_vert_rounded, size: 20, color: isDark ? Colors.white70 : TcColors.grey700),
                   ),
                 ),
               ],
@@ -102,19 +102,19 @@ class _DropdownMenuShowcasePageState extends State<DropdownMenuShowcasePage> {
           ),
           ShowcaseSection(
             title: 'Profile Menu (with Divider)',
-            note: 'Add items and structure categories cleanly using dividing rules with TectaDropdownItem.divider().',
-            code: '''TectaDropdownMenu(
+            note: 'Add items and structure categories cleanly using dividing rules with TcDropdownItem.divider().',
+            code: '''TcDropdownMenu(
   items: [
-    TectaDropdownItem(label: 'Profile'),
-    TectaDropdownItem.divider(),
-    TectaDropdownItem(label: 'Logout', isDestructive: true),
+    TcDropdownItem(label: 'Profile'),
+    TcDropdownItem.divider(),
+    TcDropdownItem(label: 'Logout', isDestructive: true),
   ],
 )''',
             overview: Row(
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
               children: [
-                Text('Avatar profile trigger:', style: TextStyle(color: isDark ? Colors.white70 : TectaColors.grey700)),
-                TectaDropdownMenu(
+                Text('Avatar profile trigger:', style: TextStyle(color: isDark ? Colors.white70 : TcColors.grey700)),
+                TcDropdownMenu(
                   items: _profileItems,
                   onItemSelected: (index) {
                     final item = _profileItems[index];
@@ -122,7 +122,7 @@ class _DropdownMenuShowcasePageState extends State<DropdownMenuShowcasePage> {
                       _showFeedback('Clicked: ${item.label}');
                     }
                   },
-                  child: const TectaAvatar(
+                  child: const TcAvatar(
                     size: 40.0,
                     image: NetworkImage(
                       'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=200',
@@ -135,20 +135,20 @@ class _DropdownMenuShowcasePageState extends State<DropdownMenuShowcasePage> {
           ShowcaseSection(
             title: 'Disabled Option Items',
             note: 'Deactivate specific options inside the list by setting isEnabled to false on the individual items.',
-            code: '''TectaDropdownItem(
+            code: '''TcDropdownItem(
   label: 'Download CSV (Premium)',
   isEnabled: false,
 )''',
             overview: Row(
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
               children: [
-                Text('Export options dropdown:', style: TextStyle(color: isDark ? Colors.white70 : TectaColors.grey700)),
-                TectaDropdownMenu(
+                Text('Export options dropdown:', style: TextStyle(color: isDark ? Colors.white70 : TcColors.grey700)),
+                TcDropdownMenu(
                   items: _disabledItems,
                   onItemSelected: (index) {
                     _showFeedback('Selected Export: ${_disabledItems[index].label}');
                   },
-                  child: const TectaButton(
+                  child: const TcButton(
                     label: 'Export Data',
                     icon: Icon(Icons.download_rounded),
                   ),

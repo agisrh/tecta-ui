@@ -88,7 +88,7 @@ class ColorsPlaygroundDocs extends StatelessWidget {
         _buildDocRow('width', 'double', 'Width of the preview container. (e.g. 200)'),
         _buildDocRow('height', 'double', 'Height of the preview container. (e.g. 200)'),
         _buildDocRow('borderRadius', 'double', 'Radius of corners via BorderRadius.circular(R). (e.g. 16)'),
-        _buildDocRow('TectaColors.<name>', 'Color', 'Tecta palette colors: primaryMain, secondaryMain, successMain, warningMain, errorMain, infoMain (plus Light/Lighter/Dark/Darker variants).'),
+        _buildDocRow('TcColors.<name>', 'Color', 'Tc palette colors: primaryMain, secondaryMain, successMain, warningMain, errorMain, infoMain (plus Light/Lighter/Dark/Darker variants).'),
       ],
     );
   }

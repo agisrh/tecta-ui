@@ -18,18 +18,18 @@ class ButtonPlayground extends StatefulWidget {
 
 class _ButtonPlaygroundState extends State<ButtonPlayground> {
   String _btnLabel = 'Get started';
-  TectaButtonVariant _btnVariant = TectaButtonVariant.contained;
-  TectaButtonSize _btnSize = TectaButtonSize.medium;
+  TcButtonVariant _btnVariant = TcButtonVariant.contained;
+  TcButtonSize _btnSize = TcButtonSize.medium;
   bool _btnLoading = false;
   bool _btnHasIcon = false;
 
   final String _defaultCode = '''import 'package:tecta_ui/tecta_ui.dart';
 
 Widget build(BuildContext context) {
-  return TectaButton(
+  return TcButton(
     label: 'Get started',
-    variant: TectaButtonVariant.contained,
-    size: TectaButtonSize.medium,
+    variant: TcButtonVariant.contained,
+    size: TcButtonSize.medium,
     loading: false,
     hasIcon: false,
   );
@@ -37,8 +37,8 @@ Widget build(BuildContext context) {
 
   void _onCodeChanged(String code) {
     setState(() {
-      _btnVariant = ButtonPlaygroundParser.parseVariant(code, TectaButtonVariant.contained);
-      _btnSize = ButtonPlaygroundParser.parseSize(code, TectaButtonSize.medium);
+      _btnVariant = ButtonPlaygroundParser.parseVariant(code, TcButtonVariant.contained);
+      _btnSize = ButtonPlaygroundParser.parseSize(code, TcButtonSize.medium);
       _btnLoading = ButtonPlaygroundParser.parseLoading(code, false);
       _btnHasIcon = ButtonPlaygroundParser.parseHasIcon(code, false);
       _btnLabel = ButtonPlaygroundParser.parseLabel(code, 'Get started');
@@ -53,12 +53,12 @@ Widget build(BuildContext context) {
       onTemplateChanged: widget.onTemplateChanged,
       docContent: const ButtonPlaygroundDocs(),
       onCodeChanged: _onCodeChanged,
-      preview: TectaButton(
+      preview: TcButton(
         label: _btnLabel,
         variant: _btnVariant,
         size: _btnSize,
         loading: _btnLoading,
-        color: TectaColors.primaryMain,
+        color: TcColors.primaryMain,
         icon: _btnHasIcon ? const Icon(SolarLinearIcons.letter) : null,
         onPressed: () {},
       ),

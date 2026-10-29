@@ -14,14 +14,14 @@ class TemplatesTabScreen extends StatelessWidget {
           Center(
             child: ConstrainedBox(
               constraints: const BoxConstraints(maxWidth: 500),
-              child: TectaEmptyState(
+              child: TcEmptyState(
                 title: 'Blocks & Layouts Coming Soon',
                 description:
-                    'We are crafting a collection of beautiful, ready-to-use page layouts, dashboards, SaaS landing pages, and auth suites built entirely with Tecta UI components.',
+                    'We are crafting a collection of beautiful, ready-to-use page layouts, dashboards, SaaS landing pages, and auth suites built entirely with Tc UI components.',
                 iconData: Icons.widgets_outlined,
-                action: TectaButton(
+                action: TcButton(
                   label: 'Stay Tuned',
-                  color: TectaColors.primaryMain,
+                  color: TcColors.primaryMain,
                   onPressed: () {},
                 ),
               ),

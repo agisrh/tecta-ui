@@ -7,26 +7,26 @@ class DialogShowcasePage extends StatelessWidget {
   const DialogShowcasePage({super.key});
 
   void _showAlertConfirmation(BuildContext context, bool isDark) {
-    showTectaDialog(
+    showTcDialog(
       context,
-      child: TectaDialog(
+      child: TcDialog(
         title: "Use Google's location service?",
         content: Text(
           'Let Google help apps determine location. This means sending anonymous location data to Google, even when no apps are running.',
-          style: TectaTypography.body2.copyWith(color: isDark ? Colors.white60 : TectaColors.grey600),
+          style: TcTypography.body2.copyWith(color: isDark ? Colors.white60 : TcColors.grey600),
         ),
         actions: [
           TextButton(
             onPressed: () => Navigator.pop(context),
             child: const Text(
               'Disagree',
-              style: TextStyle(color: TectaColors.errorMain, fontWeight: FontWeight.bold),
+              style: TextStyle(color: TcColors.errorMain, fontWeight: FontWeight.bold),
             ),
           ),
-          TectaButton(
+          TcButton(
             label: 'Agree',
-            color: TectaColors.primaryMain,
-            size: TectaButtonSize.small,
+            color: TcColors.primaryMain,
+            size: TcButtonSize.small,
             onPressed: () => Navigator.pop(context),
           ),
         ],
@@ -35,9 +35,9 @@ class DialogShowcasePage extends StatelessWidget {
   }
 
   void _showFormDialog(BuildContext context, bool isDark) {
-    showTectaDialog(
+    showTcDialog(
       context,
-      child: TectaDialog(
+      child: TcDialog(
         title: 'Subscribe',
         content: Column(
           mainAxisSize: MainAxisSize.min,
@@ -45,10 +45,10 @@ class DialogShowcasePage extends StatelessWidget {
           children: [
             Text(
               'To subscribe to this website, please enter your email address here. We will send updates occasionally.',
-              style: TectaTypography.body2.copyWith(color: isDark ? Colors.white60 : TectaColors.grey600),
+              style: TcTypography.body2.copyWith(color: isDark ? Colors.white60 : TcColors.grey600),
             ),
             const SizedBox(height: 16.0),
-            const TectaTextField(
+            const TcTextField(
               label: 'Email Address',
               suffixIcon: Icon(Icons.mail),
             ),
@@ -59,10 +59,10 @@ class DialogShowcasePage extends StatelessWidget {
             onPressed: () => Navigator.pop(context),
             child: const Text('Cancel'),
           ),
-          TectaButton(
+          TcButton(
             label: 'Subscribe',
-            color: TectaColors.primaryMain,
-            size: TectaButtonSize.small,
+            color: TcColors.primaryMain,
+            size: TcButtonSize.small,
             onPressed: () => Navigator.pop(context),
           ),
         ],
@@ -71,9 +71,9 @@ class DialogShowcasePage extends StatelessWidget {
   }
 
   void _showScrollableDialog(BuildContext context, bool isDark) {
-    showTectaDialog(
+    showTcDialog(
       context,
-      child: TectaDialog(
+      child: TcDialog(
         title: 'Terms of Service',
         scrollable: true,
         content: Column(
@@ -83,16 +83,16 @@ class DialogShowcasePage extends StatelessWidget {
               padding: const EdgeInsets.only(bottom: 12.0),
               child: Text(
                 '${index + 1}. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam ac convallis lacus. Curabitur vel erat vel eros sollicitudin condimentum eu ac risus. Integer vestibulum, nisl sed pretium pretium, mauris lectus hendrerit metus, quis vestibulum metus dolor vitae lorem.',
-                style: TectaTypography.body2.copyWith(color: isDark ? Colors.white60 : TectaColors.grey600),
+                style: TcTypography.body2.copyWith(color: isDark ? Colors.white60 : TcColors.grey600),
               ),
             );
           }),
         ),
         actions: [
-          TectaButton(
+          TcButton(
             label: 'Close',
-            color: TectaColors.grey800,
-            size: TectaButtonSize.small,
+            color: TcColors.grey800,
+            size: TcButtonSize.small,
             onPressed: () => Navigator.pop(context),
           ),
         ],
@@ -103,11 +103,11 @@ class DialogShowcasePage extends StatelessWidget {
   void _showFullscreenDialog(BuildContext context) {
     bool vibrate = true;
 
-    showTectaDialog(
+    showTcDialog(
       context,
       child: StatefulBuilder(
         builder: (context, setState) {
-          return TectaDialog(
+          return TcDialog(
             isFullscreen: true,
             title: 'Settings',
             onClose: () => Navigator.pop(context),
@@ -127,7 +127,7 @@ class DialogShowcasePage extends StatelessWidget {
                 const Divider(height: 1),
                 ListTile(
                   title: const Text('Vibrate for calls'),
-                  trailing: TectaSwitch(
+                  trailing: TcSwitch(
                     value: vibrate,
                     onChanged: (val) {
                       setState(() {
@@ -161,8 +161,8 @@ class DialogShowcasePage extends StatelessWidget {
           : AppBar(
               title: Text(
                 'Dialog',
-                style: TectaTypography.h4.copyWith(
-                  color: isDark ? Colors.white : TectaColors.grey800,
+                style: TcTypography.h4.copyWith(
+                  color: isDark ? Colors.white : TcColors.grey800,
                 ),
               ),
               leading: IconButton(
@@ -182,58 +182,58 @@ class DialogShowcasePage extends StatelessWidget {
           ShowcaseSection(
             title: 'Alert Dialog',
             note: 'Standard alert confirmation layout wrapping title, description, and action button rows.',
-            code: '''showTectaDialog(
+            code: '''showTcDialog(
   context,
-  child: TectaDialog(
+  child: TcDialog(
     title: 'Confirm deletion?',
     content: Text('This action cannot be undone.'),
     actions: [
       TextButton(onPressed: () => {}, child: Text('Cancel')),
-      TectaButton(label: 'Delete', onPressed: () => {}),
+      TcButton(label: 'Delete', onPressed: () => {}),
     ],
   ),
 )''',
-            overview: TectaButton(
+            overview: TcButton(
               label: 'Trigger Alert Dialog',
               onPressed: () => _showAlertConfirmation(context, isDark),
             ),
           ),
           ShowcaseSection(
             title: 'Form Input Dialog',
-            note: 'Pass forms, text fields, or options inside the content slot of TectaDialog.',
-            code: '''TectaDialog(
+            note: 'Pass forms, text fields, or options inside the content slot of TcDialog.',
+            code: '''TcDialog(
   title: 'Input Form',
   content: Column(
-    children: [TectaTextField(...)],
+    children: [TcTextField(...)],
   ),
 )''',
-            overview: TectaButton(
+            overview: TcButton(
               label: 'Trigger Form Dialog',
-              color: TectaColors.successMain,
+              color: TcColors.successMain,
               onPressed: () => _showFormDialog(context, isDark),
             ),
           ),
           ShowcaseSection(
             title: 'Scrollable Long Content',
             note: 'Set scrollable parameter to true to automatically wrap dialog contents inside a scrolling viewport.',
-            code: '''TectaDialog(
+            code: '''TcDialog(
   scrollable: true,
   content: Column(...),
 )''',
-            overview: TectaButton(
+            overview: TcButton(
               label: 'Trigger Scrollable Dialog',
-              color: TectaColors.warningMain,
+              color: TcColors.warningMain,
               onPressed: () => _showScrollableDialog(context, isDark),
             ),
           ),
           ShowcaseSection(
             title: 'Fullscreen Viewport',
             note: 'Set isFullscreen to true to stretch the dialog to occupy the full screen width and height.',
-            code: '''TectaDialog(
+            code: '''TcDialog(
   isFullscreen: true,
   content: ListView(...),
 )''',
-            overview: TectaButton(
+            overview: TcButton(
               label: 'Trigger Fullscreen Dialog',
               color: Colors.purple,
               onPressed: () => _showFullscreenDialog(context),

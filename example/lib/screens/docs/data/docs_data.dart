@@ -20,7 +20,7 @@ class DocsData {
       text,
       style: TextStyle(
         fontSize: 14.5,
-        color: isDark ? Colors.white70 : TectaColors.grey600,
+        color: isDark ? Colors.white70 : TcColors.grey600,
         height: 1.6,
       ),
     );
@@ -28,7 +28,7 @@ class DocsData {
 
   static Widget noteCard(bool isDark, String label, Color accentColor, IconData icon, String text) {
     final effectiveAccent = isDark 
-        ? (accentColor == TectaColors.primaryMain ? const Color(0xFF64B5F6) : accentColor)
+        ? (accentColor == TcColors.primaryMain ? const Color(0xFF64B5F6) : accentColor)
         : accentColor;
 
     return Container(
@@ -59,7 +59,7 @@ class DocsData {
                     text: text,
                     style: TextStyle(
                       fontSize: 13, 
-                      color: isDark ? Colors.white70 : TectaColors.grey800, 
+                      color: isDark ? Colors.white70 : TcColors.grey800, 
                       height: 1.5,
                     ),
                   ),
@@ -93,25 +93,25 @@ class DocsData {
           width: 140,
           padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
           decoration: BoxDecoration(
-            color: isDark ? Colors.white.withValues(alpha: 0.04) : TectaColors.grey100,
+            color: isDark ? Colors.white.withValues(alpha: 0.04) : TcColors.grey100,
             borderRadius: BorderRadius.circular(10),
             border: Border.all(
-                color: isDark ? Colors.white.withValues(alpha: 0.08) : TectaColors.grey200),
+                color: isDark ? Colors.white.withValues(alpha: 0.08) : TcColors.grey200),
           ),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Icon(icon, size: 20, color: TectaColors.primaryMain),
+              Icon(icon, size: 20, color: TcColors.primaryMain),
               const SizedBox(height: 8),
               Text(name,
                   style: TextStyle(
                       fontSize: 13,
                       fontWeight: FontWeight.w700,
-                      color: isDark ? Colors.white : TectaColors.grey800)),
+                      color: isDark ? Colors.white : TcColors.grey800)),
               const SizedBox(height: 2),
               Text(category,
                   style: TextStyle(
-                      fontSize: 11, color: isDark ? Colors.white38 : TectaColors.grey400)),
+                      fontSize: 11, color: isDark ? Colors.white38 : TcColors.grey400)),
             ],
           ),
         );
@@ -133,7 +133,7 @@ class DocsData {
                 width: 8,
                 height: 8,
                 decoration: BoxDecoration(
-                  color: TectaColors.secondaryMain,
+                  color: TcColors.secondaryMain,
                   shape: BoxShape.circle,
                 ),
               ),
@@ -147,13 +147,13 @@ class DocsData {
                         style: TextStyle(
                             fontSize: 14,
                             fontWeight: FontWeight.w700,
-                            color: isDark ? Colors.white : TectaColors.grey800),
+                            color: isDark ? Colors.white : TcColors.grey800),
                       ),
                       TextSpan(
                         text: desc,
                         style: TextStyle(
                             fontSize: 14,
-                            color: isDark ? Colors.white60 : TectaColors.grey600,
+                            color: isDark ? Colors.white60 : TcColors.grey600,
                             height: 1.5),
                       ),
                     ],
@@ -173,7 +173,7 @@ class DocsData {
         id: 'installation',
         title: 'Installation',
         contentBuilder: (ctx, isDark) => [
-          desc(isDark, 'Add Tecta UI to your Flutter project using flutter pub add:'),
+          desc(isDark, 'Add Tc UI to your Flutter project using flutter pub add:'),
           const SizedBox(height: 16),
           const SyntaxHighlightedCode(code: 'flutter pub add tecta_ui'),
           const SizedBox(height: 16),
@@ -192,7 +192,7 @@ class DocsData {
         title: 'Quick Start',
         contentBuilder: (ctx, isDark) => [
           desc(isDark,
-              'Import the package and wrap your app with TectaTheme to enable light/dark theming:'),
+              'Import the package and wrap your app with TcTheme to enable light/dark theming:'),
           const SizedBox(height: 16),
           const SyntaxHighlightedCode(code: '''import 'package:flutter/material.dart';
 import 'package:tecta_ui/tecta_ui.dart';
@@ -205,14 +205,14 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      theme: TectaTheme.lightTheme,
-      darkTheme: TectaTheme.darkTheme,
+      theme: TcTheme.lightTheme,
+      darkTheme: TcTheme.darkTheme,
       themeMode: ThemeMode.system,
       home: Scaffold(
         body: Center(
-          child: TectaButton(
-            label: 'Hello Tecta',
-            variant: TectaButtonVariant.contained,
+          child: TcButton(
+            label: 'Hello Tc',
+            variant: TcButtonVariant.contained,
             onPressed: () {},
           ),
         ),
@@ -227,14 +227,14 @@ class MyApp extends StatelessWidget {
         title: 'Theming & Colors',
         contentBuilder: (ctx, isDark) => [
           desc(isDark,
-              'Tecta UI uses a semantic color system based on Material 3 tokens. Each role (primary, secondary, info, success, warning, error) has main, light, and dark variants:'),
+              'Tc UI uses a semantic color system based on Material 3 tokens. Each role (primary, secondary, info, success, warning, error) has main, light, and dark variants:'),
           const SizedBox(height: 16),
           const SyntaxHighlightedCode(code: '''// Accessing color tokens
-Color primary = TectaColors.primaryMain;
-Color surface = TectaColors.grey100;
+Color primary = TcColors.primaryMain;
+Color surface = TcColors.grey100;
 
-// 1. Build a custom Tecta theme with custom brand colors
-final customTheme = TectaTheme.buildTheme(
+// 1. Build a custom Tc theme with custom brand colors
+final customTheme = TcTheme.buildTheme(
   brightness: Brightness.light,
   primaryColor: Colors.teal,       // Custom primary
   secondaryColor: Colors.pink,    // Custom secondary
@@ -254,7 +254,7 @@ final standardTheme = ThemeData(
             'TIP',
             const Color(0xFF7C3AED),
             Icons.auto_awesome_rounded,
-            'Always reference colors via TectaColors tokens — never use hardcoded hex values. This ensures full compatibility with future palette updates and light/dark theme switching.',
+            'Always reference colors via TcColors tokens — never use hardcoded hex values. This ensures full compatibility with future palette updates and light/dark theme switching.',
           ),
         ],
       ),
@@ -263,21 +263,21 @@ final standardTheme = ThemeData(
         title: 'Typography',
         contentBuilder: (ctx, isDark) => [
           desc(isDark,
-              'Tecta UI ships a fluid type scale from display headings to captions. All styles bind automatically to the active ThemeData:'),
+              'Tc UI ships a fluid type scale from display headings to captions. All styles bind automatically to the active ThemeData:'),
           const SizedBox(height: 16),
           const SyntaxHighlightedCode(code: '''// Heading styles
-Text('Display', style: TectaTypography.h1),
-Text('Title Large', style: TectaTypography.h2),
-Text('Title Medium', style: TectaTypography.h3),
+Text('Display', style: TcTypography.h1),
+Text('Title Large', style: TcTypography.h2),
+Text('Title Medium', style: TcTypography.h3),
 
 // Body and utility
-Text('Body', style: TectaTypography.body1),
-Text('Caption', style: TectaTypography.caption),
-Text('OVERLINE', style: TectaTypography.overline),
+Text('Body', style: TcTypography.body1),
+Text('Caption', style: TcTypography.caption),
+Text('OVERLINE', style: TcTypography.overline),
 
 // Override individual properties
-Text('Custom', style: TectaTypography.h4.copyWith(
-  color: TectaColors.primaryMain,
+Text('Custom', style: TcTypography.h4.copyWith(
+  color: TcColors.primaryMain,
   letterSpacing: 0.5,
 )),'''),
         ],
@@ -287,7 +287,7 @@ Text('Custom', style: TectaTypography.h4.copyWith(
         title: 'Responsive Layout',
         contentBuilder: (ctx, isDark) => [
           desc(isDark,
-              'Tecta UI adapts to screen sizes. Use MediaQuery or LayoutBuilder to swap between desktop and mobile layouts:'),
+              'Tc UI adapts to screen sizes. Use MediaQuery or LayoutBuilder to swap between desktop and mobile layouts:'),
           const SizedBox(height: 16),
           const SyntaxHighlightedCode(code: '''// Using MediaQuery
 final width = MediaQuery.of(context).size.width;
@@ -310,7 +310,7 @@ LayoutBuilder(
           noteCard(
             isDark,
             'INFO',
-            TectaColors.primaryMain,
+            TcColors.primaryMain,
             Icons.info_outline_rounded,
             'The recommended breakpoints are: mobile < 600px, tablet 600–1024px, desktop ≥ 1024px. These align with Material Design 3 adaptive layout guidelines.',
           ),
@@ -321,27 +321,27 @@ LayoutBuilder(
         title: 'TECTA_SPECS.md',
         contentBuilder: (ctx, isDark) => [
           desc(isDark,
-              'The TECTA_SPECS.md file at the project root provides structured, AI-ready constructor signatures for all Tecta UI components. It enables AI coding assistants and developers to generate accurate UI layouts with correct prop usage:'),
+              'The TECTA_SPECS.md file at the project root provides structured, AI-ready constructor signatures for all Tc UI components. It enables AI coding assistants and developers to generate accurate UI layouts with correct prop usage:'),
           const SizedBox(height: 16),
           const SyntaxHighlightedCode(code: '''# File: /TECTA_SPECS.md
 
-// Example — TectaButton spec:
-const TectaButton({
+// Example — TcButton spec:
+const TcButton({
   super.key,
   required String label,
-  TectaButtonVariant variant = TectaButtonVariant.contained,
-  TectaButtonSize size = TectaButtonSize.medium,
+  TcButtonVariant variant = TcButtonVariant.contained,
+  TcButtonSize size = TcButtonSize.medium,
   bool loading = false,
   bool hasIcon = false,
   VoidCallback? onPressed,
 });
 
-// Example — TectaAlert spec:
-const TectaAlert({
+// Example — TcAlert spec:
+const TcAlert({
   super.key,
   required String message,
-  TectaAlertVariant variant = TectaAlertVariant.soft,
-  TectaAlertSeverity severity = TectaAlertSeverity.info,
+  TcAlertVariant variant = TcAlertVariant.soft,
+  TcAlertSeverity severity = TcAlertSeverity.info,
   VoidCallback? onClose,
 });'''),
           const SizedBox(height: 16),
@@ -350,7 +350,7 @@ const TectaAlert({
             'TIP',
             const Color(0xFF7C3AED),
             Icons.auto_awesome_rounded,
-            'When using AI assistants (e.g. GitHub Copilot, Cursor, Antigravity), paste the relevant TECTA_SPECS.md section as context. This dramatically improves code generation accuracy for Tecta UI components.',
+            'When using AI assistants (e.g. GitHub Copilot, Cursor, Antigravity), paste the relevant TECTA_SPECS.md section as context. This dramatically improves code generation accuracy for Tc UI components.',
           ),
         ],
       ),
@@ -359,7 +359,7 @@ const TectaAlert({
         title: 'Playground',
         contentBuilder: (ctx, isDark) => [
           desc(isDark,
-              'The Playground tab provides an interactive code editor for experimenting with Tecta UI tokens in real time. It includes:'),
+              'The Playground tab provides an interactive code editor for experimenting with Tc UI tokens in real time. It includes:'),
           const SizedBox(height: 16),
           featureList(isDark, [
             ('Live Preview', 'Instantly renders your changes as you type'),

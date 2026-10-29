@@ -16,26 +16,26 @@ class _PickerShowcasePageState extends State<PickerShowcasePage> {
   DateTime? _rangeStart = DateTime.now();
   DateTime? _rangeEnd = DateTime.now().add(const Duration(days: 5));
 
-  late final List<TectaCalendarEvent> _mockEvents = [
-    TectaCalendarEvent(
+  late final List<TcCalendarEvent> _mockEvents = [
+    TcCalendarEvent(
       id: '1',
       title: 'Team Meeting',
       color: Colors.blue,
       date: DateTime.now(),
     ),
-    TectaCalendarEvent(
+    TcCalendarEvent(
       id: '2',
       title: 'Annual Leave',
       color: Colors.red,
       date: DateTime.now(),
     ),
-    TectaCalendarEvent(
+    TcCalendarEvent(
       id: '3',
       title: 'Overtime Sync',
       color: Colors.green,
       date: DateTime.now(),
     ),
-    TectaCalendarEvent(
+    TcCalendarEvent(
       id: '4',
       title: 'Support Shift',
       color: Colors.orange,
@@ -67,8 +67,8 @@ class _PickerShowcasePageState extends State<PickerShowcasePage> {
           : AppBar(
               title: Text(
                 'DatePicker & TimePicker',
-                style: TectaTypography.h4.copyWith(
-                  color: isDark ? Colors.white : TectaColors.grey800,
+                style: TcTypography.h4.copyWith(
+                  color: isDark ? Colors.white : TcColors.grey800,
                 ),
               ),
               leading: IconButton(
@@ -87,10 +87,10 @@ class _PickerShowcasePageState extends State<PickerShowcasePage> {
         sections: [
           ShowcaseSection(
             title: 'Inline Calendar (Single Select)',
-            note: 'TectaCalendar provides a full monthly grid view supporting events, customized highlight styles, and single date selection.',
-            code: '''TectaCalendar(
+            note: 'TcCalendar provides a full monthly grid view supporting events, customized highlight styles, and single date selection.',
+            code: '''TcCalendar(
   selectedDate: _selectedDate,
-  selectionMode: TectaCalendarSelectionMode.single,
+  selectionMode: TcCalendarSelectionMode.single,
   events: _mockEvents,
   onDateSelected: (date) {
     setState(() => _selectedDate = date);
@@ -98,9 +98,9 @@ class _PickerShowcasePageState extends State<PickerShowcasePage> {
 )''',
             overview: SizedBox(
               width: 400,
-              child: TectaCalendar(
+              child: TcCalendar(
                 selectedDate: _selectedDate,
-                selectionMode: TectaCalendarSelectionMode.single,
+                selectionMode: TcCalendarSelectionMode.single,
                 events: _mockEvents,
                 onDateSelected: (date) {
                   setState(() {
@@ -114,10 +114,10 @@ class _PickerShowcasePageState extends State<PickerShowcasePage> {
           ShowcaseSection(
             title: 'Inline Calendar (Range Select)',
             note: 'Enable range selection to pick start and end dates with custom highlight colors between selection thresholds.',
-            code: '''TectaCalendar(
+            code: '''TcCalendar(
   rangeStartDate: _rangeStart,
   rangeEndDate: _rangeEnd,
-  selectionMode: TectaCalendarSelectionMode.range,
+  selectionMode: TcCalendarSelectionMode.range,
   selectedColor: Colors.purple,
   rangeColor: Colors.purple.withValues(alpha: 0.12),
   onRangeSelected: (start, end) {
@@ -129,10 +129,10 @@ class _PickerShowcasePageState extends State<PickerShowcasePage> {
 )''',
             overview: SizedBox(
               width: 400,
-              child: TectaCalendar(
+              child: TcCalendar(
                 rangeStartDate: _rangeStart,
                 rangeEndDate: _rangeEnd,
-                selectionMode: TectaCalendarSelectionMode.range,
+                selectionMode: TcCalendarSelectionMode.range,
                 selectedColor: Colors.purple,
                 rangeColor: Colors.purple.withValues(alpha: 0.12),
                 onRangeSelected: (start, end) {
@@ -150,12 +150,12 @@ class _PickerShowcasePageState extends State<PickerShowcasePage> {
           ShowcaseSection(
             title: 'Month & Year Pickers',
             note: 'Compact inline selectors for month-only or year-only configurations, helpful for filters or analytical views.',
-            code: '''TectaMonthPicker(
+            code: '''TcMonthPicker(
   selectedMonth: _selectedMonth,
   onMonthSelected: (month) => setState(() => _selectedMonth = month),
 )
 
-TectaYearPicker(
+TcYearPicker(
   selectedYear: _selectedYear,
   onYearSelected: (year) => setState(() => _selectedYear = year),
 )''',
@@ -165,7 +165,7 @@ TectaYearPicker(
               children: [
                 SizedBox(
                   width: 320,
-                  child: TectaMonthPicker(
+                  child: TcMonthPicker(
                     selectedMonth: _selectedMonth,
                     onMonthSelected: (month) {
                       setState(() => _selectedMonth = month);
@@ -175,7 +175,7 @@ TectaYearPicker(
                 ),
                 SizedBox(
                   width: 320,
-                  child: TectaYearPicker(
+                  child: TcYearPicker(
                     selectedYear: _selectedYear,
                     onYearSelected: (year) {
                       setState(() => _selectedYear = year);
@@ -188,19 +188,19 @@ TectaYearPicker(
           ),
           ShowcaseSection(
             title: 'Time Pickers (Wheel vs Dial)',
-            note: 'TectaTimePicker supports both 24-hour and 12-hour AM/PM formats, with picker styles in Wheel (default scroll list) or Dial (clock face selector).',
+            note: 'TcTimePicker supports both 24-hour and 12-hour AM/PM formats, with picker styles in Wheel (default scroll list) or Dial (clock face selector).',
             code: '''// Wheel style (24h)
-TectaTimePicker(
+TcTimePicker(
   initialTime: _time,
-  format: TectaTimeFormat.h24,
+  format: TcTimeFormat.h24,
   onTimeChanged: (time) => setState(() => _time = time),
 )
 
 // Dial style (12h)
-TectaTimePicker(
+TcTimePicker(
   initialTime: _time12h,
-  format: TectaTimeFormat.h12,
-  style: TectaTimePickerStyle.dial,
+  format: TcTimeFormat.h12,
+  style: TcTimePickerStyle.dial,
   activeColor: Colors.purple,
   onTimeChanged: (time) => setState(() => _time12h = time),
 )''',
@@ -213,9 +213,9 @@ TectaTimePicker(
                   children: [
                     Text('Wheel (24H): ${_selectedTime.format(context)}', style: const TextStyle(fontWeight: FontWeight.bold)),
                     const SizedBox(height: 12),
-                    TectaTimePicker(
+                    TcTimePicker(
                       initialTime: _selectedTime,
-                      format: TectaTimeFormat.h24,
+                      format: TcTimeFormat.h24,
                       onTimeChanged: (time) {
                         setState(() => _selectedTime = time);
                       },
@@ -227,10 +227,10 @@ TectaTimePicker(
                   children: [
                     Text('Dial (12H): ${_selectedTime12h.format(context)}', style: const TextStyle(fontWeight: FontWeight.bold, color: Colors.purple)),
                     const SizedBox(height: 12),
-                    TectaTimePicker(
+                    TcTimePicker(
                       initialTime: _selectedTime12h,
-                      format: TectaTimeFormat.h12,
-                      style: TectaTimePickerStyle.dial,
+                      format: TcTimeFormat.h12,
+                      style: TcTimePickerStyle.dial,
                       activeColor: Colors.purple,
                       onTimeChanged: (time) {
                         setState(() => _selectedTime12h = time);
@@ -245,7 +245,7 @@ TectaTimePicker(
             title: 'Dialog Pickers',
             note: 'Invoke date, date-range, and time pickers inside premium dialog overlays helper methods.',
             code: '''// Show Date dialog
-final date = await showTectaDatePicker(
+final date = await showTcDatePicker(
   context: context,
   initialDate: DateTime.now(),
   firstDate: DateTime.now().subtract(Duration(days: 365)),
@@ -253,19 +253,19 @@ final date = await showTectaDatePicker(
 );
 
 // Show Time dialog
-final time = await showTectaTimePicker(
+final time = await showTcTimePicker(
   context: context,
   initialTime: TimeOfDay.now(),
-  style: TectaTimePickerStyle.wheel,
+  style: TcTimePickerStyle.wheel,
 );''',
             overview: Wrap(
               spacing: 16,
               runSpacing: 16,
               children: [
-                TectaButton(
+                TcButton(
                   label: 'Show Date Picker',
                   onPressed: () async {
-                    final date = await showTectaDatePicker(
+                    final date = await showTcDatePicker(
                       context: context,
                       initialDate: _selectedDate ?? DateTime.now(),
                       firstDate: DateTime.now().subtract(const Duration(days: 365)),
@@ -277,11 +277,11 @@ final time = await showTectaTimePicker(
                     }
                   },
                 ),
-                TectaButton(
+                TcButton(
                   label: 'Show Date Range Picker',
                   color: Colors.purple,
                   onPressed: () async {
-                    final range = await showTectaDateRangePicker(
+                    final range = await showTcDateRangePicker(
                       context: context,
                       initialStartDate: _rangeStart,
                       initialEndDate: _rangeEnd,
@@ -297,11 +297,11 @@ final time = await showTectaTimePicker(
                     }
                   },
                 ),
-                TectaButton(
+                TcButton(
                   label: 'Show Time Picker',
-                  color: TectaColors.successMain,
+                  color: TcColors.successMain,
                   onPressed: () async {
-                    final time = await showTectaTimePicker(
+                    final time = await showTcTimePicker(
                       context: context,
                       initialTime: _selectedTime,
                     );

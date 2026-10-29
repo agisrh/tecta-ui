@@ -37,7 +37,7 @@ class DocsSidebar extends StatelessWidget {
             style: TextStyle(
               fontSize: 11,
               fontWeight: FontWeight.w800,
-              color: isDark ? Colors.white70 : TectaColors.grey800,
+              color: isDark ? Colors.white70 : TcColors.grey800,
               letterSpacing: 1.0,
             ),
           ),
@@ -58,7 +58,7 @@ class DocsSidebar extends StatelessWidget {
                         height: 14,
                         decoration: BoxDecoration(
                           color:
-                              isSelected ? (isDark ? const Color(0xFFFF8C42) : TectaColors.secondaryMain) : Colors.transparent,
+                              isSelected ? (isDark ? const Color(0xFFFF8C42) : TcColors.secondaryMain) : Colors.transparent,
                           borderRadius: BorderRadius.circular(2),
                         ),
                       ),
@@ -70,8 +70,8 @@ class DocsSidebar extends StatelessWidget {
                             fontSize: 13,
                             fontWeight: isSelected ? FontWeight.w700 : FontWeight.w500,
                             color: isSelected
-                                ? (isDark ? const Color(0xFFFF8C42) : TectaColors.secondaryMain)
-                                : (isDark ? Colors.white54 : TectaColors.grey500),
+                                ? (isDark ? const Color(0xFFFF8C42) : TcColors.secondaryMain)
+                                : (isDark ? Colors.white54 : TcColors.grey500),
                           ),
                           child: Text(
                             '${index + 1} - ${sections[index].title}',

@@ -18,15 +18,15 @@ class TooltipPlayground extends StatefulWidget {
 
 class _TooltipPlaygroundState extends State<TooltipPlayground> {
   String _message = 'Helpful Tooltip message info!';
-  TectaTooltipPosition _position = TectaTooltipPosition.top;
+  TcTooltipPosition _position = TcTooltipPosition.top;
 
   final String _defaultCode = '''import 'package:tecta_ui/tecta_ui.dart';
 import 'package:flutter/material.dart';
 
 Widget build(BuildContext context) {
-  return TectaTooltip(
+  return TcTooltip(
     message: 'Helpful Tooltip message info!',
-    position: TectaTooltipPosition.top,
+    position: TcTooltipPosition.top,
     child: Text('Hover or Press Me'),
   );
 }''';
@@ -34,7 +34,7 @@ Widget build(BuildContext context) {
   void _onCodeChanged(String code) {
     setState(() {
       _message = TooltipPlaygroundParser.parseMessage(code, 'Helpful Tooltip message info!');
-      _position = TooltipPlaygroundParser.parsePosition(code, TectaTooltipPosition.top);
+      _position = TooltipPlaygroundParser.parsePosition(code, TcTooltipPosition.top);
     });
   }
 
@@ -47,13 +47,13 @@ Widget build(BuildContext context) {
       docContent: const TooltipPlaygroundDocs(),
       onCodeChanged: _onCodeChanged,
       preview: Center(
-        child: TectaTooltip(
+        child: TcTooltip(
           message: _message,
           position: _position,
           child: Container(
             padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 10),
             decoration: BoxDecoration(
-              color: TectaColors.primaryMain,
+              color: TcColors.primaryMain,
               borderRadius: BorderRadius.circular(8),
             ),
             child: const Text(

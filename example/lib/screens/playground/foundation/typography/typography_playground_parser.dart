@@ -3,17 +3,17 @@ import 'package:tecta_ui/tecta_ui.dart';
 
 class TypographyPlaygroundParser {
   static TextStyle parseStyle(String code, TextStyle defaultStyle) {
-    if (code.contains('TectaTypography.h1')) return TectaTypography.h1;
-    if (code.contains('TectaTypography.h2')) return TectaTypography.h2;
-    if (code.contains('TectaTypography.h3')) return TectaTypography.h3;
-    if (code.contains('TectaTypography.h4')) return TectaTypography.h4;
-    if (code.contains('TectaTypography.h5')) return TectaTypography.h5;
-    if (code.contains('TectaTypography.h6')) return TectaTypography.h6;
-    if (code.contains('TectaTypography.subtitle1')) return TectaTypography.subtitle1;
-    if (code.contains('TectaTypography.subtitle2')) return TectaTypography.subtitle2;
-    if (code.contains('TectaTypography.body1')) return TectaTypography.body1;
-    if (code.contains('TectaTypography.body2')) return TectaTypography.body2;
-    if (code.contains('TectaTypography.caption')) return TectaTypography.caption;
+    if (code.contains('TcTypography.h1')) return TcTypography.h1;
+    if (code.contains('TcTypography.h2')) return TcTypography.h2;
+    if (code.contains('TcTypography.h3')) return TcTypography.h3;
+    if (code.contains('TcTypography.h4')) return TcTypography.h4;
+    if (code.contains('TcTypography.h5')) return TcTypography.h5;
+    if (code.contains('TcTypography.h6')) return TcTypography.h6;
+    if (code.contains('TcTypography.subtitle1')) return TcTypography.subtitle1;
+    if (code.contains('TcTypography.subtitle2')) return TcTypography.subtitle2;
+    if (code.contains('TcTypography.body1')) return TcTypography.body1;
+    if (code.contains('TcTypography.body2')) return TcTypography.body2;
+    if (code.contains('TcTypography.caption')) return TcTypography.caption;
     return defaultStyle;
   }
 
@@ -26,7 +26,7 @@ class TypographyPlaygroundParser {
   }
 
   static String parseStyleName(String code, String defaultName) {
-    final match = RegExp(r'(TectaTypography\.[a-zA-Z0-9]+)').firstMatch(code);
+    final match = RegExp(r'(TcTypography\.[a-zA-Z0-9]+)').firstMatch(code);
     if (match != null && match.groupCount >= 1) {
       return match.group(1) ?? defaultName;
     }

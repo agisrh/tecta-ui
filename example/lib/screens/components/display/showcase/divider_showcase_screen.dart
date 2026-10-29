@@ -17,8 +17,8 @@ class DividerShowcasePage extends StatelessWidget {
           : AppBar(
               title: Text(
                 'Divider',
-                style: TectaTypography.h4.copyWith(
-                  color: isDark ? Colors.white : TectaColors.grey800,
+                style: TcTypography.h4.copyWith(
+                  color: isDark ? Colors.white : TcColors.grey800,
                 ),
               ),
               leading: IconButton(
@@ -37,57 +37,57 @@ class DividerShowcasePage extends StatelessWidget {
         sections: [
           ShowcaseSection(
             title: 'Horizontal Dividers',
-            note: 'TectaDivider supports horizontal separating lines with three styles: solid (default), dashed, and dotted.',
+            note: 'TcDivider supports horizontal separating lines with three styles: solid (default), dashed, and dotted.',
             code: '''// Solid
-TectaDivider()
+TcDivider()
 
 // Dashed
-TectaDivider(style: TectaDividerStyle.dashed)
+TcDivider(style: TcDividerStyle.dashed)
 
 // Dotted with custom color and thickness
-TectaDivider(
-  style: TectaDividerStyle.dotted,
+TcDivider(
+  style: TcDividerStyle.dotted,
   thickness: 3.0,
   color: Colors.blue,
 )''',
             overview: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text('Solid Divider (Default)', style: TextStyle(fontWeight: FontWeight.bold, color: isDark ? Colors.white70 : TectaColors.grey700)),
+                Text('Solid Divider (Default)', style: TextStyle(fontWeight: FontWeight.bold, color: isDark ? Colors.white70 : TcColors.grey700)),
                 const SizedBox(height: 8),
-                const TectaDivider(),
+                const TcDivider(),
                 const SizedBox(height: 24),
-                Text('Dashed Divider', style: TextStyle(fontWeight: FontWeight.bold, color: isDark ? Colors.white70 : TectaColors.grey700)),
+                Text('Dashed Divider', style: TextStyle(fontWeight: FontWeight.bold, color: isDark ? Colors.white70 : TcColors.grey700)),
                 const SizedBox(height: 8),
-                const TectaDivider(style: TectaDividerStyle.dashed),
+                const TcDivider(style: TcDividerStyle.dashed),
                 const SizedBox(height: 24),
-                Text('Dotted Divider (Thick)', style: TextStyle(fontWeight: FontWeight.bold, color: isDark ? Colors.white70 : TectaColors.grey700)),
+                Text('Dotted Divider (Thick)', style: TextStyle(fontWeight: FontWeight.bold, color: isDark ? Colors.white70 : TcColors.grey700)),
                 const SizedBox(height: 8),
-                const TectaDivider(style: TectaDividerStyle.dotted, thickness: 3.0),
+                const TcDivider(style: TcDividerStyle.dotted, thickness: 3.0),
               ],
             ),
           ),
           ShowcaseSection(
             title: 'Vertical Dividers',
             note: 'Switch orientation parameter to Axis.vertical to divide child rows inside Row/Flex layouts.',
-            code: '''TectaDivider(
+            code: '''TcDivider(
   orientation: Axis.vertical,
-  style: TectaDividerStyle.dashed,
+  style: TcDividerStyle.dashed,
 )''',
             overview: SizedBox(
               height: 60,
               child: Row(
                 mainAxisAlignment: MainAxisAlignment.spaceEvenly,
                 children: [
-                  Text('Item A', style: TextStyle(color: isDark ? Colors.white70 : TectaColors.grey700)),
-                  const TectaDivider(orientation: Axis.vertical),
-                  Text('Item B', style: TextStyle(color: isDark ? Colors.white70 : TectaColors.grey700)),
-                  const TectaDivider(
+                  Text('Item A', style: TextStyle(color: isDark ? Colors.white70 : TcColors.grey700)),
+                  const TcDivider(orientation: Axis.vertical),
+                  Text('Item B', style: TextStyle(color: isDark ? Colors.white70 : TcColors.grey700)),
+                  const TcDivider(
                     orientation: Axis.vertical,
-                    style: TectaDividerStyle.dashed,
-                    color: TectaColors.errorMain,
+                    style: TcDividerStyle.dashed,
+                    color: TcColors.errorMain,
                   ),
-                  Text('Item C', style: TextStyle(color: isDark ? Colors.white70 : TectaColors.grey700)),
+                  Text('Item C', style: TextStyle(color: isDark ? Colors.white70 : TcColors.grey700)),
                 ],
               ),
             ),
@@ -95,51 +95,51 @@ TectaDivider(
           ShowcaseSection(
             title: 'Dividers with Labels',
             note: 'Pass widget elements to label slot to embed text or icon markers, and set alignments to start, center (default), or end.',
-            code: '''TectaDivider(
+            code: '''TcDivider(
   label: Text('OR'),
 )
 
-TectaDivider(
-  labelAlignment: TectaDividerLabelAlignment.start,
+TcDivider(
+  labelAlignment: TcDividerLabelAlignment.start,
   label: Text('Start Label'),
 )''',
             overview: Column(
               children: [
-                TectaDivider(
+                TcDivider(
                   label: Text(
                     'OR',
-                    style: TectaTypography.caption.copyWith(
-                      color: isDark ? Colors.white38 : TectaColors.grey500,
+                    style: TcTypography.caption.copyWith(
+                      color: isDark ? Colors.white38 : TcColors.grey500,
                     ),
                   ),
                 ),
                 const SizedBox(height: 24),
-                TectaDivider(
-                  labelAlignment: TectaDividerLabelAlignment.start,
+                TcDivider(
+                  labelAlignment: TcDividerLabelAlignment.start,
                   label: Text(
                     'Section Header',
-                    style: TectaTypography.subtitle2.copyWith(
+                    style: TcTypography.subtitle2.copyWith(
                       fontWeight: FontWeight.bold,
-                      color: isDark ? Colors.white70 : TectaColors.grey800,
+                      color: isDark ? Colors.white70 : TcColors.grey800,
                     ),
                   ),
                 ),
                 const SizedBox(height: 24),
-                TectaDivider(
-                  labelAlignment: TectaDividerLabelAlignment.end,
+                TcDivider(
+                  labelAlignment: TcDividerLabelAlignment.end,
                   label: Row(
                     mainAxisSize: MainAxisSize.min,
                     children: [
                       const Icon(
                         Icons.info_outline_rounded,
                         size: 16,
-                        color: TectaColors.infoMain,
+                        color: TcColors.infoMain,
                       ),
                       const SizedBox(width: 4),
                       Text(
                         'Details',
-                        style: TectaTypography.caption.copyWith(
-                          color: TectaColors.infoMain,
+                        style: TcTypography.caption.copyWith(
+                          color: TcColors.infoMain,
                         ),
                       ),
                     ],

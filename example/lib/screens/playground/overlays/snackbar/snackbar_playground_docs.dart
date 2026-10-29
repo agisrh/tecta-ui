@@ -17,7 +17,7 @@ class SnackbarPlaygroundDocs extends StatelessWidget {
         children: [
           _buildRow('Property', 'Type', 'Description', isHeader: true),
           _buildRow('message', 'String', 'The message content shown in the notification toast'),
-          _buildRow('variant', 'TectaSnackbarVariant', 'Layout accent variant (minimal, info, success, warning, error)'),
+          _buildRow('variant', 'TcSnackbarVariant', 'Layout accent variant (minimal, info, success, warning, error)'),
           _buildRow('actionLabel', 'String?', 'Action button label text triggers action trigger callback'),
         ],
       ),

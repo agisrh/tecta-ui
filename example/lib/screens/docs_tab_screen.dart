@@ -141,7 +141,7 @@ class _DocsTabScreenState extends State<DocsTabScreen> {
             style: TextStyle(
               fontSize: 38,
               fontWeight: FontWeight.w900,
-              color: isDark ? Colors.white : TectaColors.grey900,
+              color: isDark ? Colors.white : TcColors.grey900,
               letterSpacing: -1.0,
             ),
           ),
@@ -150,7 +150,7 @@ class _DocsTabScreenState extends State<DocsTabScreen> {
             'Modular, highly customizable UI library for Flutter — built for enterprise dashboard experiences.',
             style: TextStyle(
               fontSize: 16,
-              color: isDark ? Colors.white70 : TectaColors.grey600,
+              color: isDark ? Colors.white70 : TcColors.grey600,
               height: 1.5,
             ),
           ),
@@ -174,7 +174,7 @@ class _DocsTabScreenState extends State<DocsTabScreen> {
                 style: TextStyle(
                   fontSize: 22,
                   fontWeight: FontWeight.w800,
-                  color: isDark ? Colors.white : TectaColors.grey900,
+                  color: isDark ? Colors.white : TcColors.grey900,
                   letterSpacing: -0.5,
                 ),
               ),
@@ -183,7 +183,7 @@ class _DocsTabScreenState extends State<DocsTabScreen> {
                 width: 36,
                 height: 3,
                 decoration: BoxDecoration(
-                  color: TectaColors.secondaryMain,
+                  color: TcColors.secondaryMain,
                   borderRadius: BorderRadius.circular(2),
                 ),
               ),

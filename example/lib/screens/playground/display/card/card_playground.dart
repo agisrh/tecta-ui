@@ -27,19 +27,19 @@ class _CardPlaygroundState extends State<CardPlayground> {
 import 'package:flutter/material.dart';
 
 Widget build(BuildContext context) {
-  return TectaCard(
+  return TcCard(
     padding: const EdgeInsets.all(24),
     header: Text(
       'Welcome',
-      style: TectaTypography.h5,
+      style: TcTypography.h5,
     ),
     content: Text(
       'Try out components in the code editor, open a ready-made template, and build your own theme in the theme editor — all in one place.',
     ),
     actions: [
-      TectaButton(
+      TcButton(
         label: 'Get started',
-        variant: TectaButtonVariant.contained,
+        variant: TcButtonVariant.contained,
         onPressed: () {},
       ),
     ],
@@ -66,7 +66,7 @@ Widget build(BuildContext context) {
       onCodeChanged: _onCodeChanged,
       preview: SizedBox(
         width: 400.0,
-        child: TectaCard(
+        child: TcCard(
           header: Padding(
             padding: EdgeInsets.fromLTRB(
                 _cardPadding,
@@ -78,7 +78,7 @@ Widget build(BuildContext context) {
               children: [
                 Text(
                   _cardTitle,
-                  style: TectaTypography.h5.copyWith(fontWeight: FontWeight.bold),
+                  style: TcTypography.h5.copyWith(fontWeight: FontWeight.bold),
                 ),
                 if (_cardHasDivider) ...[
                   const SizedBox(height: 12),
@@ -90,7 +90,7 @@ Widget build(BuildContext context) {
           padding: EdgeInsets.symmetric(horizontal: _cardPadding, vertical: _cardPadding / 2),
           content: Text(
             _cardContent,
-            style: TectaTypography.body2.copyWith(color: TectaColors.grey600),
+            style: TcTypography.body2.copyWith(color: TcColors.grey600),
           ),
           actions: [
             Padding(
@@ -98,10 +98,10 @@ Widget build(BuildContext context) {
               child: Row(
                 mainAxisAlignment: MainAxisAlignment.end,
                 children: [
-                  TectaButton(
+                  TcButton(
                     label: _cardButtonLabel,
-                    variant: TectaButtonVariant.contained,
-                    color: TectaColors.primaryMain,
+                    variant: TcButtonVariant.contained,
+                    color: TcColors.primaryMain,
                     onPressed: () {},
                   ),
                 ],

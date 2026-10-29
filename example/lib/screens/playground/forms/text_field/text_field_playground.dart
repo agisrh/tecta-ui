@@ -25,7 +25,7 @@ class _TextFieldPlaygroundState extends State<TextFieldPlayground> {
   final String _defaultCode = '''import 'package:tecta_ui/tecta_ui.dart';
 
 Widget build(BuildContext context) {
-  return TectaTextField(
+  return TcTextField(
     label: 'Email Address',
     placeholder: 'Enter your email...',
     helperText: 'We will never share your email.',
@@ -52,7 +52,7 @@ Widget build(BuildContext context) {
       onCodeChanged: _onCodeChanged,
       preview: SizedBox(
         width: 340,
-        child: TectaTextField(
+        child: TcTextField(
           label: _tfLabel,
           placeholder: _tfHint,
           helperText: _tfHelper,

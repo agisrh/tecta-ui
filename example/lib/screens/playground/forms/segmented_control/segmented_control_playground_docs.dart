@@ -16,7 +16,7 @@ class SegmentedControlPlaygroundDocs extends StatelessWidget {
         border: TableBorder.all(color: const Color(0xFF333333), width: 0.5),
         children: [
           _buildRow('Property', 'Type', 'Description', isHeader: true),
-          _buildRow('options', 'List<TectaSegmentedOption>', 'List of option tab items (minimum 2)'),
+          _buildRow('options', 'List<TcSegmentedOption>', 'List of option tab items (minimum 2)'),
           _buildRow('selectedIndex', 'int', 'Index of currently selected active option'),
           _buildRow('onChanged', 'ValueChanged<int>?', 'Callback trigger when active option changes'),
         ],

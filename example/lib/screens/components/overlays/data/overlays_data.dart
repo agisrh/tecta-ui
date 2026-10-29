@@ -16,7 +16,7 @@ ShowcaseCategory buildOverlaysCategory() {
         description:
             'Modal windows layered over the main content to require explicit user decisions, confirmations, or critical inputs.',
         icon: Icons.picture_in_picture_outlined,
-        iconColor: TectaColors.successMain,
+        iconColor: TcColors.successMain,
         builder: (context) => const DialogShowcasePage(),
       ),
       ShowcaseItem(
@@ -24,7 +24,7 @@ ShowcaseCategory buildOverlaysCategory() {
         description:
             'Slide-up modal panels anchored to the screen bottom, ideal for contextual menus, sub-tasks, or supplementary options.',
         icon: Icons.call_to_action_outlined,
-        iconColor: TectaColors.infoMain,
+        iconColor: TcColors.infoMain,
         builder: (context) => const BottomSheetShowcasePage(),
       ),
       ShowcaseItem(
@@ -32,7 +32,7 @@ ShowcaseCategory buildOverlaysCategory() {
         description:
             'Transient feedback banners that appear briefly at the bottom of the screen to inform users about background processes or system actions.',
         icon: Icons.sms_failed_outlined,
-        iconColor: TectaColors.warningMain,
+        iconColor: TcColors.warningMain,
         builder: (context) => const SnackbarShowcasePage(),
       ),
       ShowcaseItem(
@@ -40,7 +40,7 @@ ShowcaseCategory buildOverlaysCategory() {
         description:
             'Compact contextual popovers triggered by hover or long-press to clarify the purpose of interactive icons or truncated text.',
         icon: Icons.label_outline_rounded,
-        iconColor: TectaColors.primaryMain,
+        iconColor: TcColors.primaryMain,
         builder: (context) => const TooltipShowcasePage(),
       ),
       ShowcaseItem(
@@ -48,7 +48,7 @@ ShowcaseCategory buildOverlaysCategory() {
         description:
             'Floating contextual overlays presenting a list of secondary actions or selectable values anchored to a target widget.',
         icon: Icons.arrow_drop_down_circle_outlined,
-        iconColor: TectaColors.primaryMain,
+        iconColor: TcColors.primaryMain,
         builder: (context) => const DropdownMenuShowcasePage(),
       ),
     ],

@@ -159,7 +159,7 @@ class _ShowcasePageLayoutState extends State<ShowcasePageLayout> {
                     style: TextStyle(
                       fontSize: 11,
                       fontWeight: FontWeight.w800,
-                      color: isDark ? Colors.white70 : TectaColors.grey800,
+                      color: isDark ? Colors.white70 : TcColors.grey800,
                       letterSpacing: 1.0,
                     ),
                   ),
@@ -180,7 +180,7 @@ class _ShowcasePageLayoutState extends State<ShowcasePageLayout> {
                                 width: 3,
                                 height: 14,
                                 decoration: BoxDecoration(
-                                  color: isSelected ? (isDark ? const Color(0xFFFF8C42) : TectaColors.primaryMain) : Colors.transparent,
+                                  color: isSelected ? (isDark ? const Color(0xFFFF8C42) : TcColors.primaryMain) : Colors.transparent,
                                   borderRadius: BorderRadius.circular(2),
                                 ),
                               ),
@@ -192,8 +192,8 @@ class _ShowcasePageLayoutState extends State<ShowcasePageLayout> {
                                     fontSize: 13,
                                     fontWeight: isSelected ? FontWeight.w700 : FontWeight.w500,
                                     color: isSelected
-                                        ? (isDark ? const Color(0xFFFF8C42) : TectaColors.primaryMain)
-                                        : (isDark ? Colors.white54 : TectaColors.grey500),
+                                        ? (isDark ? const Color(0xFFFF8C42) : TcColors.primaryMain)
+                                        : (isDark ? Colors.white54 : TcColors.grey500),
                                   ),
                                   child: Text(
                                     '${index + 1} - ${section.title}',

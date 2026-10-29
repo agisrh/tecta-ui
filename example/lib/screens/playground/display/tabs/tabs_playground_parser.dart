@@ -1,10 +1,10 @@
 import 'package:tecta_ui/tecta_ui.dart';
 
 class TabsPlaygroundParser {
-  static TectaTabsVariant parseVariant(String code, TectaTabsVariant defaultVariant) {
-    if (code.contains('TectaTabsVariant.pill')) return TectaTabsVariant.pill;
-    if (code.contains('TectaTabsVariant.contained')) return TectaTabsVariant.contained;
-    return TectaTabsVariant.line;
+  static TcTabsVariant parseVariant(String code, TcTabsVariant defaultVariant) {
+    if (code.contains('TcTabsVariant.pill')) return TcTabsVariant.pill;
+    if (code.contains('TcTabsVariant.contained')) return TcTabsVariant.contained;
+    return TcTabsVariant.line;
   }
 
   static int parseSelectedIndex(String code, int defaultIndex) {

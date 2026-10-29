@@ -10,18 +10,18 @@ class LabelPlaygroundParser {
     return defaultText;
   }
 
-  static TectaLabelVariant parseVariant(String code, TectaLabelVariant defaultVariant) {
-    if (code.contains('TectaLabelVariant.filled')) return TectaLabelVariant.filled;
-    if (code.contains('TectaLabelVariant.outlined')) return TectaLabelVariant.outlined;
-    if (code.contains('TectaLabelVariant.inverted')) return TectaLabelVariant.inverted;
-    return TectaLabelVariant.soft;
+  static TcLabelVariant parseVariant(String code, TcLabelVariant defaultVariant) {
+    if (code.contains('TcLabelVariant.filled')) return TcLabelVariant.filled;
+    if (code.contains('TcLabelVariant.outlined')) return TcLabelVariant.outlined;
+    if (code.contains('TcLabelVariant.inverted')) return TcLabelVariant.inverted;
+    return TcLabelVariant.soft;
   }
 
   static Color parseColor(String code, Color defaultColor) {
-    if (code.contains('TectaColors.successMain')) return TectaColors.successMain;
-    if (code.contains('TectaColors.warningMain')) return TectaColors.warningMain;
-    if (code.contains('TectaColors.errorMain')) return TectaColors.errorMain;
-    if (code.contains('TectaColors.infoMain')) return TectaColors.infoMain;
+    if (code.contains('TcColors.successMain')) return TcColors.successMain;
+    if (code.contains('TcColors.warningMain')) return TcColors.warningMain;
+    if (code.contains('TcColors.errorMain')) return TcColors.errorMain;
+    if (code.contains('TcColors.infoMain')) return TcColors.infoMain;
     return defaultColor;
   }
 }

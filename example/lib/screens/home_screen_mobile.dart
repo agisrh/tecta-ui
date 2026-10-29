@@ -27,8 +27,8 @@ class _ShowcaseMobileViewState extends State<ShowcaseMobileView> {
           padding: const EdgeInsets.only(bottom: 12.0, left: 4.0),
           child: Text(
             category.title,
-            style: TectaTypography.caption.copyWith(
-              color: TectaColors.grey500,
+            style: TcTypography.caption.copyWith(
+              color: TcColors.grey500,
               fontWeight: FontWeight.w800,
               letterSpacing: 1.0,
             ),
@@ -83,7 +83,7 @@ class _ShowcaseMobileViewState extends State<ShowcaseMobileView> {
             );
           },
           borderRadius: BorderRadius.circular(16.0),
-          splashColor: TectaColors.primaryLighter.withValues(alpha: 0.3),
+          splashColor: TcColors.primaryLighter.withValues(alpha: 0.3),
           highlightColor: Colors.transparent,
           child: Padding(
             padding: const EdgeInsets.all(16.0),
@@ -110,16 +110,16 @@ class _ShowcaseMobileViewState extends State<ShowcaseMobileView> {
                 const Spacer(),
                 Text(
                   item.title,
-                  style: (theme.textTheme.titleSmall ?? TectaTypography.subtitle2).copyWith(
-                    color: TectaColors.grey800,
+                  style: (theme.textTheme.titleSmall ?? TcTypography.subtitle2).copyWith(
+                    color: TcColors.grey800,
                     fontWeight: FontWeight.w700,
                   ),
                 ),
                 const SizedBox(height: 4),
                 Text(
                   item.description,
-                  style: (theme.textTheme.bodySmall ?? TectaTypography.caption).copyWith(
-                    color: TectaColors.grey600,
+                  style: (theme.textTheme.bodySmall ?? TcTypography.caption).copyWith(
+                    color: TcColors.grey600,
                     fontSize: 11,
                   ),
                   maxLines: 2,
@@ -153,7 +153,7 @@ class _ShowcaseMobileViewState extends State<ShowcaseMobileView> {
             );
           },
           borderRadius: BorderRadius.circular(12.0),
-          splashColor: TectaColors.primaryLighter.withValues(alpha: 0.3),
+          splashColor: TcColors.primaryLighter.withValues(alpha: 0.3),
           highlightColor: Colors.transparent,
           child: Padding(
             padding: const EdgeInsets.symmetric(horizontal: 16.0, vertical: 12.0),
@@ -178,16 +178,16 @@ class _ShowcaseMobileViewState extends State<ShowcaseMobileView> {
                     children: [
                       Text(
                         item.title,
-                        style: (theme.textTheme.titleSmall ?? TectaTypography.subtitle2).copyWith(
-                          color: TectaColors.grey800,
+                        style: (theme.textTheme.titleSmall ?? TcTypography.subtitle2).copyWith(
+                          color: TcColors.grey800,
                           fontWeight: FontWeight.w700,
                         ),
                       ),
                       const SizedBox(height: 2),
                       Text(
                         item.description,
-                        style: (theme.textTheme.bodySmall ?? TectaTypography.caption).copyWith(
-                          color: TectaColors.grey600,
+                        style: (theme.textTheme.bodySmall ?? TcTypography.caption).copyWith(
+                          color: TcColors.grey600,
                           fontSize: 11,
                         ),
                       ),
@@ -196,7 +196,7 @@ class _ShowcaseMobileViewState extends State<ShowcaseMobileView> {
                 ),
                 const Icon(
                   Icons.chevron_right_rounded,
-                  color: TectaColors.grey400,
+                  color: TcColors.grey400,
                 ),
               ],
             ),
@@ -211,15 +211,15 @@ class _ShowcaseMobileViewState extends State<ShowcaseMobileView> {
     return Scaffold(
       appBar: AppBar(
         title: Text(
-          'Tecta Design System',
-          style: TectaTypography.h4.copyWith(color: TectaColors.grey800),
+          'Tc Design System',
+          style: TcTypography.h4.copyWith(color: TcColors.grey800),
         ),
         centerTitle: true,
         actions: [
           IconButton(
             icon: Icon(
               Theme.of(context).brightness == Brightness.dark ? SolarLinearIcons.sun : SolarLinearIcons.moon,
-              color: TectaColors.grey800,
+              color: TcColors.grey800,
             ),
             onPressed: () {
               widget.themeNotifier.value = Theme.of(context).brightness == Brightness.dark ? ThemeMode.light : ThemeMode.dark;
@@ -228,7 +228,7 @@ class _ShowcaseMobileViewState extends State<ShowcaseMobileView> {
           IconButton(
             icon: Icon(
               _isGridView ? Icons.view_list_rounded : Icons.grid_view_rounded,
-              color: TectaColors.grey800,
+              color: TcColors.grey800,
             ),
             tooltip: _isGridView ? 'Switch to List View' : 'Switch to Grid View',
             onPressed: () {

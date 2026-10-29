@@ -26,8 +26,8 @@ class _TabsShowcasePageState extends State<TabsShowcasePage> {
           : AppBar(
               title: Text(
                 'Tabs',
-                style: TectaTypography.h4.copyWith(
-                  color: isDark ? Colors.white : TectaColors.grey800,
+                style: TcTypography.h4.copyWith(
+                  color: isDark ? Colors.white : TcColors.grey800,
                 ),
               ),
               leading: IconButton(
@@ -46,15 +46,15 @@ class _TabsShowcasePageState extends State<TabsShowcasePage> {
         sections: [
           ShowcaseSection(
             title: 'Line Tabs (Default)',
-            note: 'TectaTabs line variant displays an underline marker. Supports icons, labels, and numeric/text badges.',
-            code: '''TectaTabs(
+            note: 'TcTabs line variant displays an underline marker. Supports icons, labels, and numeric/text badges.',
+            code: '''TcTabs(
   selectedIndex: _tabIndex,
-  variant: TectaTabsVariant.line,
+  variant: TcTabsVariant.line,
   isScrollable: true,
   tabs: const [
-    TectaTab(label: 'Profile', icon: Icons.person_outline),
-    TectaTab(label: 'Messages', icon: Icons.chat_bubble_outline, badge: '5'),
-    TectaTab(label: 'Settings', icon: Icons.settings_outlined),
+    TcTab(label: 'Profile', icon: Icons.person_outline),
+    TcTab(label: 'Messages', icon: Icons.chat_bubble_outline, badge: '5'),
+    TcTab(label: 'Settings', icon: Icons.settings_outlined),
   ],
   onTabChanged: (index) => setState(() => _tabIndex = index),
 )''',
@@ -63,15 +63,15 @@ class _TabsShowcasePageState extends State<TabsShowcasePage> {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  TectaTabs(
+                  TcTabs(
                     selectedIndex: _tabIndex1,
-                    variant: TectaTabsVariant.line,
+                    variant: TcTabsVariant.line,
                     isScrollable: true,
                     tabs: const [
-                      TectaTab(label: 'Profile', icon: Icons.person_outline),
-                      TectaTab(label: 'Messages', icon: Icons.chat_bubble_outline, badge: '5'),
-                      TectaTab(label: 'Settings', icon: Icons.settings_outlined),
-                      TectaTab(label: 'Activity', icon: Icons.notifications_none_outlined),
+                      TcTab(label: 'Profile', icon: Icons.person_outline),
+                      TcTab(label: 'Messages', icon: Icons.chat_bubble_outline, badge: '5'),
+                      TcTab(label: 'Settings', icon: Icons.settings_outlined),
+                      TcTab(label: 'Activity', icon: Icons.notifications_none_outlined),
                     ],
                     onTabChanged: (index) {
                       setState(() {
@@ -82,7 +82,7 @@ class _TabsShowcasePageState extends State<TabsShowcasePage> {
                   const SizedBox(height: 16),
                   Text(
                     'Active index view: $_tabIndex1',
-                    style: TextStyle(color: isDark ? Colors.white60 : TectaColors.grey600),
+                    style: TextStyle(color: isDark ? Colors.white60 : TcColors.grey600),
                   ),
                 ],
               ),
@@ -91,25 +91,25 @@ class _TabsShowcasePageState extends State<TabsShowcasePage> {
           ShowcaseSection(
             title: 'Pill Capsule Tabs',
             note: 'Renders tabs as standalone rounded capsules, useful for sub-navigation or dashboard filter toggles.',
-            code: '''TectaTabs(
+            code: '''TcTabs(
   selectedIndex: _tabIndex,
-  variant: TectaTabsVariant.pill,
+  variant: TcTabsVariant.pill,
   tabs: const [
-    TectaTab(label: 'Home'),
-    TectaTab(label: 'Stats', badge: 'New'),
+    TcTab(label: 'Home'),
+    TcTab(label: 'Stats', badge: 'New'),
   ],
 )''',
             overview: SizedBox(
               width: 440,
               child: Column(
                 children: [
-                  TectaTabs(
+                  TcTabs(
                     selectedIndex: _tabIndex2,
-                    variant: TectaTabsVariant.pill,
+                    variant: TcTabsVariant.pill,
                     tabs: const [
-                      TectaTab(label: 'Home'),
-                      TectaTab(label: 'Stats', badge: 'New'),
-                      TectaTab(label: 'Info'),
+                      TcTab(label: 'Home'),
+                      TcTab(label: 'Stats', badge: 'New'),
+                      TcTab(label: 'Info'),
                     ],
                     onTabChanged: (index) {
                       setState(() {
@@ -120,7 +120,7 @@ class _TabsShowcasePageState extends State<TabsShowcasePage> {
                   const SizedBox(height: 16),
                   Text(
                     'Active index view: $_tabIndex2',
-                    style: TextStyle(color: isDark ? Colors.white60 : TectaColors.grey600),
+                    style: TextStyle(color: isDark ? Colors.white60 : TcColors.grey600),
                   ),
                 ],
               ),
@@ -129,25 +129,25 @@ class _TabsShowcasePageState extends State<TabsShowcasePage> {
           ShowcaseSection(
             title: 'Contained Tabs',
             note: 'Wrap options inside a solid segmented border box layout. Ideal for layouts where space constraints are high.',
-            code: '''TectaTabs(
+            code: '''TcTabs(
   selectedIndex: _tabIndex,
-  variant: TectaTabsVariant.contained,
+  variant: TcTabsVariant.contained,
   tabs: const [
-    TectaTab(label: 'Daily'),
-    TectaTab(label: 'Weekly'),
+    TcTab(label: 'Daily'),
+    TcTab(label: 'Weekly'),
   ],
 )''',
             overview: SizedBox(
               width: 400,
               child: Column(
                 children: [
-                  TectaTabs(
+                  TcTabs(
                     selectedIndex: _tabIndex3,
-                    variant: TectaTabsVariant.contained,
+                    variant: TcTabsVariant.contained,
                     tabs: const [
-                      TectaTab(label: 'Daily'),
-                      TectaTab(label: 'Weekly'),
-                      TectaTab(label: 'Monthly'),
+                      TcTab(label: 'Daily'),
+                      TcTab(label: 'Weekly'),
+                      TcTab(label: 'Monthly'),
                     ],
                     onTabChanged: (index) {
                       setState(() {
@@ -158,7 +158,7 @@ class _TabsShowcasePageState extends State<TabsShowcasePage> {
                   const SizedBox(height: 16),
                   Text(
                     'Active index view: $_tabIndex3',
-                    style: TextStyle(color: isDark ? Colors.white60 : TectaColors.grey600),
+                    style: TextStyle(color: isDark ? Colors.white60 : TcColors.grey600),
                   ),
                 ],
               ),

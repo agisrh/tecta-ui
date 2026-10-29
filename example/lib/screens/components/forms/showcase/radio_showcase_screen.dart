@@ -14,24 +14,24 @@ class _RadioShowcasePageState extends State<RadioShowcasePage> {
   String _basicVal = 'A';
   String _sizeVal = 'medium';
   String _placementVal = 'top';
-  Color _colorVal = TectaColors.primaryMain;
+  Color _colorVal = TcColors.primaryMain;
 
   static final List<Color> _colors = [
-    TectaColors.primaryMain,
-    TectaColors.secondaryMain,
-    TectaColors.infoMain,
-    TectaColors.successMain,
-    TectaColors.warningMain,
-    TectaColors.errorMain,
+    TcColors.primaryMain,
+    TcColors.secondaryMain,
+    TcColors.infoMain,
+    TcColors.successMain,
+    TcColors.warningMain,
+    TcColors.errorMain,
   ];
 
   String _getColorName(Color color) {
-    if (color == TectaColors.primaryMain) return 'Primary';
-    if (color == TectaColors.secondaryMain) return 'Secondary';
-    if (color == TectaColors.infoMain) return 'Info';
-    if (color == TectaColors.successMain) return 'Success';
-    if (color == TectaColors.warningMain) return 'Warning';
-    if (color == TectaColors.errorMain) return 'Error';
+    if (color == TcColors.primaryMain) return 'Primary';
+    if (color == TcColors.secondaryMain) return 'Secondary';
+    if (color == TcColors.infoMain) return 'Info';
+    if (color == TcColors.successMain) return 'Success';
+    if (color == TcColors.warningMain) return 'Warning';
+    if (color == TcColors.errorMain) return 'Error';
     return 'Custom';
   }
 
@@ -46,8 +46,8 @@ class _RadioShowcasePageState extends State<RadioShowcasePage> {
           : AppBar(
               title: Text(
                 'Radio Button',
-                style: TectaTypography.h4.copyWith(
-                  color: isDark ? Colors.white : TectaColors.grey800,
+                style: TcTypography.h4.copyWith(
+                  color: isDark ? Colors.white : TcColors.grey800,
                 ),
               ),
               leading: IconButton(
@@ -66,34 +66,34 @@ class _RadioShowcasePageState extends State<RadioShowcasePage> {
         sections: [
           ShowcaseSection(
             title: 'Basic Radios',
-            note: 'TectaRadio is used for single selection flows. Selecting a radio button automatically deselects other choices in the group.',
-            code: '''TectaRadio<String>(
+            note: 'TcRadio is used for single selection flows. Selecting a radio button automatically deselects other choices in the group.',
+            code: '''TcRadio<String>(
   value: 'A',
   groupValue: _selectedValue,
   onChanged: (val) => setState(() => _selectedValue = val!),
 )''',
             overview: Row(
               children: [
-                TectaRadio<String>(
+                TcRadio<String>(
                   value: 'A',
                   groupValue: _basicVal,
-                  color: TectaColors.successMain,
+                  color: TcColors.successMain,
                   label: 'Option A',
                   onChanged: (v) => setState(() => _basicVal = v!),
                 ),
                 const SizedBox(width: 24),
-                TectaRadio<String>(
+                TcRadio<String>(
                   value: 'B',
                   groupValue: _basicVal,
-                  color: TectaColors.successMain,
+                  color: TcColors.successMain,
                   label: 'Option B',
                   onChanged: (v) => setState(() => _basicVal = v!),
                 ),
                 const SizedBox(width: 24),
-                TectaRadio<String>(
+                TcRadio<String>(
                   value: 'C',
                   groupValue: _basicVal,
-                  color: TectaColors.successMain,
+                  color: TcColors.successMain,
                   label: 'Option C',
                   onChanged: (v) => setState(() => _basicVal = v!),
                 ),
@@ -102,31 +102,31 @@ class _RadioShowcasePageState extends State<RadioShowcasePage> {
           ),
           ShowcaseSection(
             title: 'Sizes',
-            note: 'TectaRadio supports small and medium sizing classes to fit into compact forms or lists.',
-            code: '''TectaRadio<String>(
+            note: 'TcRadio supports small and medium sizing classes to fit into compact forms or lists.',
+            code: '''TcRadio<String>(
   value: 'small',
-  size: TectaRadioSize.small,
+  size: TcRadioSize.small,
   label: 'Small',
   groupValue: _val,
   onChanged: (v) => {},
 )''',
             overview: Row(
               children: [
-                TectaRadio<String>(
+                TcRadio<String>(
                   value: 'medium',
                   groupValue: _sizeVal,
                   label: 'Medium',
-                  size: TectaRadioSize.medium,
-                  color: TectaColors.successMain,
+                  size: TcRadioSize.medium,
+                  color: TcColors.successMain,
                   onChanged: (v) => setState(() => _sizeVal = v!),
                 ),
                 const SizedBox(width: 32),
-                TectaRadio<String>(
+                TcRadio<String>(
                   value: 'small',
                   groupValue: _sizeVal,
                   label: 'Small',
-                  size: TectaRadioSize.small,
-                  color: TectaColors.successMain,
+                  size: TcRadioSize.small,
+                  color: TcColors.successMain,
                   onChanged: (v) => setState(() => _sizeVal = v!),
                 ),
               ],
@@ -135,10 +135,10 @@ class _RadioShowcasePageState extends State<RadioShowcasePage> {
           ShowcaseSection(
             title: 'Label Placement',
             note: 'Arrange label layout placement options (top, start, bottom, end) relative to the radio circular boundary control.',
-            code: '''TectaRadio<String>(
+            code: '''TcRadio<String>(
   value: 'start',
   label: 'Start Label',
-  labelPlacement: TectaRadioLabelPlacement.start,
+  labelPlacement: TcRadioLabelPlacement.start,
   groupValue: _val,
   onChanged: (v) => {},
 )''',
@@ -146,36 +146,36 @@ class _RadioShowcasePageState extends State<RadioShowcasePage> {
               spacing: 24,
               runSpacing: 16,
               children: [
-                TectaRadio<String>(
+                TcRadio<String>(
                   value: 'top',
                   groupValue: _placementVal,
                   label: 'Top',
-                  labelPlacement: TectaRadioLabelPlacement.top,
-                  color: TectaColors.successMain,
+                  labelPlacement: TcRadioLabelPlacement.top,
+                  color: TcColors.successMain,
                   onChanged: (v) => setState(() => _placementVal = v!),
                 ),
-                TectaRadio<String>(
+                TcRadio<String>(
                   value: 'start',
                   groupValue: _placementVal,
                   label: 'Start',
-                  labelPlacement: TectaRadioLabelPlacement.start,
-                  color: TectaColors.successMain,
+                  labelPlacement: TcRadioLabelPlacement.start,
+                  color: TcColors.successMain,
                   onChanged: (v) => setState(() => _placementVal = v!),
                 ),
-                TectaRadio<String>(
+                TcRadio<String>(
                   value: 'bottom',
                   groupValue: _placementVal,
                   label: 'Bottom',
-                  labelPlacement: TectaRadioLabelPlacement.bottom,
-                  color: TectaColors.successMain,
+                  labelPlacement: TcRadioLabelPlacement.bottom,
+                  color: TcColors.successMain,
                   onChanged: (v) => setState(() => _placementVal = v!),
                 ),
-                TectaRadio<String>(
+                TcRadio<String>(
                   value: 'end',
                   groupValue: _placementVal,
                   label: 'End',
-                  labelPlacement: TectaRadioLabelPlacement.end,
-                  color: TectaColors.successMain,
+                  labelPlacement: TcRadioLabelPlacement.end,
+                  color: TcColors.successMain,
                   onChanged: (v) => setState(() => _placementVal = v!),
                 ),
               ],
@@ -184,9 +184,9 @@ class _RadioShowcasePageState extends State<RadioShowcasePage> {
           ShowcaseSection(
             title: 'Semantic Colors',
             note: 'Customize background indicator ring highlight tones using semantic layout tokens.',
-            code: '''TectaRadio<Color>(
-  value: TectaColors.primaryMain,
-  color: TectaColors.primaryMain,
+            code: '''TcRadio<Color>(
+  value: TcColors.primaryMain,
+  color: TcColors.primaryMain,
   groupValue: _color,
   onChanged: (v) => {},
 )''',
@@ -194,7 +194,7 @@ class _RadioShowcasePageState extends State<RadioShowcasePage> {
               spacing: 20,
               runSpacing: 16,
               children: _colors.map((col) {
-                return TectaRadio<Color>(
+                return TcRadio<Color>(
                   value: col,
                   groupValue: _colorVal,
                   color: col,

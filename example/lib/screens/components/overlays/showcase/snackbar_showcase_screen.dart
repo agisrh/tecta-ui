@@ -17,8 +17,8 @@ class SnackbarShowcasePage extends StatelessWidget {
           : AppBar(
               title: Text(
                 'Snackbar & Toast',
-                style: TectaTypography.h4.copyWith(
-                  color: isDark ? Colors.white : TectaColors.grey800,
+                style: TcTypography.h4.copyWith(
+                  color: isDark ? Colors.white : TcColors.grey800,
                 ),
               ),
               leading: IconButton(
@@ -37,38 +37,38 @@ class SnackbarShowcasePage extends StatelessWidget {
         sections: [
           ShowcaseSection(
             title: 'Component Variants',
-            note: 'TectaSnackbar is a toast notification widget. Available in five variants: minimal (default), info, success, warning, error.',
-            code: '''TectaSnackbar(
+            note: 'TcSnackbar is a toast notification widget. Available in five variants: minimal (default), info, success, warning, error.',
+            code: '''TcSnackbar(
   message: 'Success! Your changes were saved.',
-  variant: TectaSnackbarVariant.success,
+  variant: TcSnackbarVariant.success,
 )''',
             overview: SizedBox(
               width: 500,
               child: Column(
                 children: const [
-                  TectaSnackbar(
+                  TcSnackbar(
                     message: 'This is a default dark minimal snackbar',
-                    variant: TectaSnackbarVariant.minimal,
+                    variant: TcSnackbarVariant.minimal,
                   ),
                   SizedBox(height: 12),
-                  TectaSnackbar(
+                  TcSnackbar(
                     message: 'This is an info status notification',
-                    variant: TectaSnackbarVariant.info,
+                    variant: TcSnackbarVariant.info,
                   ),
                   SizedBox(height: 12),
-                  TectaSnackbar(
+                  TcSnackbar(
                     message: 'Success! Your changes were saved.',
-                    variant: TectaSnackbarVariant.success,
+                    variant: TcSnackbarVariant.success,
                   ),
                   SizedBox(height: 12),
-                  TectaSnackbar(
+                  TcSnackbar(
                     message: 'Warning: Please review your billing info.',
-                    variant: TectaSnackbarVariant.warning,
+                    variant: TcSnackbarVariant.warning,
                   ),
                   SizedBox(height: 12),
-                  TectaSnackbar(
+                  TcSnackbar(
                     message: 'Error: Connection lost. Retry again.',
-                    variant: TectaSnackbarVariant.error,
+                    variant: TcSnackbarVariant.error,
                   ),
                 ],
               ),
@@ -77,7 +77,7 @@ class SnackbarShowcasePage extends StatelessWidget {
           ShowcaseSection(
             title: 'Action Button and Close Triggers',
             note: 'Attach interactive TextButtons as actions or add onClose callbacks to trigger right-aligned close icons.',
-            code: '''TectaSnackbar(
+            code: '''TcSnackbar(
   message: 'Event has been created',
   action: TextButton(
     onPressed: () {},
@@ -88,19 +88,19 @@ class SnackbarShowcasePage extends StatelessWidget {
               width: 500,
               child: Column(
                 children: [
-                  TectaSnackbar(
+                  TcSnackbar(
                     message: 'Event has been created',
-                    variant: TectaSnackbarVariant.minimal,
+                    variant: TcSnackbarVariant.minimal,
                     action: TextButton(
                       onPressed: () {},
-                      child: const Text('Undo', style: TextStyle(color: TectaColors.primaryLight, fontWeight: FontWeight.bold)),
+                      child: const Text('Undo', style: TextStyle(color: TcColors.primaryLight, fontWeight: FontWeight.bold)),
                     ),
                   ),
                   const SizedBox(height: 12),
-                  TectaSnackbar(
+                  TcSnackbar(
                     message: 'File uploaded successfully.',
                     title: 'Upload Status',
-                    variant: TectaSnackbarVariant.success,
+                    variant: TcSnackbarVariant.success,
                     onClose: () {},
                   ),
                 ],
@@ -109,44 +109,44 @@ class SnackbarShowcasePage extends StatelessWidget {
           ),
           ShowcaseSection(
             title: 'Interactive Overlay Triggers',
-            note: 'Call TectaSnackbar.show(context) statically to spawn temporary toast overlays floating on top of all widgets.',
-            code: '''TectaSnackbar.show(
+            note: 'Call TcSnackbar.show(context) statically to spawn temporary toast overlays floating on top of all widgets.',
+            code: '''TcSnackbar.show(
   context,
-  variant: TectaSnackbarVariant.success,
+  variant: TcSnackbarVariant.success,
   message: 'Event created!',
 )''',
             overview: Wrap(
               spacing: 12,
               runSpacing: 12,
               children: [
-                TectaButton(
+                TcButton(
                   label: 'Trigger Minimal',
-                  variant: TectaButtonVariant.soft,
+                  variant: TcButtonVariant.soft,
                   onPressed: () {
-                    TectaSnackbar.show(
+                    TcSnackbar.show(
                       context,
                       message: 'Event has been created',
                     );
                   },
                 ),
-                TectaButton(
+                TcButton(
                   label: 'Trigger Success',
-                  color: TectaColors.successMain,
+                  color: TcColors.successMain,
                   onPressed: () {
-                    TectaSnackbar.show(
+                    TcSnackbar.show(
                       context,
-                      variant: TectaSnackbarVariant.success,
+                      variant: TcSnackbarVariant.success,
                       message: 'Data successfully synchronized!',
                     );
                   },
                 ),
-                TectaButton(
+                TcButton(
                   label: 'Trigger Warning',
-                  color: TectaColors.warningMain,
+                  color: TcColors.warningMain,
                   onPressed: () {
-                    TectaSnackbar.show(
+                    TcSnackbar.show(
                       context,
-                      variant: TectaSnackbarVariant.warning,
+                      variant: TcSnackbarVariant.warning,
                       message: 'Connection strength is poor.',
                     );
                   },
@@ -157,7 +157,7 @@ class SnackbarShowcasePage extends StatelessWidget {
           ShowcaseSection(
             title: 'Floating Positions',
             note: 'Pass alignment options to show notifications at the top, bottom (default), or center coordinates of the screen.',
-            code: '''TectaSnackbar.show(
+            code: '''TcSnackbar.show(
   context,
   alignment: Alignment.topCenter,
   message: 'Top notifications',
@@ -166,33 +166,33 @@ class SnackbarShowcasePage extends StatelessWidget {
               spacing: 12,
               runSpacing: 12,
               children: [
-                TectaButton(
+                TcButton(
                   label: 'Top Center',
-                  variant: TectaButtonVariant.outlined,
+                  variant: TcButtonVariant.outlined,
                   onPressed: () {
-                    TectaSnackbar.show(
+                    TcSnackbar.show(
                       context,
                       alignment: Alignment.topCenter,
                       message: 'Displayed at Top Center',
                     );
                   },
                 ),
-                TectaButton(
+                TcButton(
                   label: 'Center Screen',
-                  variant: TectaButtonVariant.outlined,
+                  variant: TcButtonVariant.outlined,
                   onPressed: () {
-                    TectaSnackbar.show(
+                    TcSnackbar.show(
                       context,
                       alignment: Alignment.center,
                       message: 'Displayed at Center Screen',
                     );
                   },
                 ),
-                TectaButton(
+                TcButton(
                   label: 'Bottom Center',
-                  variant: TectaButtonVariant.outlined,
+                  variant: TcButtonVariant.outlined,
                   onPressed: () {
-                    TectaSnackbar.show(
+                    TcSnackbar.show(
                       context,
                       alignment: Alignment.bottomCenter,
                       message: 'Displayed at Bottom Center',

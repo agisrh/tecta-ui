@@ -18,25 +18,25 @@ class LabelPlayground extends StatefulWidget {
 
 class _LabelPlaygroundState extends State<LabelPlayground> {
   String _labelText = 'Active Status';
-  TectaLabelVariant _variant = TectaLabelVariant.soft;
-  Color _color = TectaColors.successMain;
+  TcLabelVariant _variant = TcLabelVariant.soft;
+  Color _color = TcColors.successMain;
 
   final String _defaultCode = '''import 'package:tecta_ui/tecta_ui.dart';
 import 'package:flutter/material.dart';
 
 Widget build(BuildContext context) {
-  return TectaLabel(
+  return TcLabel(
     text: 'Active Status',
-    variant: TectaLabelVariant.soft,
-    color: TectaColors.successMain,
+    variant: TcLabelVariant.soft,
+    color: TcColors.successMain,
   );
 }''';
 
   void _onCodeChanged(String code) {
     setState(() {
       _labelText = LabelPlaygroundParser.parseText(code, 'Active Status');
-      _variant = LabelPlaygroundParser.parseVariant(code, TectaLabelVariant.soft);
-      _color = LabelPlaygroundParser.parseColor(code, TectaColors.successMain);
+      _variant = LabelPlaygroundParser.parseVariant(code, TcLabelVariant.soft);
+      _color = LabelPlaygroundParser.parseColor(code, TcColors.successMain);
     });
   }
 
@@ -49,7 +49,7 @@ Widget build(BuildContext context) {
       docContent: const LabelPlaygroundDocs(),
       onCodeChanged: _onCodeChanged,
       preview: Center(
-        child: TectaLabel(
+        child: TcLabel(
           text: _labelText,
           variant: _variant,
           color: _color,

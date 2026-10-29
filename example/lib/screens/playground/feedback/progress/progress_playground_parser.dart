@@ -9,7 +9,7 @@ class ProgressPlaygroundParser {
   }
 
   static String parseProgressType(String code, String defaultType) {
-    if (code.contains('TectaCircularProgress')) return 'circular';
+    if (code.contains('TcCircularProgress')) return 'circular';
     return 'linear';
   }
 }

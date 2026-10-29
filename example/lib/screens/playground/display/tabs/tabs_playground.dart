@@ -17,20 +17,20 @@ class TabsPlayground extends StatefulWidget {
 }
 
 class _TabsPlaygroundState extends State<TabsPlayground> {
-  TectaTabsVariant _variant = TectaTabsVariant.line;
+  TcTabsVariant _variant = TcTabsVariant.line;
   int _selectedIndex = 0;
 
   final String _defaultCode = '''import 'package:tecta_ui/tecta_ui.dart';
 import 'package:flutter/material.dart';
 
 Widget build(BuildContext context) {
-  return TectaTabs(
-    variant: TectaTabsVariant.line,
+  return TcTabs(
+    variant: TcTabsVariant.line,
     selectedIndex: 0,
     tabs: [
-      TectaTab(label: 'Dashboard'),
-      TectaTab(label: 'Profile'),
-      TectaTab(label: 'Billing'),
+      TcTab(label: 'Dashboard'),
+      TcTab(label: 'Profile'),
+      TcTab(label: 'Billing'),
     ],
     onTabChanged: (index) {},
   );
@@ -38,7 +38,7 @@ Widget build(BuildContext context) {
 
   void _onCodeChanged(String code) {
     setState(() {
-      _variant = TabsPlaygroundParser.parseVariant(code, TectaTabsVariant.line);
+      _variant = TabsPlaygroundParser.parseVariant(code, TcTabsVariant.line);
       _selectedIndex = TabsPlaygroundParser.parseSelectedIndex(code, 0).clamp(0, 2);
     });
   }
@@ -53,13 +53,13 @@ Widget build(BuildContext context) {
       onCodeChanged: _onCodeChanged,
       preview: Padding(
         padding: const EdgeInsets.symmetric(horizontal: 16.0),
-        child: TectaTabs(
+        child: TcTabs(
           variant: _variant,
           selectedIndex: _selectedIndex,
           tabs: const [
-            TectaTab(label: 'Dashboard'),
-            TectaTab(label: 'Profile'),
-            TectaTab(label: 'Billing'),
+            TcTab(label: 'Dashboard'),
+            TcTab(label: 'Profile'),
+            TcTab(label: 'Billing'),
           ],
           onTabChanged: (index) {
             setState(() {

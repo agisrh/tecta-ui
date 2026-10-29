@@ -25,7 +25,7 @@ class _SliderPlaygroundState extends State<SliderPlayground> {
 import 'package:flutter/material.dart';
 
 Widget build(BuildContext context) {
-  return TectaSlider(
+  return TcSlider(
     value: 0.5,
     min: 0.0,
     max: 1.0,
@@ -54,7 +54,7 @@ Widget build(BuildContext context) {
         children: [
           Padding(
             padding: const EdgeInsets.symmetric(horizontal: 24.0),
-            child: TectaSlider(
+            child: TcSlider(
               value: _sliderValue,
               min: _minValue,
               max: _maxValue,

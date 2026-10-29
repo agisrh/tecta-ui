@@ -17,8 +17,8 @@ class CardShowcasePage extends StatelessWidget {
           : AppBar(
               title: Text(
                 'Card',
-                style: TectaTypography.h4.copyWith(
-                  color: isDark ? Colors.white : TectaColors.grey800,
+                style: TcTypography.h4.copyWith(
+                  color: isDark ? Colors.white : TcColors.grey800,
                 ),
               ),
               leading: IconButton(
@@ -37,8 +37,8 @@ class CardShowcasePage extends StatelessWidget {
         sections: [
           ShowcaseSection(
             title: 'Interactive Card (Hover Lift)',
-            note: 'TectaCard features automatic smooth translation and drop-shadow elevations when hovered over. Supports header, media, content, and action widgets.',
-            code: '''TectaCard(
+            note: 'TcCard features automatic smooth translation and drop-shadow elevations when hovered over. Supports header, media, content, and action widgets.',
+            code: '''TcCard(
   onTap: () => handleTap(),
   header: ListTile(...),
   media: Image.network(...),
@@ -47,17 +47,17 @@ class CardShowcasePage extends StatelessWidget {
 )''',
             overview: SizedBox(
               width: 480,
-              child: TectaCard(
+              child: TcCard(
                 onTap: () {
                   ScaffoldMessenger.of(context).showSnackBar(
                     const SnackBar(content: Text('Card tapped!')),
                   );
                 },
                 header: ListTile(
-                  leading: const TectaAvatar(text: 'JC'),
-                  title: Text('Jaydon Carter', style: TextStyle(fontWeight: FontWeight.bold, color: isDark ? Colors.white : TectaColors.grey800)),
-                  subtitle: Text('2 hours ago', style: TextStyle(color: isDark ? Colors.white54 : TectaColors.grey500)),
-                  trailing: Icon(Icons.more_vert_rounded, color: isDark ? Colors.white54 : TectaColors.grey500),
+                  leading: const TcAvatar(text: 'JC'),
+                  title: Text('Jaydon Carter', style: TextStyle(fontWeight: FontWeight.bold, color: isDark ? Colors.white : TcColors.grey800)),
+                  subtitle: Text('2 hours ago', style: TextStyle(color: isDark ? Colors.white54 : TcColors.grey500)),
+                  trailing: Icon(Icons.more_vert_rounded, color: isDark ? Colors.white54 : TcColors.grey500),
                 ),
                 media: Image.network(
                   'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=600&auto=format&fit=crop&q=60',
@@ -67,9 +67,9 @@ class CardShowcasePage extends StatelessWidget {
                   errorBuilder: (context, error, stackTrace) {
                     return Container(
                       height: 180,
-                      color: TectaColors.grey300,
+                      color: TcColors.grey300,
                       alignment: Alignment.center,
-                      child: const Icon(Icons.image, size: 40, color: TectaColors.grey500),
+                      child: const Icon(Icons.image, size: 40, color: TcColors.grey500),
                     );
                   },
                 ),
@@ -78,25 +78,25 @@ class CardShowcasePage extends StatelessWidget {
                   children: [
                     Text(
                       'Unsplash Abstract Background',
-                      style: TectaTypography.subtitle1.copyWith(
+                      style: TcTypography.subtitle1.copyWith(
                         fontWeight: FontWeight.w700,
-                        color: isDark ? Colors.white : TectaColors.grey800,
+                        color: isDark ? Colors.white : TcColors.grey800,
                       ),
                     ),
                     const SizedBox(height: 8),
                     Text(
                       'Hover over this card to see it lift slightly with an animated offset translate and a deeper shadow cast.',
-                      style: TectaTypography.body2.copyWith(color: isDark ? Colors.white60 : TectaColors.grey600),
+                      style: TcTypography.body2.copyWith(color: isDark ? Colors.white60 : TcColors.grey600),
                     ),
                   ],
                 ),
                 actions: [
                   IconButton(
-                    icon: const Icon(Icons.favorite_border_rounded, color: TectaColors.errorMain),
+                    icon: const Icon(Icons.favorite_border_rounded, color: TcColors.errorMain),
                     onPressed: () {},
                   ),
                   IconButton(
-                    icon: const Icon(Icons.share_outlined, color: TectaColors.primaryMain),
+                    icon: const Icon(Icons.share_outlined, color: TcColors.primaryMain),
                     onPressed: () {},
                   ),
                 ],
@@ -106,15 +106,15 @@ class CardShowcasePage extends StatelessWidget {
           ShowcaseSection(
             title: 'Outlined Flat Card',
             note: 'Disable the hover lifting animation effects and set custom border colors to achieve a flat outlined look.',
-            code: '''TectaCard(
-  borderColor: TectaColors.grey300,
+            code: '''TcCard(
+  borderColor: TcColors.grey300,
   enableHoverEffect: false,
   content: Text('Flat outline design'),
 )''',
             overview: SizedBox(
               width: 480,
-              child: TectaCard(
-                borderColor: isDark ? Colors.white.withValues(alpha: 0.1) : TectaColors.grey300,
+              child: TcCard(
+                borderColor: isDark ? Colors.white.withValues(alpha: 0.1) : TcColors.grey300,
                 enableHoverEffect: false,
                 padding: const EdgeInsets.all(20.0),
                 content: Column(
@@ -122,15 +122,15 @@ class CardShowcasePage extends StatelessWidget {
                   children: [
                     Text(
                       'Flat Outline Style',
-                      style: TectaTypography.subtitle2.copyWith(
+                      style: TcTypography.subtitle2.copyWith(
                         fontWeight: FontWeight.w700,
-                        color: isDark ? Colors.white : TectaColors.grey800,
+                        color: isDark ? Colors.white : TcColors.grey800,
                       ),
                     ),
                     const SizedBox(height: 6),
                     Text(
                       'This card utilizes flat outlines with borders and disables the hover-lifting animations.',
-                      style: TectaTypography.body2.copyWith(color: isDark ? Colors.white60 : TectaColors.grey600),
+                      style: TcTypography.body2.copyWith(color: isDark ? Colors.white60 : TcColors.grey600),
                     ),
                   ],
                 ),

@@ -16,7 +16,7 @@ class ButtonShowcasePage extends StatelessWidget {
           : AppBar(
               title: Text(
                 'Buttons',
-                style: TectaTypography.h4.copyWith(color: TectaColors.grey800),
+                style: TcTypography.h4.copyWith(color: TcColors.grey800),
               ),
               leading: IconButton(
                 icon: const Icon(Icons.arrow_back),
@@ -24,7 +24,7 @@ class ButtonShowcasePage extends StatelessWidget {
               ),
               bottom: PreferredSize(
                 preferredSize: const Size.fromHeight(1.0),
-                child: Container(color: TectaColors.grey300.withValues(alpha: 0.5), height: 1.0),
+                child: Container(color: TcColors.grey300.withValues(alpha: 0.5), height: 1.0),
               ),
             ),
       body: ShowcasePageLayout(
@@ -33,9 +33,9 @@ class ButtonShowcasePage extends StatelessWidget {
             title: 'Contained Buttons',
             note:
                 'Contained buttons have high visual emphasis, designed for primary actions or terminal confirmation triggers in forms.',
-            code: '''TectaButton(
+            code: '''TcButton(
   label: 'Primary',
-  color: TectaColors.primaryMain,
+  color: TcColors.primaryMain,
   onPressed: () {},
 )''',
             overview: Column(
@@ -48,27 +48,27 @@ class ButtonShowcasePage extends StatelessWidget {
                     spacing: 12,
                     runSpacing: 12,
                     children: [
-                      TectaButton(
+                      TcButton(
                         label: 'Inherit',
-                        color: TectaColors.grey800,
+                        color: TcColors.grey800,
                         onPressed: () {},
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'Primary',
-                        color: TectaColors.primaryMain,
+                        color: TcColors.primaryMain,
                         onPressed: () {},
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'Secondary',
-                        color: TectaColors.secondaryMain,
+                        color: TcColors.secondaryMain,
                         onPressed: () {},
                       ),
-                      const TectaButton(
+                      const TcButton(
                         label: 'Disabled',
-                        color: TectaColors.primaryMain,
+                        color: TcColors.primaryMain,
                         onPressed: null,
                       ),
-                      TectaButton(label: 'Link', color: TectaColors.grey900, onPressed: () {}),
+                      TcButton(label: 'Link', color: TcColors.grey900, onPressed: () {}),
                     ],
                   ),
                 ),
@@ -80,42 +80,42 @@ class ButtonShowcasePage extends StatelessWidget {
                     spacing: 12,
                     runSpacing: 12,
                     children: [
-                      TectaButton(
+                      TcButton(
                         label: 'Inherit',
-                        color: TectaColors.grey800,
+                        color: TcColors.grey800,
                         onPressed: () {},
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'Primary',
-                        color: TectaColors.primaryMain,
+                        color: TcColors.primaryMain,
                         onPressed: () {},
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'Secondary',
-                        color: TectaColors.secondaryMain,
+                        color: TcColors.secondaryMain,
                         onPressed: () {},
                       ),
-                      TectaButton(label: 'Info', color: TectaColors.infoMain, onPressed: () {}),
-                      TectaButton(
+                      TcButton(label: 'Info', color: TcColors.infoMain, onPressed: () {}),
+                      TcButton(
                         label: 'Success',
-                        color: TectaColors.successMain,
+                        color: TcColors.successMain,
                         onPressed: () {},
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'Warning',
-                        color: TectaColors.warningMain,
+                        color: TcColors.warningMain,
                         onPressed: () {},
                       ),
-                      TectaButton(label: 'Error', color: TectaColors.errorMain, onPressed: () {}),
-                      TectaButton(label: 'Black', color: TectaColors.grey900, onPressed: () {}),
+                      TcButton(label: 'Error', color: TcColors.errorMain, onPressed: () {}),
+                      TcButton(label: 'Black', color: TcColors.grey900, onPressed: () {}),
                       Container(
                         decoration: BoxDecoration(
-                          border: Border.all(color: TectaColors.grey200),
+                          border: Border.all(color: TcColors.grey200),
                           borderRadius: BorderRadius.circular(8.0),
                         ),
-                        child: TectaButton(
+                        child: TcButton(
                           label: 'White',
-                          color: TectaColors.white,
+                          color: TcColors.white,
                           onPressed: () {},
                         ),
                       ),
@@ -130,22 +130,22 @@ class ButtonShowcasePage extends StatelessWidget {
                     spacing: 12,
                     runSpacing: 12,
                     children: [
-                      TectaButton(
+                      TcButton(
                         label: 'Purple',
                         color: Colors.purple,
                         onPressed: () {},
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'Pink',
                         color: Colors.pink,
                         onPressed: () {},
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'Orange',
                         color: Colors.orange,
                         onPressed: () {},
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'Teal',
                         color: Colors.teal,
                         onPressed: () {},
@@ -161,46 +161,46 @@ class ButtonShowcasePage extends StatelessWidget {
                     spacing: 12,
                     runSpacing: 12,
                     children: [
-                      TectaButton(
+                      TcButton(
                         label: 'Icon left',
-                        color: TectaColors.errorMain,
+                        color: TcColors.errorMain,
                         icon: mailIcon,
                         onPressed: () {},
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'Icon right',
-                        color: TectaColors.errorMain,
+                        color: TcColors.errorMain,
                         trailingIcon: mailIcon,
                         onPressed: () {},
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'Loading',
-                        color: TectaColors.grey800,
+                        color: TcColors.grey800,
                         loading: true,
-                        loadingPosition: TectaButtonLoadingPosition.center,
+                        loadingPosition: TcButtonLoadingPosition.center,
                         onPressed: () {},
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'Loading...',
-                        color: TectaColors.grey800,
+                        color: TcColors.grey800,
                         loading: true,
                         loadingLabel: 'Loading...',
                         onPressed: () {},
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'Start',
-                        color: TectaColors.grey800,
+                        color: TcColors.grey800,
                         loading: true,
                         loadingLabel: 'Start',
-                        loadingPosition: TectaButtonLoadingPosition.start,
+                        loadingPosition: TcButtonLoadingPosition.start,
                         onPressed: () {},
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'End',
-                        color: TectaColors.grey800,
+                        color: TcColors.grey800,
                         loading: true,
                         loadingLabel: 'End',
-                        loadingPosition: TectaButtonLoadingPosition.end,
+                        loadingPosition: TcButtonLoadingPosition.end,
                         onPressed: () {},
                       ),
                     ],
@@ -218,28 +218,28 @@ class ButtonShowcasePage extends StatelessWidget {
                         runSpacing: 12,
                         crossAxisAlignment: WrapCrossAlignment.center,
                         children: [
-                          TectaButton(
+                          TcButton(
                             label: 'Small',
-                            color: TectaColors.infoMain,
-                            size: TectaButtonSize.small,
+                            color: TcColors.infoMain,
+                            size: TcButtonSize.small,
                             onPressed: () {},
                           ),
-                          TectaButton(
+                          TcButton(
                             label: 'Medium',
-                            color: TectaColors.infoMain,
-                            size: TectaButtonSize.medium,
+                            color: TcColors.infoMain,
+                            size: TcButtonSize.medium,
                             onPressed: () {},
                           ),
-                          TectaButton(
+                          TcButton(
                             label: 'Large',
-                            color: TectaColors.infoMain,
-                            size: TectaButtonSize.large,
+                            color: TcColors.infoMain,
+                            size: TcButtonSize.large,
                             onPressed: () {},
                           ),
-                          TectaButton(
+                          TcButton(
                             label: 'XLarge',
-                            color: TectaColors.infoMain,
-                            size: TectaButtonSize.xLarge,
+                            color: TcColors.infoMain,
+                            size: TcButtonSize.xLarge,
                             onPressed: () {},
                           ),
                         ],
@@ -250,34 +250,34 @@ class ButtonShowcasePage extends StatelessWidget {
                         runSpacing: 12,
                         crossAxisAlignment: WrapCrossAlignment.center,
                         children: [
-                          TectaButton(
+                          TcButton(
                             label: 'Small',
-                            color: TectaColors.grey800,
-                            size: TectaButtonSize.small,
+                            color: TcColors.grey800,
+                            size: TcButtonSize.small,
                             loading: true,
                             loadingLabel: 'Small',
                             onPressed: () {},
                           ),
-                          TectaButton(
+                          TcButton(
                             label: 'Medium',
-                            color: TectaColors.grey800,
-                            size: TectaButtonSize.medium,
+                            color: TcColors.grey800,
+                            size: TcButtonSize.medium,
                             loading: true,
                             loadingLabel: 'Medium',
                             onPressed: () {},
                           ),
-                          TectaButton(
+                          TcButton(
                             label: 'Large',
-                            color: TectaColors.grey800,
-                            size: TectaButtonSize.large,
+                            color: TcColors.grey800,
+                            size: TcButtonSize.large,
                             loading: true,
                             loadingLabel: 'Large',
                             onPressed: () {},
                           ),
-                          TectaButton(
+                          TcButton(
                             label: 'XLarge',
-                            color: TectaColors.grey800,
-                            size: TectaButtonSize.xLarge,
+                            color: TcColors.grey800,
+                            size: TcButtonSize.xLarge,
                             loading: true,
                             loadingLabel: 'XLarge',
                             onPressed: () {},
@@ -294,10 +294,10 @@ class ButtonShowcasePage extends StatelessWidget {
             title: 'Outlined Buttons',
             note:
                 'Outlined buttons feature medium emphasis. Best suited for secondary actions, dashboard filters, or cancel buttons.',
-            code: '''TectaButton(
+            code: '''TcButton(
   label: 'Primary',
-  variant: TectaButtonVariant.outlined,
-  color: TectaColors.primaryMain,
+  variant: TcButtonVariant.outlined,
+  color: TcColors.primaryMain,
   onPressed: () {},
 )''',
             overview: Column(
@@ -310,34 +310,34 @@ class ButtonShowcasePage extends StatelessWidget {
                     spacing: 12,
                     runSpacing: 12,
                     children: [
-                      TectaButton(
+                      TcButton(
                         label: 'Inherit',
-                        variant: TectaButtonVariant.outlined,
-                        color: TectaColors.grey800,
+                        variant: TcButtonVariant.outlined,
+                        color: TcColors.grey800,
                         onPressed: () {},
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'Primary',
-                        variant: TectaButtonVariant.outlined,
-                        color: TectaColors.primaryMain,
+                        variant: TcButtonVariant.outlined,
+                        color: TcColors.primaryMain,
                         onPressed: () {},
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'Secondary',
-                        variant: TectaButtonVariant.outlined,
-                        color: TectaColors.secondaryMain,
+                        variant: TcButtonVariant.outlined,
+                        color: TcColors.secondaryMain,
                         onPressed: () {},
                       ),
-                      const TectaButton(
+                      const TcButton(
                         label: 'Disabled',
-                        variant: TectaButtonVariant.outlined,
-                        color: TectaColors.primaryMain,
+                        variant: TcButtonVariant.outlined,
+                        color: TcColors.primaryMain,
                         onPressed: null,
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'Link',
-                        variant: TectaButtonVariant.outlined,
-                        color: TectaColors.grey900,
+                        variant: TcButtonVariant.outlined,
+                        color: TcColors.grey900,
                         onPressed: () {},
                       ),
                     ],
@@ -351,52 +351,52 @@ class ButtonShowcasePage extends StatelessWidget {
                     spacing: 12,
                     runSpacing: 12,
                     children: [
-                      TectaButton(
+                      TcButton(
                         label: 'Inherit',
-                        variant: TectaButtonVariant.outlined,
-                        color: TectaColors.grey800,
+                        variant: TcButtonVariant.outlined,
+                        color: TcColors.grey800,
                         onPressed: () {},
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'Primary',
-                        variant: TectaButtonVariant.outlined,
-                        color: TectaColors.primaryMain,
+                        variant: TcButtonVariant.outlined,
+                        color: TcColors.primaryMain,
                         onPressed: () {},
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'Secondary',
-                        variant: TectaButtonVariant.outlined,
-                        color: TectaColors.secondaryMain,
+                        variant: TcButtonVariant.outlined,
+                        color: TcColors.secondaryMain,
                         onPressed: () {},
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'Info',
-                        variant: TectaButtonVariant.outlined,
-                        color: TectaColors.infoMain,
+                        variant: TcButtonVariant.outlined,
+                        color: TcColors.infoMain,
                         onPressed: () {},
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'Success',
-                        variant: TectaButtonVariant.outlined,
-                        color: TectaColors.successMain,
+                        variant: TcButtonVariant.outlined,
+                        color: TcColors.successMain,
                         onPressed: () {},
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'Warning',
-                        variant: TectaButtonVariant.outlined,
-                        color: TectaColors.warningMain,
+                        variant: TcButtonVariant.outlined,
+                        color: TcColors.warningMain,
                         onPressed: () {},
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'Error',
-                        variant: TectaButtonVariant.outlined,
-                        color: TectaColors.errorMain,
+                        variant: TcButtonVariant.outlined,
+                        color: TcColors.errorMain,
                         onPressed: () {},
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'Black',
-                        variant: TectaButtonVariant.outlined,
-                        color: TectaColors.grey900,
+                        variant: TcButtonVariant.outlined,
+                        color: TcColors.grey900,
                         onPressed: () {},
                       ),
                     ],
@@ -410,52 +410,52 @@ class ButtonShowcasePage extends StatelessWidget {
                     spacing: 12,
                     runSpacing: 12,
                     children: [
-                      TectaButton(
+                      TcButton(
                         label: 'Icon left',
-                        variant: TectaButtonVariant.outlined,
-                        color: TectaColors.errorMain,
+                        variant: TcButtonVariant.outlined,
+                        color: TcColors.errorMain,
                         icon: mailIcon,
                         onPressed: () {},
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'Icon right',
-                        variant: TectaButtonVariant.outlined,
-                        color: TectaColors.errorMain,
+                        variant: TcButtonVariant.outlined,
+                        color: TcColors.errorMain,
                         trailingIcon: mailIcon,
                         onPressed: () {},
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'Loading',
-                        variant: TectaButtonVariant.outlined,
-                        color: TectaColors.grey800,
+                        variant: TcButtonVariant.outlined,
+                        color: TcColors.grey800,
                         loading: true,
-                        loadingPosition: TectaButtonLoadingPosition.center,
+                        loadingPosition: TcButtonLoadingPosition.center,
                         onPressed: () {},
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'Loading...',
-                        variant: TectaButtonVariant.outlined,
-                        color: TectaColors.grey800,
+                        variant: TcButtonVariant.outlined,
+                        color: TcColors.grey800,
                         loading: true,
                         loadingLabel: 'Loading...',
                         onPressed: () {},
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'Start',
-                        variant: TectaButtonVariant.outlined,
-                        color: TectaColors.grey800,
+                        variant: TcButtonVariant.outlined,
+                        color: TcColors.grey800,
                         loading: true,
                         loadingLabel: 'Start',
-                        loadingPosition: TectaButtonLoadingPosition.start,
+                        loadingPosition: TcButtonLoadingPosition.start,
                         onPressed: () {},
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'End',
-                        variant: TectaButtonVariant.outlined,
-                        color: TectaColors.grey800,
+                        variant: TcButtonVariant.outlined,
+                        color: TcColors.grey800,
                         loading: true,
                         loadingLabel: 'End',
-                        loadingPosition: TectaButtonLoadingPosition.end,
+                        loadingPosition: TcButtonLoadingPosition.end,
                         onPressed: () {},
                       ),
                     ],
@@ -473,32 +473,32 @@ class ButtonShowcasePage extends StatelessWidget {
                         runSpacing: 12,
                         crossAxisAlignment: WrapCrossAlignment.center,
                         children: [
-                          TectaButton(
+                          TcButton(
                             label: 'Small',
-                            variant: TectaButtonVariant.outlined,
-                            color: TectaColors.infoMain,
-                            size: TectaButtonSize.small,
+                            variant: TcButtonVariant.outlined,
+                            color: TcColors.infoMain,
+                            size: TcButtonSize.small,
                             onPressed: () {},
                           ),
-                          TectaButton(
+                          TcButton(
                             label: 'Medium',
-                            variant: TectaButtonVariant.outlined,
-                            color: TectaColors.infoMain,
-                            size: TectaButtonSize.medium,
+                            variant: TcButtonVariant.outlined,
+                            color: TcColors.infoMain,
+                            size: TcButtonSize.medium,
                             onPressed: () {},
                           ),
-                          TectaButton(
+                          TcButton(
                             label: 'Large',
-                            variant: TectaButtonVariant.outlined,
-                            color: TectaColors.infoMain,
-                            size: TectaButtonSize.large,
+                            variant: TcButtonVariant.outlined,
+                            color: TcColors.infoMain,
+                            size: TcButtonSize.large,
                             onPressed: () {},
                           ),
-                          TectaButton(
+                          TcButton(
                             label: 'XLarge',
-                            variant: TectaButtonVariant.outlined,
-                            color: TectaColors.infoMain,
-                            size: TectaButtonSize.xLarge,
+                            variant: TcButtonVariant.outlined,
+                            color: TcColors.infoMain,
+                            size: TcButtonSize.xLarge,
                             onPressed: () {},
                           ),
                         ],
@@ -509,38 +509,38 @@ class ButtonShowcasePage extends StatelessWidget {
                         runSpacing: 12,
                         crossAxisAlignment: WrapCrossAlignment.center,
                         children: [
-                          TectaButton(
+                          TcButton(
                             label: 'Small',
-                            variant: TectaButtonVariant.outlined,
-                            color: TectaColors.grey800,
-                            size: TectaButtonSize.small,
+                            variant: TcButtonVariant.outlined,
+                            color: TcColors.grey800,
+                            size: TcButtonSize.small,
                             loading: true,
                             loadingLabel: 'Small',
                             onPressed: () {},
                           ),
-                          TectaButton(
+                          TcButton(
                             label: 'Medium',
-                            variant: TectaButtonVariant.outlined,
-                            color: TectaColors.grey800,
-                            size: TectaButtonSize.medium,
+                            variant: TcButtonVariant.outlined,
+                            color: TcColors.grey800,
+                            size: TcButtonSize.medium,
                             loading: true,
                             loadingLabel: 'Medium',
                             onPressed: () {},
                           ),
-                          TectaButton(
+                          TcButton(
                             label: 'Large',
-                            variant: TectaButtonVariant.outlined,
-                            color: TectaColors.grey800,
-                            size: TectaButtonSize.large,
+                            variant: TcButtonVariant.outlined,
+                            color: TcColors.grey800,
+                            size: TcButtonSize.large,
                             loading: true,
                             loadingLabel: 'Large',
                             onPressed: () {},
                           ),
-                          TectaButton(
+                          TcButton(
                             label: 'XLarge',
-                            variant: TectaButtonVariant.outlined,
-                            color: TectaColors.grey800,
-                            size: TectaButtonSize.xLarge,
+                            variant: TcButtonVariant.outlined,
+                            color: TcColors.grey800,
+                            size: TcButtonSize.xLarge,
                             loading: true,
                             loadingLabel: 'XLarge',
                             onPressed: () {},
@@ -557,10 +557,10 @@ class ButtonShowcasePage extends StatelessWidget {
             title: 'Text Buttons',
             note:
                 'Text buttons are used for low emphasis actions, inline link selections, or card footers.',
-            code: '''TectaButton(
+            code: '''TcButton(
   label: 'Primary',
-  variant: TectaButtonVariant.text,
-  color: TectaColors.primaryMain,
+  variant: TcButtonVariant.text,
+  color: TcColors.primaryMain,
   onPressed: () {},
 )''',
             overview: Column(
@@ -573,34 +573,34 @@ class ButtonShowcasePage extends StatelessWidget {
                     spacing: 12,
                     runSpacing: 12,
                     children: [
-                      TectaButton(
+                      TcButton(
                         label: 'Inherit',
-                        variant: TectaButtonVariant.text,
-                        color: TectaColors.grey800,
+                        variant: TcButtonVariant.text,
+                        color: TcColors.grey800,
                         onPressed: () {},
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'Primary',
-                        variant: TectaButtonVariant.text,
-                        color: TectaColors.primaryMain,
+                        variant: TcButtonVariant.text,
+                        color: TcColors.primaryMain,
                         onPressed: () {},
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'Secondary',
-                        variant: TectaButtonVariant.text,
-                        color: TectaColors.secondaryMain,
+                        variant: TcButtonVariant.text,
+                        color: TcColors.secondaryMain,
                         onPressed: () {},
                       ),
-                      const TectaButton(
+                      const TcButton(
                         label: 'Disabled',
-                        variant: TectaButtonVariant.text,
-                        color: TectaColors.primaryMain,
+                        variant: TcButtonVariant.text,
+                        color: TcColors.primaryMain,
                         onPressed: null,
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'Link',
-                        variant: TectaButtonVariant.text,
-                        color: TectaColors.grey900,
+                        variant: TcButtonVariant.text,
+                        color: TcColors.grey900,
                         onPressed: () {},
                       ),
                     ],
@@ -614,52 +614,52 @@ class ButtonShowcasePage extends StatelessWidget {
                     spacing: 12,
                     runSpacing: 12,
                     children: [
-                      TectaButton(
+                      TcButton(
                         label: 'Inherit',
-                        variant: TectaButtonVariant.text,
-                        color: TectaColors.grey800,
+                        variant: TcButtonVariant.text,
+                        color: TcColors.grey800,
                         onPressed: () {},
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'Primary',
-                        variant: TectaButtonVariant.text,
-                        color: TectaColors.primaryMain,
+                        variant: TcButtonVariant.text,
+                        color: TcColors.primaryMain,
                         onPressed: () {},
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'Secondary',
-                        variant: TectaButtonVariant.text,
-                        color: TectaColors.secondaryMain,
+                        variant: TcButtonVariant.text,
+                        color: TcColors.secondaryMain,
                         onPressed: () {},
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'Info',
-                        variant: TectaButtonVariant.text,
-                        color: TectaColors.infoMain,
+                        variant: TcButtonVariant.text,
+                        color: TcColors.infoMain,
                         onPressed: () {},
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'Success',
-                        variant: TectaButtonVariant.text,
-                        color: TectaColors.successMain,
+                        variant: TcButtonVariant.text,
+                        color: TcColors.successMain,
                         onPressed: () {},
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'Warning',
-                        variant: TectaButtonVariant.text,
-                        color: TectaColors.warningMain,
+                        variant: TcButtonVariant.text,
+                        color: TcColors.warningMain,
                         onPressed: () {},
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'Error',
-                        variant: TectaButtonVariant.text,
-                        color: TectaColors.errorMain,
+                        variant: TcButtonVariant.text,
+                        color: TcColors.errorMain,
                         onPressed: () {},
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'Black',
-                        variant: TectaButtonVariant.text,
-                        color: TectaColors.grey900,
+                        variant: TcButtonVariant.text,
+                        color: TcColors.grey900,
                         onPressed: () {},
                       ),
                     ],
@@ -673,52 +673,52 @@ class ButtonShowcasePage extends StatelessWidget {
                     spacing: 12,
                     runSpacing: 12,
                     children: [
-                      TectaButton(
+                      TcButton(
                         label: 'Icon left',
-                        variant: TectaButtonVariant.text,
-                        color: TectaColors.errorMain,
+                        variant: TcButtonVariant.text,
+                        color: TcColors.errorMain,
                         icon: mailIcon,
                         onPressed: () {},
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'Icon right',
-                        variant: TectaButtonVariant.text,
-                        color: TectaColors.errorMain,
+                        variant: TcButtonVariant.text,
+                        color: TcColors.errorMain,
                         trailingIcon: mailIcon,
                         onPressed: () {},
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'Loading',
-                        variant: TectaButtonVariant.text,
-                        color: TectaColors.grey800,
+                        variant: TcButtonVariant.text,
+                        color: TcColors.grey800,
                         loading: true,
-                        loadingPosition: TectaButtonLoadingPosition.center,
+                        loadingPosition: TcButtonLoadingPosition.center,
                         onPressed: () {},
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'Loading...',
-                        variant: TectaButtonVariant.text,
-                        color: TectaColors.grey800,
+                        variant: TcButtonVariant.text,
+                        color: TcColors.grey800,
                         loading: true,
                         loadingLabel: 'Loading...',
                         onPressed: () {},
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'Start',
-                        variant: TectaButtonVariant.text,
-                        color: TectaColors.grey800,
+                        variant: TcButtonVariant.text,
+                        color: TcColors.grey800,
                         loading: true,
                         loadingLabel: 'Start',
-                        loadingPosition: TectaButtonLoadingPosition.start,
+                        loadingPosition: TcButtonLoadingPosition.start,
                         onPressed: () {},
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'End',
-                        variant: TectaButtonVariant.text,
-                        color: TectaColors.grey800,
+                        variant: TcButtonVariant.text,
+                        color: TcColors.grey800,
                         loading: true,
                         loadingLabel: 'End',
-                        loadingPosition: TectaButtonLoadingPosition.end,
+                        loadingPosition: TcButtonLoadingPosition.end,
                         onPressed: () {},
                       ),
                     ],
@@ -736,32 +736,32 @@ class ButtonShowcasePage extends StatelessWidget {
                         runSpacing: 12,
                         crossAxisAlignment: WrapCrossAlignment.center,
                         children: [
-                          TectaButton(
+                          TcButton(
                             label: 'Small',
-                            variant: TectaButtonVariant.text,
-                            color: TectaColors.infoMain,
-                            size: TectaButtonSize.small,
+                            variant: TcButtonVariant.text,
+                            color: TcColors.infoMain,
+                            size: TcButtonSize.small,
                             onPressed: () {},
                           ),
-                          TectaButton(
+                          TcButton(
                             label: 'Medium',
-                            variant: TectaButtonVariant.text,
-                            color: TectaColors.infoMain,
-                            size: TectaButtonSize.medium,
+                            variant: TcButtonVariant.text,
+                            color: TcColors.infoMain,
+                            size: TcButtonSize.medium,
                             onPressed: () {},
                           ),
-                          TectaButton(
+                          TcButton(
                             label: 'Large',
-                            variant: TectaButtonVariant.text,
-                            color: TectaColors.infoMain,
-                            size: TectaButtonSize.large,
+                            variant: TcButtonVariant.text,
+                            color: TcColors.infoMain,
+                            size: TcButtonSize.large,
                             onPressed: () {},
                           ),
-                          TectaButton(
+                          TcButton(
                             label: 'XLarge',
-                            variant: TectaButtonVariant.text,
-                            color: TectaColors.infoMain,
-                            size: TectaButtonSize.xLarge,
+                            variant: TcButtonVariant.text,
+                            color: TcColors.infoMain,
+                            size: TcButtonSize.xLarge,
                             onPressed: () {},
                           ),
                         ],
@@ -772,38 +772,38 @@ class ButtonShowcasePage extends StatelessWidget {
                         runSpacing: 12,
                         crossAxisAlignment: WrapCrossAlignment.center,
                         children: [
-                          TectaButton(
+                          TcButton(
                             label: 'Small',
-                            variant: TectaButtonVariant.text,
-                            color: TectaColors.grey800,
-                            size: TectaButtonSize.small,
+                            variant: TcButtonVariant.text,
+                            color: TcColors.grey800,
+                            size: TcButtonSize.small,
                             loading: true,
                             loadingLabel: 'Small',
                             onPressed: () {},
                           ),
-                          TectaButton(
+                          TcButton(
                             label: 'Medium',
-                            variant: TectaButtonVariant.text,
-                            color: TectaColors.grey800,
-                            size: TectaButtonSize.medium,
+                            variant: TcButtonVariant.text,
+                            color: TcColors.grey800,
+                            size: TcButtonSize.medium,
                             loading: true,
                             loadingLabel: 'Medium',
                             onPressed: () {},
                           ),
-                          TectaButton(
+                          TcButton(
                             label: 'Large',
-                            variant: TectaButtonVariant.text,
-                            color: TectaColors.grey800,
-                            size: TectaButtonSize.large,
+                            variant: TcButtonVariant.text,
+                            color: TcColors.grey800,
+                            size: TcButtonSize.large,
                             loading: true,
                             loadingLabel: 'Large',
                             onPressed: () {},
                           ),
-                          TectaButton(
+                          TcButton(
                             label: 'XLarge',
-                            variant: TectaButtonVariant.text,
-                            color: TectaColors.grey800,
-                            size: TectaButtonSize.xLarge,
+                            variant: TcButtonVariant.text,
+                            color: TcColors.grey800,
+                            size: TcButtonSize.xLarge,
                             loading: true,
                             loadingLabel: 'XLarge',
                             onPressed: () {},
@@ -820,10 +820,10 @@ class ButtonShowcasePage extends StatelessWidget {
             title: 'Soft Buttons',
             note:
                 'Soft buttons provide an elegant semi-transparent background tint, blending primary colors softly on layouts.',
-            code: '''TectaButton(
+            code: '''TcButton(
   label: 'Primary',
-  variant: TectaButtonVariant.soft,
-  color: TectaColors.primaryMain,
+  variant: TcButtonVariant.soft,
+  color: TcColors.primaryMain,
   onPressed: () {},
 )''',
             overview: Column(
@@ -836,34 +836,34 @@ class ButtonShowcasePage extends StatelessWidget {
                     spacing: 12,
                     runSpacing: 12,
                     children: [
-                      TectaButton(
+                      TcButton(
                         label: 'Inherit',
-                        variant: TectaButtonVariant.soft,
-                        color: TectaColors.grey800,
+                        variant: TcButtonVariant.soft,
+                        color: TcColors.grey800,
                         onPressed: () {},
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'Primary',
-                        variant: TectaButtonVariant.soft,
-                        color: TectaColors.primaryMain,
+                        variant: TcButtonVariant.soft,
+                        color: TcColors.primaryMain,
                         onPressed: () {},
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'Secondary',
-                        variant: TectaButtonVariant.soft,
-                        color: TectaColors.secondaryMain,
+                        variant: TcButtonVariant.soft,
+                        color: TcColors.secondaryMain,
                         onPressed: () {},
                       ),
-                      const TectaButton(
+                      const TcButton(
                         label: 'Disabled',
-                        variant: TectaButtonVariant.soft,
-                        color: TectaColors.primaryMain,
+                        variant: TcButtonVariant.soft,
+                        color: TcColors.primaryMain,
                         onPressed: null,
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'Link',
-                        variant: TectaButtonVariant.soft,
-                        color: TectaColors.grey900,
+                        variant: TcButtonVariant.soft,
+                        color: TcColors.grey900,
                         onPressed: () {},
                       ),
                     ],
@@ -877,52 +877,52 @@ class ButtonShowcasePage extends StatelessWidget {
                     spacing: 12,
                     runSpacing: 12,
                     children: [
-                      TectaButton(
+                      TcButton(
                         label: 'Inherit',
-                        variant: TectaButtonVariant.soft,
-                        color: TectaColors.grey800,
+                        variant: TcButtonVariant.soft,
+                        color: TcColors.grey800,
                         onPressed: () {},
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'Primary',
-                        variant: TectaButtonVariant.soft,
-                        color: TectaColors.primaryMain,
+                        variant: TcButtonVariant.soft,
+                        color: TcColors.primaryMain,
                         onPressed: () {},
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'Secondary',
-                        variant: TectaButtonVariant.soft,
-                        color: TectaColors.secondaryMain,
+                        variant: TcButtonVariant.soft,
+                        color: TcColors.secondaryMain,
                         onPressed: () {},
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'Info',
-                        variant: TectaButtonVariant.soft,
-                        color: TectaColors.infoMain,
+                        variant: TcButtonVariant.soft,
+                        color: TcColors.infoMain,
                         onPressed: () {},
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'Success',
-                        variant: TectaButtonVariant.soft,
-                        color: TectaColors.successMain,
+                        variant: TcButtonVariant.soft,
+                        color: TcColors.successMain,
                         onPressed: () {},
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'Warning',
-                        variant: TectaButtonVariant.soft,
-                        color: TectaColors.warningMain,
+                        variant: TcButtonVariant.soft,
+                        color: TcColors.warningMain,
                         onPressed: () {},
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'Error',
-                        variant: TectaButtonVariant.soft,
-                        color: TectaColors.errorMain,
+                        variant: TcButtonVariant.soft,
+                        color: TcColors.errorMain,
                         onPressed: () {},
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'Black',
-                        variant: TectaButtonVariant.soft,
-                        color: TectaColors.grey900,
+                        variant: TcButtonVariant.soft,
+                        color: TcColors.grey900,
                         onPressed: () {},
                       ),
                     ],
@@ -936,52 +936,52 @@ class ButtonShowcasePage extends StatelessWidget {
                     spacing: 12,
                     runSpacing: 12,
                     children: [
-                      TectaButton(
+                      TcButton(
                         label: 'Icon left',
-                        variant: TectaButtonVariant.soft,
-                        color: TectaColors.errorMain,
+                        variant: TcButtonVariant.soft,
+                        color: TcColors.errorMain,
                         icon: mailIcon,
                         onPressed: () {},
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'Icon right',
-                        variant: TectaButtonVariant.soft,
-                        color: TectaColors.errorMain,
+                        variant: TcButtonVariant.soft,
+                        color: TcColors.errorMain,
                         trailingIcon: mailIcon,
                         onPressed: () {},
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'Loading',
-                        variant: TectaButtonVariant.soft,
-                        color: TectaColors.grey800,
+                        variant: TcButtonVariant.soft,
+                        color: TcColors.grey800,
                         loading: true,
-                        loadingPosition: TectaButtonLoadingPosition.center,
+                        loadingPosition: TcButtonLoadingPosition.center,
                         onPressed: () {},
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'Loading...',
-                        variant: TectaButtonVariant.soft,
-                        color: TectaColors.grey800,
+                        variant: TcButtonVariant.soft,
+                        color: TcColors.grey800,
                         loading: true,
                         loadingLabel: 'Loading...',
                         onPressed: () {},
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'Start',
-                        variant: TectaButtonVariant.soft,
-                        color: TectaColors.grey800,
+                        variant: TcButtonVariant.soft,
+                        color: TcColors.grey800,
                         loading: true,
                         loadingLabel: 'Start',
-                        loadingPosition: TectaButtonLoadingPosition.start,
+                        loadingPosition: TcButtonLoadingPosition.start,
                         onPressed: () {},
                       ),
-                      TectaButton(
+                      TcButton(
                         label: 'End',
-                        variant: TectaButtonVariant.soft,
-                        color: TectaColors.grey800,
+                        variant: TcButtonVariant.soft,
+                        color: TcColors.grey800,
                         loading: true,
                         loadingLabel: 'End',
-                        loadingPosition: TectaButtonLoadingPosition.end,
+                        loadingPosition: TcButtonLoadingPosition.end,
                         onPressed: () {},
                       ),
                     ],
@@ -999,32 +999,32 @@ class ButtonShowcasePage extends StatelessWidget {
                         runSpacing: 12,
                         crossAxisAlignment: WrapCrossAlignment.center,
                         children: [
-                          TectaButton(
+                          TcButton(
                             label: 'Small',
-                            variant: TectaButtonVariant.soft,
-                            color: TectaColors.infoMain,
-                            size: TectaButtonSize.small,
+                            variant: TcButtonVariant.soft,
+                            color: TcColors.infoMain,
+                            size: TcButtonSize.small,
                             onPressed: () {},
                           ),
-                          TectaButton(
+                          TcButton(
                             label: 'Medium',
-                            variant: TectaButtonVariant.soft,
-                            color: TectaColors.infoMain,
-                            size: TectaButtonSize.medium,
+                            variant: TcButtonVariant.soft,
+                            color: TcColors.infoMain,
+                            size: TcButtonSize.medium,
                             onPressed: () {},
                           ),
-                          TectaButton(
+                          TcButton(
                             label: 'Large',
-                            variant: TectaButtonVariant.soft,
-                            color: TectaColors.infoMain,
-                            size: TectaButtonSize.large,
+                            variant: TcButtonVariant.soft,
+                            color: TcColors.infoMain,
+                            size: TcButtonSize.large,
                             onPressed: () {},
                           ),
-                          TectaButton(
+                          TcButton(
                             label: 'XLarge',
-                            variant: TectaButtonVariant.soft,
-                            color: TectaColors.infoMain,
-                            size: TectaButtonSize.xLarge,
+                            variant: TcButtonVariant.soft,
+                            color: TcColors.infoMain,
+                            size: TcButtonSize.xLarge,
                             onPressed: () {},
                           ),
                         ],
@@ -1035,38 +1035,38 @@ class ButtonShowcasePage extends StatelessWidget {
                         runSpacing: 12,
                         crossAxisAlignment: WrapCrossAlignment.center,
                         children: [
-                          TectaButton(
+                          TcButton(
                             label: 'Small',
-                            variant: TectaButtonVariant.soft,
-                            color: TectaColors.grey800,
-                            size: TectaButtonSize.small,
+                            variant: TcButtonVariant.soft,
+                            color: TcColors.grey800,
+                            size: TcButtonSize.small,
                             loading: true,
                             loadingLabel: 'Small',
                             onPressed: () {},
                           ),
-                          TectaButton(
+                          TcButton(
                             label: 'Medium',
-                            variant: TectaButtonVariant.soft,
-                            color: TectaColors.grey800,
-                            size: TectaButtonSize.medium,
+                            variant: TcButtonVariant.soft,
+                            color: TcColors.grey800,
+                            size: TcButtonSize.medium,
                             loading: true,
                             loadingLabel: 'Medium',
                             onPressed: () {},
                           ),
-                          TectaButton(
+                          TcButton(
                             label: 'Large',
-                            variant: TectaButtonVariant.soft,
-                            color: TectaColors.grey800,
-                            size: TectaButtonSize.large,
+                            variant: TcButtonVariant.soft,
+                            color: TcColors.grey800,
+                            size: TcButtonSize.large,
                             loading: true,
                             loadingLabel: 'Large',
                             onPressed: () {},
                           ),
-                          TectaButton(
+                          TcButton(
                             label: 'XLarge',
-                            variant: TectaButtonVariant.soft,
-                            color: TectaColors.grey800,
-                            size: TectaButtonSize.xLarge,
+                            variant: TcButtonVariant.soft,
+                            color: TcColors.grey800,
+                            size: TcButtonSize.xLarge,
                             loading: true,
                             loadingLabel: 'XLarge',
                             onPressed: () {},
@@ -1082,7 +1082,7 @@ class ButtonShowcasePage extends StatelessWidget {
                 // ===========================================================================
                 // ICON BUTTONS
                 // ===========================================================================
-                Text('Icon button', style: TectaTypography.h5.copyWith(color: TectaColors.grey700)),
+                Text('Icon button', style: TcTypography.h5.copyWith(color: TcColors.grey700)),
                 const SizedBox(height: 30),
                 _buildCard(
                   context,
@@ -1091,18 +1091,18 @@ class ButtonShowcasePage extends StatelessWidget {
                     spacing: 8,
                     runSpacing: 8,
                     children: [
-                      TectaIconButton(icon: mailIcon, onPressed: () {}),
-                      TectaIconButton(
+                      TcIconButton(icon: mailIcon, onPressed: () {}),
+                      TcIconButton(
                         icon: mailIcon,
-                        color: TectaColors.primaryMain,
+                        color: TcColors.primaryMain,
                         onPressed: () {},
                       ),
-                      TectaIconButton(
+                      TcIconButton(
                         icon: mailIcon,
-                        color: TectaColors.secondaryMain,
+                        color: TcColors.secondaryMain,
                         onPressed: () {},
                       ),
-                      const TectaIconButton(icon: mailIcon, onPressed: null),
+                      const TcIconButton(icon: mailIcon, onPressed: null),
                     ],
                   ),
                 ),
@@ -1114,32 +1114,32 @@ class ButtonShowcasePage extends StatelessWidget {
                     spacing: 8,
                     runSpacing: 8,
                     children: [
-                      TectaIconButton(icon: mailIcon, onPressed: () {}),
-                      TectaIconButton(
+                      TcIconButton(icon: mailIcon, onPressed: () {}),
+                      TcIconButton(
                         icon: mailIcon,
-                        color: TectaColors.primaryMain,
+                        color: TcColors.primaryMain,
                         onPressed: () {},
                       ),
-                      TectaIconButton(
+                      TcIconButton(
                         icon: mailIcon,
-                        color: TectaColors.secondaryMain,
+                        color: TcColors.secondaryMain,
                         onPressed: () {},
                       ),
-                      TectaIconButton(
-                          icon: mailIcon, color: TectaColors.infoMain, onPressed: () {}),
-                      TectaIconButton(
+                      TcIconButton(
+                          icon: mailIcon, color: TcColors.infoMain, onPressed: () {}),
+                      TcIconButton(
                         icon: mailIcon,
-                        color: TectaColors.successMain,
+                        color: TcColors.successMain,
                         onPressed: () {},
                       ),
-                      TectaIconButton(
+                      TcIconButton(
                         icon: mailIcon,
-                        color: TectaColors.warningMain,
+                        color: TcColors.warningMain,
                         onPressed: () {},
                       ),
-                      TectaIconButton(
+                      TcIconButton(
                         icon: mailIcon,
-                        color: TectaColors.errorMain,
+                        color: TcColors.errorMain,
                         onPressed: () {},
                       ),
                     ],
@@ -1154,43 +1154,43 @@ class ButtonShowcasePage extends StatelessWidget {
                     runSpacing: 12,
                     crossAxisAlignment: WrapCrossAlignment.center,
                     children: [
-                      TectaIconButton(
+                      TcIconButton(
                         icon: mailIcon,
-                        color: TectaColors.infoMain,
-                        size: TectaButtonSize.small,
+                        color: TcColors.infoMain,
+                        size: TcButtonSize.small,
                         onPressed: () {},
                       ),
-                      TectaIconButton(
+                      TcIconButton(
                         icon: mailIcon,
-                        color: TectaColors.infoMain,
-                        size: TectaButtonSize.medium,
+                        color: TcColors.infoMain,
+                        size: TcButtonSize.medium,
                         onPressed: () {},
                       ),
-                      TectaIconButton(
+                      TcIconButton(
                         icon: mailIcon,
-                        color: TectaColors.infoMain,
-                        size: TectaButtonSize.large,
+                        color: TcColors.infoMain,
+                        size: TcButtonSize.large,
                         onPressed: () {},
                       ),
-                      TectaIconButton(
+                      TcIconButton(
                         icon: mailIcon,
-                        color: TectaColors.infoMain,
-                        size: TectaButtonSize.small,
-                        variant: TectaButtonVariant.outlined,
+                        color: TcColors.infoMain,
+                        size: TcButtonSize.small,
+                        variant: TcButtonVariant.outlined,
                         onPressed: () {},
                       ),
-                      TectaIconButton(
+                      TcIconButton(
                         icon: mailIcon,
-                        color: TectaColors.infoMain,
-                        size: TectaButtonSize.medium,
-                        variant: TectaButtonVariant.outlined,
+                        color: TcColors.infoMain,
+                        size: TcButtonSize.medium,
+                        variant: TcButtonVariant.outlined,
                         onPressed: () {},
                       ),
-                      TectaIconButton(
+                      TcIconButton(
                         icon: mailIcon,
-                        color: TectaColors.infoMain,
-                        size: TectaButtonSize.large,
-                        variant: TectaButtonVariant.outlined,
+                        color: TcColors.infoMain,
+                        size: TcButtonSize.large,
+                        variant: TcButtonVariant.outlined,
                         onPressed: () {},
                       ),
                     ],
@@ -1204,16 +1204,16 @@ class ButtonShowcasePage extends StatelessWidget {
                     spacing: 12,
                     runSpacing: 12,
                     children: [
-                      TectaIconButton(
+                      TcIconButton(
                         icon: mailIcon,
-                        color: TectaColors.errorMain,
+                        color: TcColors.errorMain,
                         animate: true,
                         onPressed: () {},
                       ),
-                      TectaIconButton(
+                      TcIconButton(
                         icon: mailIcon,
-                        color: TectaColors.errorMain,
-                        size: TectaButtonSize.large,
+                        color: TcColors.errorMain,
+                        size: TcButtonSize.large,
                         animate: true,
                         onPressed: () {},
                       ),
@@ -1228,10 +1228,10 @@ class ButtonShowcasePage extends StatelessWidget {
                     spacing: 12,
                     runSpacing: 12,
                     children: [
-                      const TectaIconButton(icon: mailIcon, onPressed: null),
-                      TectaIconButton(
+                      const TcIconButton(icon: mailIcon, onPressed: null),
+                      TcIconButton(
                         icon: mailIcon,
-                        variant: TectaButtonVariant.outlined,
+                        variant: TcButtonVariant.outlined,
                         onPressed: null,
                       ),
                     ],
@@ -1243,7 +1243,7 @@ class ButtonShowcasePage extends StatelessWidget {
                 // ===========================================================================
                 // FAB BUTTONS
                 // ===========================================================================
-                Text('Fab button', style: TectaTypography.h5.copyWith(color: TectaColors.grey700)),
+                Text('Fab button', style: TcTypography.h5.copyWith(color: TcColors.grey700)),
                 const SizedBox(height: 30),
                 _buildCard(
                   context,
@@ -1253,14 +1253,14 @@ class ButtonShowcasePage extends StatelessWidget {
                     runSpacing: 16,
                     crossAxisAlignment: WrapCrossAlignment.center,
                     children: [
-                      TectaFab(icon: mailIcon, color: TectaColors.grey800, onPressed: () {}),
-                      TectaFab(icon: mailIcon, color: TectaColors.grey900, onPressed: () {}),
-                      TectaFab(icon: mailIcon, color: TectaColors.primaryMain, onPressed: () {}),
-                      TectaFab(icon: mailIcon, color: TectaColors.secondaryMain, onPressed: () {}),
-                      TectaFab(icon: mailIcon, color: TectaColors.infoMain, onPressed: () {}),
-                      TectaFab(icon: mailIcon, color: TectaColors.successMain, onPressed: () {}),
-                      TectaFab(icon: mailIcon, color: TectaColors.warningMain, onPressed: () {}),
-                      TectaFab(icon: mailIcon, color: TectaColors.errorMain, onPressed: () {}),
+                      TcFab(icon: mailIcon, color: TcColors.grey800, onPressed: () {}),
+                      TcFab(icon: mailIcon, color: TcColors.grey900, onPressed: () {}),
+                      TcFab(icon: mailIcon, color: TcColors.primaryMain, onPressed: () {}),
+                      TcFab(icon: mailIcon, color: TcColors.secondaryMain, onPressed: () {}),
+                      TcFab(icon: mailIcon, color: TcColors.infoMain, onPressed: () {}),
+                      TcFab(icon: mailIcon, color: TcColors.successMain, onPressed: () {}),
+                      TcFab(icon: mailIcon, color: TcColors.warningMain, onPressed: () {}),
+                      TcFab(icon: mailIcon, color: TcColors.errorMain, onPressed: () {}),
                     ],
                   ),
                 ),
@@ -1273,52 +1273,52 @@ class ButtonShowcasePage extends StatelessWidget {
                     runSpacing: 16,
                     crossAxisAlignment: WrapCrossAlignment.center,
                     children: [
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
                         label: 'Default',
-                        color: TectaColors.grey800,
+                        color: TcColors.grey800,
                         onPressed: () {},
                       ),
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
                         label: 'Inherit',
-                        color: TectaColors.grey900,
+                        color: TcColors.grey900,
                         onPressed: () {},
                       ),
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
                         label: 'Primary',
-                        color: TectaColors.primaryMain,
+                        color: TcColors.primaryMain,
                         onPressed: () {},
                       ),
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
                         label: 'Secondary',
-                        color: TectaColors.secondaryMain,
+                        color: TcColors.secondaryMain,
                         onPressed: () {},
                       ),
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
                         label: 'Info',
-                        color: TectaColors.infoMain,
+                        color: TcColors.infoMain,
                         onPressed: () {},
                       ),
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
                         label: 'Success',
-                        color: TectaColors.successMain,
+                        color: TcColors.successMain,
                         onPressed: () {},
                       ),
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
                         label: 'Warning',
-                        color: TectaColors.warningMain,
+                        color: TcColors.warningMain,
                         onPressed: () {},
                       ),
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
                         label: 'Error',
-                        color: TectaColors.errorMain,
+                        color: TcColors.errorMain,
                         onPressed: () {},
                       ),
                     ],
@@ -1333,43 +1333,43 @@ class ButtonShowcasePage extends StatelessWidget {
                     runSpacing: 16,
                     crossAxisAlignment: WrapCrossAlignment.center,
                     children: [
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
-                        color: TectaColors.infoMain,
-                        size: TectaButtonSize.small,
+                        color: TcColors.infoMain,
+                        size: TcButtonSize.small,
                         onPressed: () {},
                       ),
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
-                        color: TectaColors.infoMain,
-                        size: TectaButtonSize.medium,
+                        color: TcColors.infoMain,
+                        size: TcButtonSize.medium,
                         onPressed: () {},
                       ),
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
-                        color: TectaColors.infoMain,
-                        size: TectaButtonSize.large,
+                        color: TcColors.infoMain,
+                        size: TcButtonSize.large,
                         onPressed: () {},
                       ),
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
                         label: 'Small',
-                        color: TectaColors.infoMain,
-                        size: TectaButtonSize.small,
+                        color: TcColors.infoMain,
+                        size: TcButtonSize.small,
                         onPressed: () {},
                       ),
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
                         label: 'Medium',
-                        color: TectaColors.infoMain,
-                        size: TectaButtonSize.medium,
+                        color: TcColors.infoMain,
+                        size: TcButtonSize.medium,
                         onPressed: () {},
                       ),
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
                         label: 'Large',
-                        color: TectaColors.infoMain,
-                        size: TectaButtonSize.large,
+                        color: TcColors.infoMain,
+                        size: TcButtonSize.large,
                         onPressed: () {},
                       ),
                     ],
@@ -1387,52 +1387,52 @@ class ButtonShowcasePage extends StatelessWidget {
                     runSpacing: 16,
                     crossAxisAlignment: WrapCrossAlignment.center,
                     children: [
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
-                        variant: TectaButtonVariant.outlined,
-                        color: TectaColors.grey800,
+                        variant: TcButtonVariant.outlined,
+                        color: TcColors.grey800,
                         onPressed: () {},
                       ),
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
-                        variant: TectaButtonVariant.outlined,
-                        color: TectaColors.grey900,
+                        variant: TcButtonVariant.outlined,
+                        color: TcColors.grey900,
                         onPressed: () {},
                       ),
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
-                        variant: TectaButtonVariant.outlined,
-                        color: TectaColors.primaryMain,
+                        variant: TcButtonVariant.outlined,
+                        color: TcColors.primaryMain,
                         onPressed: () {},
                       ),
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
-                        variant: TectaButtonVariant.outlined,
-                        color: TectaColors.secondaryMain,
+                        variant: TcButtonVariant.outlined,
+                        color: TcColors.secondaryMain,
                         onPressed: () {},
                       ),
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
-                        variant: TectaButtonVariant.outlined,
-                        color: TectaColors.infoMain,
+                        variant: TcButtonVariant.outlined,
+                        color: TcColors.infoMain,
                         onPressed: () {},
                       ),
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
-                        variant: TectaButtonVariant.outlined,
-                        color: TectaColors.successMain,
+                        variant: TcButtonVariant.outlined,
+                        color: TcColors.successMain,
                         onPressed: () {},
                       ),
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
-                        variant: TectaButtonVariant.outlined,
-                        color: TectaColors.warningMain,
+                        variant: TcButtonVariant.outlined,
+                        color: TcColors.warningMain,
                         onPressed: () {},
                       ),
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
-                        variant: TectaButtonVariant.outlined,
-                        color: TectaColors.errorMain,
+                        variant: TcButtonVariant.outlined,
+                        color: TcColors.errorMain,
                         onPressed: () {},
                       ),
                     ],
@@ -1447,60 +1447,60 @@ class ButtonShowcasePage extends StatelessWidget {
                     runSpacing: 16,
                     crossAxisAlignment: WrapCrossAlignment.center,
                     children: [
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
                         label: 'Default',
-                        variant: TectaButtonVariant.outlined,
-                        color: TectaColors.grey800,
+                        variant: TcButtonVariant.outlined,
+                        color: TcColors.grey800,
                         onPressed: () {},
                       ),
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
                         label: 'Inherit',
-                        variant: TectaButtonVariant.outlined,
-                        color: TectaColors.grey900,
+                        variant: TcButtonVariant.outlined,
+                        color: TcColors.grey900,
                         onPressed: () {},
                       ),
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
                         label: 'Primary',
-                        variant: TectaButtonVariant.outlined,
-                        color: TectaColors.primaryMain,
+                        variant: TcButtonVariant.outlined,
+                        color: TcColors.primaryMain,
                         onPressed: () {},
                       ),
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
                         label: 'Secondary',
-                        variant: TectaButtonVariant.outlined,
-                        color: TectaColors.secondaryMain,
+                        variant: TcButtonVariant.outlined,
+                        color: TcColors.secondaryMain,
                         onPressed: () {},
                       ),
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
                         label: 'Info',
-                        variant: TectaButtonVariant.outlined,
-                        color: TectaColors.infoMain,
+                        variant: TcButtonVariant.outlined,
+                        color: TcColors.infoMain,
                         onPressed: () {},
                       ),
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
                         label: 'Success',
-                        variant: TectaButtonVariant.outlined,
-                        color: TectaColors.successMain,
+                        variant: TcButtonVariant.outlined,
+                        color: TcColors.successMain,
                         onPressed: () {},
                       ),
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
                         label: 'Warning',
-                        variant: TectaButtonVariant.outlined,
-                        color: TectaColors.warningMain,
+                        variant: TcButtonVariant.outlined,
+                        color: TcColors.warningMain,
                         onPressed: () {},
                       ),
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
                         label: 'Error',
-                        variant: TectaButtonVariant.outlined,
-                        color: TectaColors.errorMain,
+                        variant: TcButtonVariant.outlined,
+                        color: TcColors.errorMain,
                         onPressed: () {},
                       ),
                     ],
@@ -1515,49 +1515,49 @@ class ButtonShowcasePage extends StatelessWidget {
                     runSpacing: 16,
                     crossAxisAlignment: WrapCrossAlignment.center,
                     children: [
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
-                        variant: TectaButtonVariant.outlined,
-                        color: TectaColors.infoMain,
-                        size: TectaButtonSize.small,
+                        variant: TcButtonVariant.outlined,
+                        color: TcColors.infoMain,
+                        size: TcButtonSize.small,
                         onPressed: () {},
                       ),
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
-                        variant: TectaButtonVariant.outlined,
-                        color: TectaColors.infoMain,
-                        size: TectaButtonSize.medium,
+                        variant: TcButtonVariant.outlined,
+                        color: TcColors.infoMain,
+                        size: TcButtonSize.medium,
                         onPressed: () {},
                       ),
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
-                        variant: TectaButtonVariant.outlined,
-                        color: TectaColors.infoMain,
-                        size: TectaButtonSize.large,
+                        variant: TcButtonVariant.outlined,
+                        color: TcColors.infoMain,
+                        size: TcButtonSize.large,
                         onPressed: () {},
                       ),
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
                         label: 'Small',
-                        variant: TectaButtonVariant.outlined,
-                        color: TectaColors.infoMain,
-                        size: TectaButtonSize.small,
+                        variant: TcButtonVariant.outlined,
+                        color: TcColors.infoMain,
+                        size: TcButtonSize.small,
                         onPressed: () {},
                       ),
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
                         label: 'Medium',
-                        variant: TectaButtonVariant.outlined,
-                        color: TectaColors.infoMain,
-                        size: TectaButtonSize.medium,
+                        variant: TcButtonVariant.outlined,
+                        color: TcColors.infoMain,
+                        size: TcButtonSize.medium,
                         onPressed: () {},
                       ),
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
                         label: 'Large',
-                        variant: TectaButtonVariant.outlined,
-                        color: TectaColors.infoMain,
-                        size: TectaButtonSize.large,
+                        variant: TcButtonVariant.outlined,
+                        color: TcColors.infoMain,
+                        size: TcButtonSize.large,
                         onPressed: () {},
                       ),
                     ],
@@ -1572,12 +1572,12 @@ class ButtonShowcasePage extends StatelessWidget {
                     runSpacing: 16,
                     crossAxisAlignment: WrapCrossAlignment.center,
                     children: [
-                      TectaFab(
-                          icon: mailIcon, variant: TectaButtonVariant.outlined, onPressed: null),
-                      TectaFab(
+                      TcFab(
+                          icon: mailIcon, variant: TcButtonVariant.outlined, onPressed: null),
+                      TcFab(
                         icon: mailIcon,
                         label: 'Disabled',
-                        variant: TectaButtonVariant.outlined,
+                        variant: TcButtonVariant.outlined,
                         onPressed: null,
                       ),
                     ],
@@ -1595,52 +1595,52 @@ class ButtonShowcasePage extends StatelessWidget {
                     runSpacing: 16,
                     crossAxisAlignment: WrapCrossAlignment.center,
                     children: [
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
-                        variant: TectaButtonVariant.soft,
-                        color: TectaColors.grey800,
+                        variant: TcButtonVariant.soft,
+                        color: TcColors.grey800,
                         onPressed: () {},
                       ),
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
-                        variant: TectaButtonVariant.soft,
-                        color: TectaColors.grey900,
+                        variant: TcButtonVariant.soft,
+                        color: TcColors.grey900,
                         onPressed: () {},
                       ),
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
-                        variant: TectaButtonVariant.soft,
-                        color: TectaColors.primaryMain,
+                        variant: TcButtonVariant.soft,
+                        color: TcColors.primaryMain,
                         onPressed: () {},
                       ),
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
-                        variant: TectaButtonVariant.soft,
-                        color: TectaColors.secondaryMain,
+                        variant: TcButtonVariant.soft,
+                        color: TcColors.secondaryMain,
                         onPressed: () {},
                       ),
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
-                        variant: TectaButtonVariant.soft,
-                        color: TectaColors.infoMain,
+                        variant: TcButtonVariant.soft,
+                        color: TcColors.infoMain,
                         onPressed: () {},
                       ),
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
-                        variant: TectaButtonVariant.soft,
-                        color: TectaColors.successMain,
+                        variant: TcButtonVariant.soft,
+                        color: TcColors.successMain,
                         onPressed: () {},
                       ),
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
-                        variant: TectaButtonVariant.soft,
-                        color: TectaColors.warningMain,
+                        variant: TcButtonVariant.soft,
+                        color: TcColors.warningMain,
                         onPressed: () {},
                       ),
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
-                        variant: TectaButtonVariant.soft,
-                        color: TectaColors.errorMain,
+                        variant: TcButtonVariant.soft,
+                        color: TcColors.errorMain,
                         onPressed: () {},
                       ),
                     ],
@@ -1655,60 +1655,60 @@ class ButtonShowcasePage extends StatelessWidget {
                     runSpacing: 16,
                     crossAxisAlignment: WrapCrossAlignment.center,
                     children: [
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
                         label: 'Default',
-                        variant: TectaButtonVariant.soft,
-                        color: TectaColors.grey800,
+                        variant: TcButtonVariant.soft,
+                        color: TcColors.grey800,
                         onPressed: () {},
                       ),
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
                         label: 'Inherit',
-                        variant: TectaButtonVariant.soft,
-                        color: TectaColors.grey900,
+                        variant: TcButtonVariant.soft,
+                        color: TcColors.grey900,
                         onPressed: () {},
                       ),
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
                         label: 'Primary',
-                        variant: TectaButtonVariant.soft,
-                        color: TectaColors.primaryMain,
+                        variant: TcButtonVariant.soft,
+                        color: TcColors.primaryMain,
                         onPressed: () {},
                       ),
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
                         label: 'Secondary',
-                        variant: TectaButtonVariant.soft,
-                        color: TectaColors.secondaryMain,
+                        variant: TcButtonVariant.soft,
+                        color: TcColors.secondaryMain,
                         onPressed: () {},
                       ),
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
                         label: 'Info',
-                        variant: TectaButtonVariant.soft,
-                        color: TectaColors.infoMain,
+                        variant: TcButtonVariant.soft,
+                        color: TcColors.infoMain,
                         onPressed: () {},
                       ),
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
                         label: 'Success',
-                        variant: TectaButtonVariant.soft,
-                        color: TectaColors.successMain,
+                        variant: TcButtonVariant.soft,
+                        color: TcColors.successMain,
                         onPressed: () {},
                       ),
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
                         label: 'Warning',
-                        variant: TectaButtonVariant.soft,
-                        color: TectaColors.warningMain,
+                        variant: TcButtonVariant.soft,
+                        color: TcColors.warningMain,
                         onPressed: () {},
                       ),
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
                         label: 'Error',
-                        variant: TectaButtonVariant.soft,
-                        color: TectaColors.errorMain,
+                        variant: TcButtonVariant.soft,
+                        color: TcColors.errorMain,
                         onPressed: () {},
                       ),
                     ],
@@ -1723,49 +1723,49 @@ class ButtonShowcasePage extends StatelessWidget {
                     runSpacing: 16,
                     crossAxisAlignment: WrapCrossAlignment.center,
                     children: [
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
-                        variant: TectaButtonVariant.soft,
-                        color: TectaColors.infoMain,
-                        size: TectaButtonSize.small,
+                        variant: TcButtonVariant.soft,
+                        color: TcColors.infoMain,
+                        size: TcButtonSize.small,
                         onPressed: () {},
                       ),
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
-                        variant: TectaButtonVariant.soft,
-                        color: TectaColors.infoMain,
-                        size: TectaButtonSize.medium,
+                        variant: TcButtonVariant.soft,
+                        color: TcColors.infoMain,
+                        size: TcButtonSize.medium,
                         onPressed: () {},
                       ),
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
-                        variant: TectaButtonVariant.soft,
-                        color: TectaColors.infoMain,
-                        size: TectaButtonSize.large,
+                        variant: TcButtonVariant.soft,
+                        color: TcColors.infoMain,
+                        size: TcButtonSize.large,
                         onPressed: () {},
                       ),
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
                         label: 'Small',
-                        variant: TectaButtonVariant.soft,
-                        color: TectaColors.infoMain,
-                        size: TectaButtonSize.small,
+                        variant: TcButtonVariant.soft,
+                        color: TcColors.infoMain,
+                        size: TcButtonSize.small,
                         onPressed: () {},
                       ),
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
                         label: 'Medium',
-                        variant: TectaButtonVariant.soft,
-                        color: TectaColors.infoMain,
-                        size: TectaButtonSize.medium,
+                        variant: TcButtonVariant.soft,
+                        color: TcColors.infoMain,
+                        size: TcButtonSize.medium,
                         onPressed: () {},
                       ),
-                      TectaFab(
+                      TcFab(
                         icon: mailIcon,
                         label: 'Large',
-                        variant: TectaButtonVariant.soft,
-                        color: TectaColors.infoMain,
-                        size: TectaButtonSize.large,
+                        variant: TcButtonVariant.soft,
+                        color: TcColors.infoMain,
+                        size: TcButtonSize.large,
                         onPressed: () {},
                       ),
                     ],
@@ -1786,7 +1786,7 @@ class ButtonShowcasePage extends StatelessWidget {
     return Container(
       width: double.infinity,
       decoration: BoxDecoration(
-        color: isDark ? theme.cardColor : TectaColors.white,
+        color: isDark ? theme.cardColor : TcColors.white,
         borderRadius: BorderRadius.circular(16.0),
         border: Border.all(color: theme.dividerColor.withValues(alpha: 0.5)),
       ),
@@ -1798,8 +1798,8 @@ class ButtonShowcasePage extends StatelessWidget {
               padding: const EdgeInsets.only(left: 20.0, right: 20.0, top: 16.0),
               child: Text(
                 labelText,
-                style: TectaTypography.overline.copyWith(
-                  color: isDark ? Colors.white38 : TectaColors.grey700,
+                style: TcTypography.overline.copyWith(
+                  color: isDark ? Colors.white38 : TcColors.grey700,
                   fontSize: 11,
                   letterSpacing: 1.2,
                   fontWeight: FontWeight.w700,

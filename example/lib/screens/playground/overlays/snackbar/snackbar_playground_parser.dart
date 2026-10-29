@@ -9,11 +9,11 @@ class SnackbarPlaygroundParser {
     return defaultMessage;
   }
 
-  static TectaSnackbarVariant parseVariant(String code, TectaSnackbarVariant defaultVariant) {
-    if (code.contains('TectaSnackbarVariant.success')) return TectaSnackbarVariant.success;
-    if (code.contains('TectaSnackbarVariant.warning')) return TectaSnackbarVariant.warning;
-    if (code.contains('TectaSnackbarVariant.error')) return TectaSnackbarVariant.error;
-    if (code.contains('TectaSnackbarVariant.info')) return TectaSnackbarVariant.info;
+  static TcSnackbarVariant parseVariant(String code, TcSnackbarVariant defaultVariant) {
+    if (code.contains('TcSnackbarVariant.success')) return TcSnackbarVariant.success;
+    if (code.contains('TcSnackbarVariant.warning')) return TcSnackbarVariant.warning;
+    if (code.contains('TcSnackbarVariant.error')) return TcSnackbarVariant.error;
+    if (code.contains('TcSnackbarVariant.info')) return TcSnackbarVariant.info;
     return defaultVariant;
   }
 }

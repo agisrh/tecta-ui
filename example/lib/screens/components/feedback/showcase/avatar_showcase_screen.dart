@@ -25,8 +25,8 @@ class AvatarShowcasePage extends StatelessWidget {
           : AppBar(
               title: Text(
                 'Avatar',
-                style: TectaTypography.h4.copyWith(
-                  color: isDark ? Colors.white : TectaColors.grey800,
+                style: TcTypography.h4.copyWith(
+                  color: isDark ? Colors.white : TcColors.grey800,
                 ),
               ),
               leading: IconButton(
@@ -45,26 +45,26 @@ class AvatarShowcasePage extends StatelessWidget {
         sections: [
           ShowcaseSection(
             title: 'Avatar Types',
-            note: 'TectaAvatar supports three types of content representations: Image (Network/Asset), Icon symbols, and fallback Letters.',
+            note: 'TcAvatar supports three types of content representations: Image (Network/Asset), Icon symbols, and fallback Letters.',
             code: '''// Image Avatar
-TectaAvatar(image: NetworkImage('url'))
+TcAvatar(image: NetworkImage('url'))
 
 // Icon Avatar
-TectaAvatar(icon: Icon(Icons.person))
+TcAvatar(icon: Icon(Icons.person))
 
 // Text / Letter Avatar
-TectaAvatar(text: 'JD')''',
+TcAvatar(text: 'JD')''',
             overview: Wrap(
               spacing: 16,
               runSpacing: 16,
               crossAxisAlignment: WrapCrossAlignment.center,
               children: [
-                TectaAvatar(image: NetworkImage(imageUrls[0])),
-                const TectaAvatar(icon: Icon(SolarLinearIcons.folder)),
-                const TectaAvatar(text: 'JD'),
-                TectaAvatar(
-                  backgroundColor: TectaColors.successMain.withValues(alpha: 0.2),
-                  textColor: TectaColors.successDarker,
+                TcAvatar(image: NetworkImage(imageUrls[0])),
+                const TcAvatar(icon: Icon(SolarLinearIcons.folder)),
+                const TcAvatar(text: 'JD'),
+                TcAvatar(
+                  backgroundColor: TcColors.successMain.withValues(alpha: 0.2),
+                  textColor: TcColors.successDarker,
                   text: 'OK',
                 ),
               ],
@@ -73,28 +73,28 @@ TectaAvatar(text: 'JD')''',
           ShowcaseSection(
             title: 'Visual Shapes',
             note: 'Avatars can be rendered in three distinct shape variants: circle, rounded corner box, or absolute square.',
-            code: '''TectaAvatar(shape: TectaAvatarShape.circle)
-TectaAvatar(shape: TectaAvatarShape.rounded)
-TectaAvatar(shape: TectaAvatarShape.square)''',
+            code: '''TcAvatar(shape: TcAvatarShape.circle)
+TcAvatar(shape: TcAvatarShape.rounded)
+TcAvatar(shape: TcAvatarShape.square)''',
             overview: Row(
               children: [
-                const TectaAvatar(
-                  shape: TectaAvatarShape.circle,
-                  backgroundColor: TectaColors.successMain,
+                const TcAvatar(
+                  shape: TcAvatarShape.circle,
+                  backgroundColor: TcColors.successMain,
                   textColor: Colors.white,
                   icon: Icon(SolarLinearIcons.user),
                 ),
                 const SizedBox(width: 16),
-                const TectaAvatar(
-                  shape: TectaAvatarShape.rounded,
-                  backgroundColor: TectaColors.successMain,
+                const TcAvatar(
+                  shape: TcAvatarShape.rounded,
+                  backgroundColor: TcColors.successMain,
                   textColor: Colors.white,
                   icon: Icon(SolarLinearIcons.user),
                 ),
                 const SizedBox(width: 16),
-                const TectaAvatar(
-                  shape: TectaAvatarShape.square,
-                  backgroundColor: TectaColors.successMain,
+                const TcAvatar(
+                  shape: TcAvatarShape.square,
+                  backgroundColor: TcColors.successMain,
                   textColor: Colors.white,
                   icon: Icon(SolarLinearIcons.user),
                 ),
@@ -103,35 +103,35 @@ TectaAvatar(shape: TectaAvatarShape.square)''',
           ),
           ShowcaseSection(
             title: 'Grouped Overlaps',
-            note: 'Use TectaAvatarGroup to overlap avatars. It includes a built-in max capping counter that groups overflow items automatically.',
-            code: '''TectaAvatarGroup(
+            note: 'Use TcAvatarGroup to overlap avatars. It includes a built-in max capping counter that groups overflow items automatically.',
+            code: '''TcAvatarGroup(
   max: 3,
   children: [
-    TectaAvatar(text: 'A'),
-    TectaAvatar(text: 'B'),
-    TectaAvatar(text: 'C'),
-    TectaAvatar(text: 'D'),
+    TcAvatar(text: 'A'),
+    TcAvatar(text: 'B'),
+    TcAvatar(text: 'C'),
+    TcAvatar(text: 'D'),
   ],
 )''',
             overview: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                TectaAvatarGroup(
+                TcAvatarGroup(
                   max: 3,
-                  placeholderBackgroundColor: TectaColors.successLighter,
+                  placeholderBackgroundColor: TcColors.successLighter,
                   children: const [
-                    TectaAvatar(text: 'D'),
-                    TectaAvatar(text: 'H'),
-                    TectaAvatar(text: 'R'),
-                    TectaAvatar(text: 'P'),
-                    TectaAvatar(text: 'S'),
+                    TcAvatar(text: 'D'),
+                    TcAvatar(text: 'H'),
+                    TcAvatar(text: 'R'),
+                    TcAvatar(text: 'P'),
+                    TcAvatar(text: 'S'),
                   ],
                 ),
                 const SizedBox(height: 20),
-                TectaAvatarGroup(
+                TcAvatarGroup(
                   max: 3,
                   children: imageUrls
-                      .map((url) => TectaAvatar(image: NetworkImage(url)))
+                      .map((url) => TcAvatar(image: NetworkImage(url)))
                       .toList(),
                 ),
               ],
@@ -140,33 +140,33 @@ TectaAvatar(shape: TectaAvatarShape.square)''',
           ShowcaseSection(
             title: 'With Status Badges',
             note: 'Attach decorative online, away, busy, offline indicators, or even nested sub-avatars as notification overlay badges.',
-            code: '''TectaAvatar(
+            code: '''TcAvatar(
   image: NetworkImage('url'),
-  badge: TectaAvatarBadge.online(),
+  badge: TcAvatarBadge.online(),
 )''',
             overview: Wrap(
               spacing: 20,
               runSpacing: 16,
               children: [
-                TectaAvatar(
+                TcAvatar(
                   image: NetworkImage(imageUrls[0]),
-                  badge: TectaAvatar(size: 16, image: NetworkImage(imageUrls[1])),
+                  badge: TcAvatar(size: 16, image: NetworkImage(imageUrls[1])),
                 ),
-                TectaAvatar(
+                TcAvatar(
                   image: NetworkImage(imageUrls[1]),
-                  badge: TectaAvatarBadge.online(),
+                  badge: TcAvatarBadge.online(),
                 ),
-                TectaAvatar(
+                TcAvatar(
                   image: NetworkImage(imageUrls[2]),
-                  badge: TectaAvatarBadge.away(),
+                  badge: TcAvatarBadge.away(),
                 ),
-                TectaAvatar(
+                TcAvatar(
                   image: NetworkImage(imageUrls[3]),
-                  badge: TectaAvatarBadge.busy(),
+                  badge: TcAvatarBadge.busy(),
                 ),
-                TectaAvatar(
+                TcAvatar(
                   image: NetworkImage(imageUrls[4]),
-                  badge: TectaAvatarBadge.offline(),
+                  badge: TcAvatarBadge.offline(),
                 ),
               ],
             ),
@@ -174,7 +174,7 @@ TectaAvatar(shape: TectaAvatarShape.square)''',
           ShowcaseSection(
             title: 'Sizing scale',
             note: 'Freely override the avatar dimension values. Standard sizes scale dynamically while maintaining icon ratio balance.',
-            code: '''TectaAvatar(
+            code: '''TcAvatar(
   size: 80,
   image: NetworkImage('url'),
 )''',
@@ -183,11 +183,11 @@ TectaAvatar(shape: TectaAvatarShape.square)''',
               runSpacing: 16,
               crossAxisAlignment: WrapCrossAlignment.center,
               children: [
-                TectaAvatar(size: 24, image: NetworkImage(imageUrls[0])),
-                TectaAvatar(size: 32, image: NetworkImage(imageUrls[1])),
-                TectaAvatar(size: 48, image: NetworkImage(imageUrls[2])),
-                TectaAvatar(size: 64, image: NetworkImage(imageUrls[3])),
-                TectaAvatar(size: 80, image: NetworkImage(imageUrls[4])),
+                TcAvatar(size: 24, image: NetworkImage(imageUrls[0])),
+                TcAvatar(size: 32, image: NetworkImage(imageUrls[1])),
+                TcAvatar(size: 48, image: NetworkImage(imageUrls[2])),
+                TcAvatar(size: 64, image: NetworkImage(imageUrls[3])),
+                TcAvatar(size: 80, image: NetworkImage(imageUrls[4])),
               ],
             ),
           ),

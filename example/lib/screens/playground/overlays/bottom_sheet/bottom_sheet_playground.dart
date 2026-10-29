@@ -23,12 +23,12 @@ class _BottomSheetPlaygroundState extends State<BottomSheetPlayground> {
 import 'package:flutter/material.dart';
 
 Widget build(BuildContext context) {
-  return TectaButton(
+  return TcButton(
     label: 'Open Bottom Sheet',
     onPressed: () {
-      showTectaBottomSheet(
+      showTcBottomSheet(
         context,
-        child: TectaBottomSheet(
+        child: TcBottomSheet(
           title: 'Select Option',
           showHandle: true,
           content: Column(
@@ -51,9 +51,9 @@ Widget build(BuildContext context) {
   }
 
   void _showBottomSheet() {
-    showTectaBottomSheet(
+    showTcBottomSheet(
       context,
-      child: TectaBottomSheet(
+      child: TcBottomSheet(
         title: _titleText,
         showHandle: true,
         content: Column(
@@ -84,9 +84,9 @@ Widget build(BuildContext context) {
       docContent: const BottomSheetPlaygroundDocs(),
       onCodeChanged: _onCodeChanged,
       preview: Center(
-        child: TectaButton(
+        child: TcButton(
           label: 'Open Bottom Sheet',
-          color: TectaColors.primaryMain,
+          color: TcColors.primaryMain,
           onPressed: _showBottomSheet,
         ),
       ),

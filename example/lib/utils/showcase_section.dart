@@ -26,10 +26,10 @@ class _ShowcaseSectionState extends State<ShowcaseSection> {
 
   void _copyToClipboard() {
     Clipboard.setData(ClipboardData(text: widget.code));
-    TectaSnackbar.show(
+    TcSnackbar.show(
       context,
       message: 'Code snippet copied to clipboard!',
-      variant: TectaSnackbarVariant.success,
+      variant: TcSnackbarVariant.success,
       alignment: Alignment.bottomCenter,
     );
   }
@@ -60,7 +60,7 @@ class _ShowcaseSectionState extends State<ShowcaseSection> {
               final titleWidget = Text(
                 widget.title,
                 style: TextStyle(
-                  color: isDark ? Colors.white : TectaColors.grey800,
+                  color: isDark ? Colors.white : TcColors.grey800,
                   fontWeight: FontWeight.w700,
                   fontSize: 16,
                 ),
@@ -69,13 +69,13 @@ class _ShowcaseSectionState extends State<ShowcaseSection> {
 
               final tabsWidget = SizedBox(
                 width: 190,
-                child: TectaSegmentedControl(
+                child: TcSegmentedControl(
                   height: 32,
                   outerPadding: 2.0,
                   borderRadius: BorderRadius.circular(8.0),
                   options: const [
-                    TectaSegmentedOption(label: 'Overview'),
-                    TectaSegmentedOption(label: 'Code'),
+                    TcSegmentedOption(label: 'Overview'),
+                    TcSegmentedOption(label: 'Code'),
                   ],
                   selectedIndex: _showCode ? 1 : 0,
                   onValueChanged: (index) {
@@ -165,7 +165,7 @@ class _ShowcaseSectionState extends State<ShowcaseSection> {
             right: 0,
             child: IconButton(
               icon: const Icon(Icons.copy_rounded, size: 16),
-              color: TectaColors.grey500,
+              color: TcColors.grey500,
               tooltip: 'Copy Code',
               onPressed: _copyToClipboard,
               style: IconButton.styleFrom(

@@ -1,17 +1,17 @@
 import 'package:tecta_ui/tecta_ui.dart';
 
 class TimelinePlaygroundParser {
-  static TectaTimelineIndicatorType parseIndicatorType(
-      String code, TectaTimelineIndicatorType defaultType) {
-    if (code.contains('TectaTimelineIndicatorType.outlined')) {
-      return TectaTimelineIndicatorType.outlined;
+  static TcTimelineIndicatorType parseIndicatorType(
+      String code, TcTimelineIndicatorType defaultType) {
+    if (code.contains('TcTimelineIndicatorType.outlined')) {
+      return TcTimelineIndicatorType.outlined;
     }
-    if (code.contains('TectaTimelineIndicatorType.soft')) return TectaTimelineIndicatorType.soft;
-    return TectaTimelineIndicatorType.solid;
+    if (code.contains('TcTimelineIndicatorType.soft')) return TcTimelineIndicatorType.soft;
+    return TcTimelineIndicatorType.solid;
   }
 
-  static TectaTimelineLineType parseLineType(String code, TectaTimelineLineType defaultType) {
-    if (code.contains('TectaTimelineLineType.dashed')) return TectaTimelineLineType.dashed;
-    return TectaTimelineLineType.solid;
+  static TcTimelineLineType parseLineType(String code, TcTimelineLineType defaultType) {
+    if (code.contains('TcTimelineLineType.dashed')) return TcTimelineLineType.dashed;
+    return TcTimelineLineType.solid;
   }
 }

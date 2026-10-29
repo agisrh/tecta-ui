@@ -17,8 +17,8 @@ class ColorsShowcasePage extends StatelessWidget {
           : AppBar(
               title: Text(
                 'Colors',
-                style: TectaTypography.h4.copyWith(
-                  color: TectaColors.grey800,
+                style: TcTypography.h4.copyWith(
+                  color: TcColors.grey800,
                 ),
               ),
               leading: IconButton(
@@ -38,42 +38,42 @@ class ColorsShowcasePage extends StatelessWidget {
           ShowcaseSection(
             title: 'Primary (Deep Blue)',
             note:
-                'Always use TectaColors tokens instead of hardcoded hex values. This ensures your UI responds correctly to theme changes and future palette updates across the entire design system.',
+                'Always use TcColors tokens instead of hardcoded hex values. This ensures your UI responds correctly to theme changes and future palette updates across the entire design system.',
             code: '''// Accessing Primary Colors
 Container(
-  color: TectaColors.primaryMain,
+  color: TcColors.primaryMain,
 )''',
             overview: _buildColorGroup(
               shades: [
                 _ColorShadeItem(
                   'Lighter',
-                  TectaColors.primaryLighter,
+                  TcColors.primaryLighter,
                   'FFE6EDFA',
-                  TectaColors.primaryDarker,
+                  TcColors.primaryDarker,
                 ),
                 _ColorShadeItem(
                   'Light',
-                  TectaColors.primaryLight,
+                  TcColors.primaryLight,
                   'FF7D9ECF',
-                  TectaColors.primaryDarker,
+                  TcColors.primaryDarker,
                 ),
                 _ColorShadeItem(
                   'Main',
-                  TectaColors.primaryMain,
+                  TcColors.primaryMain,
                   'FF0F2B5C',
-                  TectaColors.white,
+                  TcColors.white,
                 ),
                 _ColorShadeItem(
                   'Dark',
-                  TectaColors.primaryDark,
+                  TcColors.primaryDark,
                   'FF0A1E42',
-                  TectaColors.white,
+                  TcColors.white,
                 ),
                 _ColorShadeItem(
                   'Darker',
-                  TectaColors.primaryDarker,
+                  TcColors.primaryDarker,
                   'FF050F22',
-                  TectaColors.white,
+                  TcColors.white,
                 ),
               ],
             ),
@@ -83,39 +83,39 @@ Container(
             note: 'Secondary palette handles auxiliary focus, accents, active states, and non-primary branding visual tags.',
             code: '''// Accessing Secondary Colors
 Container(
-  color: TectaColors.secondaryMain,
+  color: TcColors.secondaryMain,
 )''',
             overview: _buildColorGroup(
               shades: [
                 _ColorShadeItem(
                   'Lighter',
-                  TectaColors.secondaryLighter,
+                  TcColors.secondaryLighter,
                   'FFFFECE4',
-                  TectaColors.secondaryDarker,
+                  TcColors.secondaryDarker,
                 ),
                 _ColorShadeItem(
                   'Light',
-                  TectaColors.secondaryLight,
+                  TcColors.secondaryLight,
                   'FFFFB399',
-                  TectaColors.secondaryDarker,
+                  TcColors.secondaryDarker,
                 ),
                 _ColorShadeItem(
                   'Main',
-                  TectaColors.secondaryMain,
+                  TcColors.secondaryMain,
                   'FFF05A24',
-                  TectaColors.white,
+                  TcColors.white,
                 ),
                 _ColorShadeItem(
                   'Dark',
-                  TectaColors.secondaryDark,
+                  TcColors.secondaryDark,
                   'FFC84517',
-                  TectaColors.white,
+                  TcColors.white,
                 ),
                 _ColorShadeItem(
                   'Darker',
-                  TectaColors.secondaryDarker,
+                  TcColors.secondaryDarker,
                   'FF802B0E',
-                  TectaColors.white,
+                  TcColors.white,
                 ),
               ],
             ),
@@ -125,39 +125,39 @@ Container(
             note: 'Success colors are utilized to reflect successful sync completion, approval prompts, and online status badges.',
             code: '''// Accessing Success Colors
 Container(
-  color: TectaColors.successMain,
+  color: TcColors.successMain,
 )''',
             overview: _buildColorGroup(
               shades: [
                 _ColorShadeItem(
                   'Lighter',
-                  TectaColors.successLighter,
+                  TcColors.successLighter,
                   'FFE1F8EB',
-                  TectaColors.successDarker,
+                  TcColors.successDarker,
                 ),
                 _ColorShadeItem(
                   'Light',
-                  TectaColors.successLight,
+                  TcColors.successLight,
                   'FF86EFAC',
-                  TectaColors.successDarker,
+                  TcColors.successDarker,
                 ),
                 _ColorShadeItem(
                   'Main',
-                  TectaColors.successMain,
+                  TcColors.successMain,
                   'FF22C55E',
-                  TectaColors.white,
+                  TcColors.white,
                 ),
                 _ColorShadeItem(
                   'Dark',
-                  TectaColors.successDark,
+                  TcColors.successDark,
                   'FF16A34A',
-                  TectaColors.white,
+                  TcColors.white,
                 ),
                 _ColorShadeItem(
                   'Darker',
-                  TectaColors.successDarker,
+                  TcColors.successDarker,
                   'FF115E59',
-                  TectaColors.white,
+                  TcColors.white,
                 ),
               ],
             ),
@@ -167,39 +167,39 @@ Container(
             note: 'Info colors are designed for non-critical helpful tips, notifications, user guides, or status updates.',
             code: '''// Accessing Info Colors
 Container(
-  color: TectaColors.infoMain,
+  color: TcColors.infoMain,
 )''',
             overview: _buildColorGroup(
               shades: [
                 _ColorShadeItem(
                   'Lighter',
-                  TectaColors.infoLighter,
+                  TcColors.infoLighter,
                   'FFCAFDF5',
-                  TectaColors.infoDarker,
+                  TcColors.infoDarker,
                 ),
                 _ColorShadeItem(
                   'Light',
-                  TectaColors.infoLight,
+                  TcColors.infoLight,
                   'FF61F3F3',
-                  TectaColors.infoDarker,
+                  TcColors.infoDarker,
                 ),
                 _ColorShadeItem(
                   'Main',
-                  TectaColors.infoMain,
+                  TcColors.infoMain,
                   'FF00B8D9',
-                  TectaColors.white,
+                  TcColors.white,
                 ),
                 _ColorShadeItem(
                   'Dark',
-                  TectaColors.infoDark,
+                  TcColors.infoDark,
                   'FF006C9C',
-                  TectaColors.white,
+                  TcColors.white,
                 ),
                 _ColorShadeItem(
                   'Darker',
-                  TectaColors.infoDarker,
+                  TcColors.infoDarker,
                   'FF003768',
-                  TectaColors.white,
+                  TcColors.white,
                 ),
               ],
             ),
@@ -209,39 +209,39 @@ Container(
             note: 'Warning colors highlight pending states, system warnings, or actions that require a bit of caution.',
             code: '''// Accessing Warning Colors
 Container(
-  color: TectaColors.warningMain,
+  color: TcColors.warningMain,
 )''',
             overview: _buildColorGroup(
               shades: [
                 _ColorShadeItem(
                   'Lighter',
-                  TectaColors.warningLighter,
+                  TcColors.warningLighter,
                   'FFFFF5CC',
-                  TectaColors.warningDarker,
+                  TcColors.warningDarker,
                 ),
                 _ColorShadeItem(
                   'Light',
-                  TectaColors.warningLight,
+                  TcColors.warningLight,
                   'FFFFD666',
-                  TectaColors.warningDarker,
+                  TcColors.warningDarker,
                 ),
                 _ColorShadeItem(
                   'Main',
-                  TectaColors.warningMain,
+                  TcColors.warningMain,
                   'FFFFAB00',
-                  TectaColors.white,
+                  TcColors.white,
                 ),
                 _ColorShadeItem(
                   'Dark',
-                  TectaColors.warningDark,
+                  TcColors.warningDark,
                   'FFB77900',
-                  TectaColors.white,
+                  TcColors.white,
                 ),
                 _ColorShadeItem(
                   'Darker',
-                  TectaColors.warningDarker,
+                  TcColors.warningDarker,
                   'FF7A4F01',
-                  TectaColors.white,
+                  TcColors.white,
                 ),
               ],
             ),
@@ -251,39 +251,39 @@ Container(
             note: 'Error colors represent system errors, failed syncs, destructive operations (delete/reject), or validation issues.',
             code: '''// Accessing Error Colors
 Container(
-  color: TectaColors.errorMain,
+  color: TcColors.errorMain,
 )''',
             overview: _buildColorGroup(
               shades: [
                 _ColorShadeItem(
                   'Lighter',
-                  TectaColors.errorLighter,
+                  TcColors.errorLighter,
                   'FFFFE9D5',
-                  TectaColors.errorDarker,
+                  TcColors.errorDarker,
                 ),
                 _ColorShadeItem(
                   'Light',
-                  TectaColors.errorLight,
+                  TcColors.errorLight,
                   'FFFFAC82',
-                  TectaColors.errorDarker,
+                  TcColors.errorDarker,
                 ),
                 _ColorShadeItem(
                   'Main',
-                  TectaColors.errorMain,
+                  TcColors.errorMain,
                   'FFFF5630',
-                  TectaColors.white,
+                  TcColors.white,
                 ),
                 _ColorShadeItem(
                   'Dark',
-                  TectaColors.errorDark,
+                  TcColors.errorDark,
                   'FFB7211F',
-                  TectaColors.white,
+                  TcColors.white,
                 ),
                 _ColorShadeItem(
                   'Darker',
-                  TectaColors.errorDarker,
+                  TcColors.errorDarker,
                   'FF7A0C2E',
-                  TectaColors.white,
+                  TcColors.white,
                 ),
               ],
             ),
@@ -292,69 +292,69 @@ Container(
             title: 'Greys Scale',
             code: '''// Accessing Neutral Greys
 Container(
-  color: TectaColors.grey500,
+  color: TcColors.grey500,
 )''',
             overview: _buildColorGroup(
               shades: [
                 _ColorShadeItem(
                   'Grey 50',
-                  TectaColors.grey50,
+                  TcColors.grey50,
                   'FFFDFDFD',
-                  TectaColors.grey800,
+                  TcColors.grey800,
                 ),
                 _ColorShadeItem(
                   'Grey 100',
-                  TectaColors.grey100,
+                  TcColors.grey100,
                   'FFF9FAFB',
-                  TectaColors.grey800,
+                  TcColors.grey800,
                 ),
                 _ColorShadeItem(
                   'Grey 200',
-                  TectaColors.grey200,
+                  TcColors.grey200,
                   'FFF4F6F8',
-                  TectaColors.grey800,
+                  TcColors.grey800,
                 ),
                 _ColorShadeItem(
                   'Grey 300',
-                  TectaColors.grey300,
+                  TcColors.grey300,
                   'FFDFE3E8',
-                  TectaColors.grey800,
+                  TcColors.grey800,
                 ),
                 _ColorShadeItem(
                   'Grey 400',
-                  TectaColors.grey400,
+                  TcColors.grey400,
                   'FFC4CDD5',
-                  TectaColors.grey800,
+                  TcColors.grey800,
                 ),
                 _ColorShadeItem(
                   'Grey 500',
-                  TectaColors.grey500,
+                  TcColors.grey500,
                   'FF919EAB',
-                  TectaColors.white,
+                  TcColors.white,
                 ),
                 _ColorShadeItem(
                   'Grey 600',
-                  TectaColors.grey600,
+                  TcColors.grey600,
                   'FF637381',
-                  TectaColors.white,
+                  TcColors.white,
                 ),
                 _ColorShadeItem(
                   'Grey 700',
-                  TectaColors.grey700,
+                  TcColors.grey700,
                   'FF454F5B',
-                  TectaColors.white,
+                  TcColors.white,
                 ),
                 _ColorShadeItem(
                   'Grey 800',
-                  TectaColors.grey800,
+                  TcColors.grey800,
                   'FF212B36',
-                  TectaColors.white,
+                  TcColors.white,
                 ),
                 _ColorShadeItem(
                   'Grey 900',
-                  TectaColors.grey900,
+                  TcColors.grey900,
                   'FF161C24',
-                  TectaColors.white,
+                  TcColors.white,
                 ),
               ],
             ),
@@ -379,14 +379,14 @@ Container(
               children: [
                 Text(
                   shade.name,
-                  style: TectaTypography.body2.copyWith(
+                  style: TcTypography.body2.copyWith(
                     color: shade.textColor,
                     fontWeight: FontWeight.w600,
                   ),
                 ),
                 Text(
                   '#${shade.hex}',
-                  style: TectaTypography.caption.copyWith(
+                  style: TcTypography.caption.copyWith(
                     color: shade.textColor,
                     fontFamily: 'monospace',
                     fontSize: 12,

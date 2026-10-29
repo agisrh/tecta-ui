@@ -29,8 +29,8 @@ class _ChipShowcasePageState extends State<ChipShowcasePage> {
           : AppBar(
               title: Text(
                 'Chip',
-                style: TectaTypography.h4.copyWith(
-                  color: isDark ? Colors.white : TectaColors.grey800,
+                style: TcTypography.h4.copyWith(
+                  color: isDark ? Colors.white : TcColors.grey800,
                 ),
               ),
               leading: IconButton(
@@ -49,35 +49,35 @@ class _ChipShowcasePageState extends State<ChipShowcasePage> {
         sections: [
           ShowcaseSection(
             title: 'Visual Variants',
-            note: 'TectaChip is available in three visual variants: Filled (solid backdrop), Outlined (transparent with borders), and Soft (tinted opacity background).',
+            note: 'TcChip is available in three visual variants: Filled (solid backdrop), Outlined (transparent with borders), and Soft (tinted opacity background).',
             code: '''// Filled
-TectaChip(variant: TectaChipVariant.filled, label: 'Filled')
+TcChip(variant: TcChipVariant.filled, label: 'Filled')
 
 // Outlined
-TectaChip(variant: TectaChipVariant.outlined, label: 'Outlined')
+TcChip(variant: TcChipVariant.outlined, label: 'Outlined')
 
 // Soft
-TectaChip(variant: TectaChipVariant.soft, label: 'Soft')''',
+TcChip(variant: TcChipVariant.soft, label: 'Soft')''',
             overview: Wrap(
               spacing: 12,
               runSpacing: 12,
               children: [
-                TectaChip(
+                TcChip(
                   label: 'Filled Chip',
-                  variant: TectaChipVariant.filled,
-                  color: TectaColors.primaryMain,
+                  variant: TcChipVariant.filled,
+                  color: TcColors.primaryMain,
                   onTap: () => _showFeedback('Filled tapped'),
                 ),
-                TectaChip(
+                TcChip(
                   label: 'Outlined Chip',
-                  variant: TectaChipVariant.outlined,
-                  color: TectaColors.primaryMain,
+                  variant: TcChipVariant.outlined,
+                  color: TcColors.primaryMain,
                   onTap: () => _showFeedback('Outlined tapped'),
                 ),
-                TectaChip(
+                TcChip(
                   label: 'Soft Tinted Chip',
-                  variant: TectaChipVariant.soft,
-                  color: TectaColors.primaryMain,
+                  variant: TcChipVariant.soft,
+                  color: TcColors.primaryMain,
                   onTap: () => _showFeedback('Soft tapped'),
                 ),
               ],
@@ -86,12 +86,12 @@ TectaChip(variant: TectaChipVariant.soft, label: 'Soft')''',
           ShowcaseSection(
             title: 'With Avatars & Custom Icons',
             note: 'Easily attach leading elements such as text avatars, custom image circles, action icons, or change delete button symbols.',
-            code: '''TectaChip(
-  avatar: TectaAvatar(text: 'M'),
+            code: '''TcChip(
+  avatar: TcAvatar(text: 'M'),
   label: 'User Profile',
 )
 
-TectaChip(
+TcChip(
   icon: Icon(Icons.mood),
   label: 'Happy Status',
 )''',
@@ -99,24 +99,24 @@ TectaChip(
               spacing: 16,
               runSpacing: 12,
               children: [
-                TectaChip(
+                TcChip(
                   label: 'Marcus Carter',
-                  variant: TectaChipVariant.soft,
-                  color: TectaColors.successMain,
-                  avatar: const TectaAvatar(text: 'M'),
+                  variant: TcChipVariant.soft,
+                  color: TcColors.successMain,
+                  avatar: const TcAvatar(text: 'M'),
                   onTap: () => _showFeedback('User profile clicked'),
                 ),
-                TectaChip(
+                TcChip(
                   label: 'Happy Mood',
-                  variant: TectaChipVariant.outlined,
-                  color: TectaColors.infoMain,
+                  variant: TcChipVariant.outlined,
+                  color: TcColors.infoMain,
                   icon: const Icon(Icons.mood_rounded),
                   onTap: () => _showFeedback('Mood status clicked'),
                 ),
-                TectaChip(
+                TcChip(
                   label: 'Custom Delete Icon',
-                  variant: TectaChipVariant.filled,
-                  color: TectaColors.primaryMain,
+                  variant: TcChipVariant.filled,
+                  color: TcColors.primaryMain,
                   icon: const Icon(Icons.cloud_done_rounded),
                   onDelete: () => _showFeedback('Delete tapped'),
                   deleteIcon: const Icon(Icons.close_rounded, size: 14),
@@ -126,28 +126,28 @@ TectaChip(
           ),
           ShowcaseSection(
             title: 'Sizes & Dimensions',
-            note: 'TectaChip supports small and medium sizing classes to fit into filter rows or compact metadata tags.',
-            code: '''TectaChip(
-  size: TectaChipSize.small,
+            note: 'TcChip supports small and medium sizing classes to fit into filter rows or compact metadata tags.',
+            code: '''TcChip(
+  size: TcChipSize.small,
   label: 'Small Density',
 )''',
             overview: Row(
               children: [
-                TectaChip(
+                TcChip(
                   label: 'Small Density',
-                  variant: TectaChipVariant.soft,
-                  size: TectaChipSize.small,
-                  color: TectaColors.primaryMain,
-                  avatar: const TectaAvatar(text: 'S'),
+                  variant: TcChipVariant.soft,
+                  size: TcChipSize.small,
+                  color: TcColors.primaryMain,
+                  avatar: const TcAvatar(text: 'S'),
                   onDelete: () => _showFeedback('Small deleted'),
                 ),
                 const SizedBox(width: 24),
-                TectaChip(
+                TcChip(
                   label: 'Medium Density',
-                  variant: TectaChipVariant.soft,
-                  size: TectaChipSize.medium,
-                  color: TectaColors.primaryMain,
-                  avatar: const TectaAvatar(text: 'M'),
+                  variant: TcChipVariant.soft,
+                  size: TcChipSize.medium,
+                  color: TcColors.primaryMain,
+                  avatar: const TcAvatar(text: 'M'),
                   onDelete: () => _showFeedback('Medium deleted'),
                 ),
               ],
@@ -156,7 +156,7 @@ TectaChip(
           ShowcaseSection(
             title: 'Disabled State',
             note: 'Deactivate chips by settings isEnabled to false to freeze click and delete actions.',
-            code: '''TectaChip(
+            code: '''TcChip(
   isEnabled: false,
   label: 'Disabled option',
 )''',
@@ -164,16 +164,16 @@ TectaChip(
               spacing: 12,
               runSpacing: 12,
               children: [
-                TectaChip(
+                TcChip(
                   label: 'Disabled Option',
-                  variant: TectaChipVariant.filled,
+                  variant: TcChipVariant.filled,
                   isEnabled: false,
-                  avatar: const TectaAvatar(text: 'D'),
+                  avatar: const TcAvatar(text: 'D'),
                   onDelete: () {},
                 ),
-                TectaChip(
+                TcChip(
                   label: 'Disabled Outlined',
-                  variant: TectaChipVariant.outlined,
+                  variant: TcChipVariant.outlined,
                   isEnabled: false,
                   icon: const Icon(Icons.lock_rounded),
                   onDelete: () {},

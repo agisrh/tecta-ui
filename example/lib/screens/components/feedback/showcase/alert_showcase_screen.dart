@@ -34,8 +34,8 @@ class _AlertShowcasePageState extends State<AlertShowcasePage> {
           : AppBar(
               title: Text(
                 'Alert',
-                style: TectaTypography.h4.copyWith(
-                  color: isDark ? Colors.white : TectaColors.grey800,
+                style: TcTypography.h4.copyWith(
+                  color: isDark ? Colors.white : TcColors.grey800,
                 ),
               ),
               leading: IconButton(
@@ -61,30 +61,30 @@ class _AlertShowcasePageState extends State<AlertShowcasePage> {
         sections: [
           ShowcaseSection(
             title: 'Soft Alerts (Standard)',
-            note: 'TectaAlert is inline feedback with 4 severities: info, success, warning, error. Soft variant features a light tinted background.',
-            code: '''TectaAlert(
-  severity: TectaAlertSeverity.info,
+            note: 'TcAlert is inline feedback with 4 severities: info, success, warning, error. Soft variant features a light tinted background.',
+            code: '''TcAlert(
+  severity: TcAlertSeverity.info,
   message: 'This is an info alert.',
 )''',
             overview: Column(
               children: [
-                const TectaAlert(
-                  severity: TectaAlertSeverity.info,
+                const TcAlert(
+                  severity: TcAlertSeverity.info,
                   message: 'This is an info alert — check it out!',
                 ),
                 const SizedBox(height: 12),
-                const TectaAlert(
-                  severity: TectaAlertSeverity.success,
+                const TcAlert(
+                  severity: TcAlertSeverity.success,
                   message: 'This is a success alert — check it out!',
                 ),
                 const SizedBox(height: 12),
-                const TectaAlert(
-                  severity: TectaAlertSeverity.warning,
+                const TcAlert(
+                  severity: TcAlertSeverity.warning,
                   message: 'This is a warning alert — check it out!',
                 ),
                 const SizedBox(height: 12),
-                const TectaAlert(
-                  severity: TectaAlertSeverity.error,
+                const TcAlert(
+                  severity: TcAlertSeverity.error,
                   message: 'This is an error alert — check it out!',
                 ),
               ],
@@ -93,34 +93,34 @@ class _AlertShowcasePageState extends State<AlertShowcasePage> {
           ShowcaseSection(
             title: 'Outlined Alerts',
             note: 'Uses outline border design instead of solid colored backgrounds, ideal for low-contrast page positions.',
-            code: '''TectaAlert(
-  severity: TectaAlertSeverity.info,
-  variant: TectaAlertVariant.outlined,
+            code: '''TcAlert(
+  severity: TcAlertSeverity.info,
+  variant: TcAlertVariant.outlined,
   message: 'This is an outlined alert.',
 )''',
             overview: Column(
               children: [
-                const TectaAlert(
-                  severity: TectaAlertSeverity.info,
-                  variant: TectaAlertVariant.outlined,
+                const TcAlert(
+                  severity: TcAlertSeverity.info,
+                  variant: TcAlertVariant.outlined,
                   message: 'This is an outlined info alert.',
                 ),
                 const SizedBox(height: 12),
-                const TectaAlert(
-                  severity: TectaAlertSeverity.success,
-                  variant: TectaAlertVariant.outlined,
+                const TcAlert(
+                  severity: TcAlertSeverity.success,
+                  variant: TcAlertVariant.outlined,
                   message: 'This is an outlined success alert.',
                 ),
                 const SizedBox(height: 12),
-                const TectaAlert(
-                  severity: TectaAlertSeverity.warning,
-                  variant: TectaAlertVariant.outlined,
+                const TcAlert(
+                  severity: TcAlertSeverity.warning,
+                  variant: TcAlertVariant.outlined,
                   message: 'This is an outlined warning alert.',
                 ),
                 const SizedBox(height: 12),
-                const TectaAlert(
-                  severity: TectaAlertSeverity.error,
-                  variant: TectaAlertVariant.outlined,
+                const TcAlert(
+                  severity: TcAlertSeverity.error,
+                  variant: TcAlertVariant.outlined,
                   message: 'This is an outlined error alert.',
                 ),
               ],
@@ -129,34 +129,34 @@ class _AlertShowcasePageState extends State<AlertShowcasePage> {
           ShowcaseSection(
             title: 'Filled Banners & Alerts',
             note: 'Featuring high-contrast solid backgrounds, best suited for immediate critical attention.',
-            code: '''TectaAlert(
-  severity: TectaAlertSeverity.info,
-  variant: TectaAlertVariant.filled,
+            code: '''TcAlert(
+  severity: TcAlertSeverity.info,
+  variant: TcAlertVariant.filled,
   message: 'Filled info alert',
 )''',
             overview: Column(
               children: [
-                const TectaAlert(
-                  severity: TectaAlertSeverity.info,
-                  variant: TectaAlertVariant.filled,
+                const TcAlert(
+                  severity: TcAlertSeverity.info,
+                  variant: TcAlertVariant.filled,
                   message: 'This is a filled info alert.',
                 ),
                 const SizedBox(height: 12),
-                const TectaAlert(
-                  severity: TectaAlertSeverity.success,
-                  variant: TectaAlertVariant.filled,
+                const TcAlert(
+                  severity: TcAlertSeverity.success,
+                  variant: TcAlertVariant.filled,
                   message: 'This is a filled success alert.',
                 ),
                 const SizedBox(height: 12),
-                const TectaAlert(
-                  severity: TectaAlertSeverity.warning,
-                  variant: TectaAlertVariant.filled,
+                const TcAlert(
+                  severity: TcAlertSeverity.warning,
+                  variant: TcAlertVariant.filled,
                   message: 'This is a filled warning alert.',
                 ),
                 const SizedBox(height: 12),
-                const TectaAlert(
-                  severity: TectaAlertSeverity.error,
-                  variant: TectaAlertVariant.filled,
+                const TcAlert(
+                  severity: TcAlertSeverity.error,
+                  variant: TcAlertVariant.filled,
                   message: 'This is a filled error alert.',
                 ),
               ],
@@ -165,31 +165,31 @@ class _AlertShowcasePageState extends State<AlertShowcasePage> {
           ShowcaseSection(
             title: 'Alerts with Action or Close Buttons',
             note: 'Pass a callback to onClose to trigger close icon, or add custom action buttons to resolve alerts.',
-            code: '''TectaAlert(
-  severity: TectaAlertSeverity.success,
+            code: '''TcAlert(
+  severity: TcAlertSeverity.success,
   message: 'Dismissible alert',
   onClose: () => dismissAlert(),
 )''',
             overview: Column(
               children: [
                 if (_showSuccessAlert)
-                  TectaAlert(
-                    severity: TectaAlertSeverity.success,
+                  TcAlert(
+                    severity: TcAlertSeverity.success,
                     message: 'Click the close icon to dismiss this success alert.',
                     onClose: () => setState(() => _showSuccessAlert = false),
                   ),
                 if (_showSuccessAlert) const SizedBox(height: 12),
                 if (_showInfoAlert)
-                  TectaAlert(
-                    severity: TectaAlertSeverity.info,
-                    variant: TectaAlertVariant.outlined,
+                  TcAlert(
+                    severity: TcAlertSeverity.info,
+                    variant: TcAlertVariant.outlined,
                     title: 'Dismissible Outlined Alert',
                     message: 'This is an outlined alert with close action.',
                     onClose: () => setState(() => _showInfoAlert = false),
                   ),
                 if (_showInfoAlert) const SizedBox(height: 12),
-                TectaAlert(
-                  severity: TectaAlertSeverity.warning,
+                TcAlert(
+                  severity: TcAlertSeverity.warning,
                   message: 'This alert contains an action button.',
                   action: InkWell(
                     onTap: () {
@@ -202,8 +202,8 @@ class _AlertShowcasePageState extends State<AlertShowcasePage> {
                       padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
                       child: Text(
                         'Undo',
-                        style: TectaTypography.caption.copyWith(
-                          color: TectaColors.warningDarker,
+                        style: TcTypography.caption.copyWith(
+                          color: TcColors.warningDarker,
                           fontWeight: FontWeight.bold,
                         ),
                       ),

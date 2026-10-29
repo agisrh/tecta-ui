@@ -32,10 +32,10 @@ class IconsPlaygroundParser {
   }
 
   static Color parseColor(String code, Color defaultColor) {
-    if (code.contains('TectaColors.primaryMain')) return TectaColors.primaryMain;
-    if (code.contains('TectaColors.secondaryMain')) return TectaColors.secondaryMain;
-    if (code.contains('TectaColors.successMain')) return TectaColors.successMain;
-    if (code.contains('TectaColors.errorMain')) return TectaColors.errorMain;
+    if (code.contains('TcColors.primaryMain')) return TcColors.primaryMain;
+    if (code.contains('TcColors.secondaryMain')) return TcColors.secondaryMain;
+    if (code.contains('TcColors.successMain')) return TcColors.successMain;
+    if (code.contains('TcColors.errorMain')) return TcColors.errorMain;
     return defaultColor;
   }
 }

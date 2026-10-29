@@ -24,7 +24,7 @@ class _AccordionPlaygroundState extends State<AccordionPlayground> {
 import 'package:flutter/material.dart';
 
 Widget build(BuildContext context) {
-  return TectaAccordion(
+  return TcAccordion(
     title: 'Accordion Panel Title',
     subtitle: 'Optional helper caption',
     child: Text('Collapsible nested panel description text goes here.'),
@@ -48,7 +48,7 @@ Widget build(BuildContext context) {
       onCodeChanged: _onCodeChanged,
       preview: Padding(
         padding: const EdgeInsets.symmetric(horizontal: 16.0),
-        child: TectaAccordion(
+        child: TcAccordion(
           title: _titleText,
           subtitle: _subtitleText,
           child: const Padding(

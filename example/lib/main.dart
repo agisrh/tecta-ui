@@ -3,14 +3,14 @@ import 'package:tecta_ui/tecta_ui.dart';
 import 'screens/home_screen.dart';
 
 void main() {
-  runApp(const TectaShowcaseApp());
+  runApp(const TcShowcaseApp());
 }
 
 /// Global notifier to manage theme mode state in the showcase application.
 final ValueNotifier<ThemeMode> themeNotifier = ValueNotifier<ThemeMode>(ThemeMode.light);
 
-class TectaShowcaseApp extends StatelessWidget {
-  const TectaShowcaseApp({super.key});
+class TcShowcaseApp extends StatelessWidget {
+  const TcShowcaseApp({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -18,10 +18,10 @@ class TectaShowcaseApp extends StatelessWidget {
       valueListenable: themeNotifier,
       builder: (context, currentMode, child) {
         return MaterialApp(
-          title: 'Tecta UI',
+          title: 'Tc UI',
           debugShowCheckedModeBanner: false,
-          theme: TectaTheme.lightTheme,
-          darkTheme: TectaTheme.darkTheme,
+          theme: TcTheme.lightTheme,
+          darkTheme: TcTheme.darkTheme,
           themeMode: currentMode,
           home: const ShowcaseHomeScreen(),
         );

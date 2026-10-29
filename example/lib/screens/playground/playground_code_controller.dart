@@ -16,7 +16,7 @@ class CodePlaygroundController extends TextEditingController {
     // A basic Dart syntax highlighter using Regex
     final regExp = RegExp(
       r'\b(import|class|extends|final|const|return|Widget|build|BuildContext|context|void|null|true|false|super)\b|' // Keywords [1]
-      r'\b(TectaCard|TectaButton|TectaAlert|TectaTextField|Text|Padding|Row|Column|EdgeInsets|TextStyle|Divider|Container|BoxDecoration|BorderRadius)\b|' // Widget/Class names [2]
+      r'\b(TcCard|TcButton|TcAlert|TcTextField|Text|Padding|Row|Column|EdgeInsets|TextStyle|Divider|Container|BoxDecoration|BorderRadius)\b|' // Widget/Class names [2]
       r'([a-zA-Z0-9_-]+)(?=\:)|' // Parameters/Key arguments [3]
       r'(".*?"|' +
           "'.*?')" +

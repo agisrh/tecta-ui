@@ -15,7 +15,7 @@ class SyntaxHighlightedCode extends StatelessWidget {
     final regExp = RegExp(
       r'//.*$|' // Comments [0]
       r'\b(import|class|extends|final|const|return|Widget|build|BuildContext|context|void|null|true|false|super|void\s+main|runApp|required|this|static|late|async|await|enum|switch|case|default|if|else|for|in|new)\b|' // Keywords [1]
-      r'\b(TectaCard|TectaButton|TectaAlert|TectaTextField|TectaTheme|TectaColors|TectaTypography|TectaSnackbar|MaterialApp|MyApp|Text|Padding|Row|Column|EdgeInsets|TextStyle|Divider|Container|BoxDecoration|BorderRadius|Scaffold|Center|ThemeData|ThemeMode|ValueNotifier|SizedBox|Icon|IconButton|AppBar|Navigator|MediaQuery|LayoutBuilder|StatelessWidget|StatefulWidget|State|Widget|BuildContext|Key|GlobalKey|Color|Colors|Icons)\b|' // Widgets/Classes [2]
+      r'\b(TcCard|TcButton|TcAlert|TcTextField|TcTheme|TcColors|TcTypography|TcSnackbar|MaterialApp|MyApp|Text|Padding|Row|Column|EdgeInsets|TextStyle|Divider|Container|BoxDecoration|BorderRadius|Scaffold|Center|ThemeData|ThemeMode|ValueNotifier|SizedBox|Icon|IconButton|AppBar|Navigator|MediaQuery|LayoutBuilder|StatelessWidget|StatefulWidget|State|Widget|BuildContext|Key|GlobalKey|Color|Colors|Icons)\b|' // Widgets/Classes [2]
       r'([a-zA-Z0-9_]+)(?=:)|' // Parameters/Keys [3]
       r'(\".*?\"|'
       "'.*?')"

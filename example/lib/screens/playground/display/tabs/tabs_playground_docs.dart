@@ -16,9 +16,9 @@ class TabsPlaygroundDocs extends StatelessWidget {
         border: TableBorder.all(color: const Color(0xFF333333), width: 0.5),
         children: [
           _buildRow('Property', 'Type', 'Description', isHeader: true),
-          _buildRow('variant', 'TectaTabsVariant', 'The layout variant style (line, pill, contained)'),
+          _buildRow('variant', 'TcTabsVariant', 'The layout variant style (line, pill, contained)'),
           _buildRow('selectedIndex', 'int', 'Current selected tab option index'),
-          _buildRow('tabs', 'List<TectaTab>', 'List of tab tags containing labels and icons'),
+          _buildRow('tabs', 'List<TcTab>', 'List of tab tags containing labels and icons'),
           _buildRow('onChanged', 'ValueChanged<int>?', 'Callback trigger on selecting tabs'),
         ],
       ),

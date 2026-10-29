@@ -17,26 +17,26 @@ class TimelinePlayground extends StatefulWidget {
 }
 
 class _TimelinePlaygroundState extends State<TimelinePlayground> {
-  TectaTimelineIndicatorType _indicatorType = TectaTimelineIndicatorType.solid;
-  TectaTimelineLineType _lineType = TectaTimelineLineType.solid;
+  TcTimelineIndicatorType _indicatorType = TcTimelineIndicatorType.solid;
+  TcTimelineLineType _lineType = TcTimelineLineType.solid;
 
   final String _defaultCode = '''import 'package:tecta_ui/tecta_ui.dart';
 import 'package:flutter/material.dart';
 
 Widget build(BuildContext context) {
-  return TectaTimeline(
+  return TcTimeline(
     children: [
-      TectaTimelineItem(
+      TcTimelineItem(
         title: 'Ordered',
         time: '09:30 AM',
-        indicatorType: TectaTimelineIndicatorType.solid,
-        lineType: TectaTimelineLineType.solid,
+        indicatorType: TcTimelineIndicatorType.solid,
+        lineType: TcTimelineLineType.solid,
       ),
-      TectaTimelineItem(
+      TcTimelineItem(
         title: 'Shipped',
         time: '11:15 AM',
-        indicatorType: TectaTimelineIndicatorType.solid,
-        lineType: TectaTimelineLineType.solid,
+        indicatorType: TcTimelineIndicatorType.solid,
+        lineType: TcTimelineLineType.solid,
       ),
     ],
   );
@@ -44,8 +44,8 @@ Widget build(BuildContext context) {
 
   void _onCodeChanged(String code) {
     setState(() {
-      _indicatorType = TimelinePlaygroundParser.parseIndicatorType(code, TectaTimelineIndicatorType.solid);
-      _lineType = TimelinePlaygroundParser.parseLineType(code, TectaTimelineLineType.solid);
+      _indicatorType = TimelinePlaygroundParser.parseIndicatorType(code, TcTimelineIndicatorType.solid);
+      _lineType = TimelinePlaygroundParser.parseLineType(code, TcTimelineLineType.solid);
     });
   }
 
@@ -59,21 +59,21 @@ Widget build(BuildContext context) {
       onCodeChanged: _onCodeChanged,
       preview: Padding(
         padding: const EdgeInsets.symmetric(horizontal: 24.0),
-        child: TectaTimeline(
+        child: TcTimeline(
           children: [
-            TectaTimelineItem(
+            TcTimelineItem(
               title: 'Ordered',
               time: '09:30 AM',
               indicatorType: _indicatorType,
               lineType: _lineType,
             ),
-            TectaTimelineItem(
+            TcTimelineItem(
               title: 'Shipped',
               time: '11:15 AM',
               indicatorType: _indicatorType,
               lineType: _lineType,
             ),
-            TectaTimelineItem(
+            TcTimelineItem(
               title: 'Delivered',
               time: '02:40 PM',
               indicatorType: _indicatorType,

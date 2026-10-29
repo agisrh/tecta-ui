@@ -16,7 +16,7 @@ class DropdownMenuPlaygroundDocs extends StatelessWidget {
         border: TableBorder.all(color: const Color(0xFF333333), width: 0.5),
         children: [
           _buildRow('Property', 'Type', 'Description', isHeader: true),
-          _buildRow('items', 'List<TectaDropdownMenuItem>', 'The action option items list rendered inside overlay'),
+          _buildRow('items', 'List<TcDropdownMenuItem>', 'The action option items list rendered inside overlay'),
           _buildRow('child', 'Widget', 'The target child element anchored to toggle the dropdown overlay'),
         ],
       ),

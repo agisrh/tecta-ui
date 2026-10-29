@@ -17,8 +17,8 @@ class SkeletonShowcasePage extends StatelessWidget {
           : AppBar(
               title: Text(
                 'Skeleton',
-                style: TectaTypography.h4.copyWith(
-                  color: isDark ? Colors.white : TectaColors.grey800,
+                style: TcTypography.h4.copyWith(
+                  color: isDark ? Colors.white : TcColors.grey800,
                 ),
               ),
               leading: IconButton(
@@ -37,25 +37,25 @@ class SkeletonShowcasePage extends StatelessWidget {
         sections: [
           ShowcaseSection(
             title: 'Individual Placeholders',
-            note: 'TectaSkeleton provides a premium shimmering layout mockup indicator to mock circles, lines, or specific boundary frames.',
+            note: 'TcSkeleton provides a premium shimmering layout mockup indicator to mock circles, lines, or specific boundary frames.',
             code: '''// Circle
-TectaSkeleton(
+TcSkeleton(
   width: 48,
   height: 48,
   shape: BoxShape.circle,
 )
 
 // Line / Block
-TectaSkeleton(width: 200, height: 16)''',
+TcSkeleton(width: 200, height: 16)''',
             overview: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
                   'Circle / Avatar Mock:',
-                  style: TextStyle(fontWeight: FontWeight.bold, color: isDark ? Colors.white70 : TectaColors.grey600),
+                  style: TextStyle(fontWeight: FontWeight.bold, color: isDark ? Colors.white70 : TcColors.grey600),
                 ),
                 const SizedBox(height: 8),
-                const TectaSkeleton(
+                const TcSkeleton(
                   width: 48,
                   height: 48,
                   shape: BoxShape.circle,
@@ -63,14 +63,14 @@ TectaSkeleton(width: 200, height: 16)''',
                 const SizedBox(height: 24),
                 Text(
                   'Text / Content Mock:',
-                  style: TextStyle(fontWeight: FontWeight.bold, color: isDark ? Colors.white70 : TectaColors.grey600),
+                  style: TextStyle(fontWeight: FontWeight.bold, color: isDark ? Colors.white70 : TcColors.grey600),
                 ),
                 const SizedBox(height: 8),
-                const TectaSkeleton(width: double.infinity, height: 16),
+                const TcSkeleton(width: double.infinity, height: 16),
                 const SizedBox(height: 8),
-                const TectaSkeleton(width: 240, height: 16),
+                const TcSkeleton(width: 240, height: 16),
                 const SizedBox(height: 8),
-                const TectaSkeleton(width: 140, height: 16),
+                const TcSkeleton(width: 140, height: 16),
               ],
             ),
           ),
@@ -82,20 +82,20 @@ TectaSkeleton(width: 200, height: 16)''',
     children: [
       Row(
         children: [
-          TectaSkeleton(width: 40, height: 40, shape: BoxShape.circle),
-          TectaSkeleton(width: 120, height: 12),
+          TcSkeleton(width: 40, height: 40, shape: BoxShape.circle),
+          TcSkeleton(width: 120, height: 12),
         ],
       ),
-      TectaSkeleton(width: double.infinity, height: 120),
+      TcSkeleton(width: double.infinity, height: 120),
     ],
   ),
 )''',
-            overview: TectaCard(
+            overview: TcCard(
               header: const Padding(
                 padding: EdgeInsets.all(16.0),
                 child: Row(
                   children: [
-                    TectaSkeleton(
+                    TcSkeleton(
                       width: 40,
                       height: 40,
                       shape: BoxShape.circle,
@@ -104,9 +104,9 @@ TectaSkeleton(width: 200, height: 16)''',
                     Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        TectaSkeleton(width: 120, height: 12),
+                        TcSkeleton(width: 120, height: 12),
                         SizedBox(height: 6),
-                        TectaSkeleton(width: 80, height: 10),
+                        TcSkeleton(width: 80, height: 10),
                       ],
                     ),
                   ],
@@ -117,14 +117,14 @@ TectaSkeleton(width: 200, height: 16)''',
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    TectaSkeleton(
+                    TcSkeleton(
                       width: double.infinity,
                       height: 140,
                     ),
                     SizedBox(height: 16),
-                    TectaSkeleton(width: double.infinity, height: 12),
+                    TcSkeleton(width: double.infinity, height: 12),
                     SizedBox(height: 8),
-                    TectaSkeleton(width: 180, height: 12),
+                    TcSkeleton(width: 180, height: 12),
                   ],
                 ),
               ),

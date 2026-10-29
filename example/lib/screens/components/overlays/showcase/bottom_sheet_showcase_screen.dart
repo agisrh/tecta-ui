@@ -7,9 +7,9 @@ class BottomSheetShowcasePage extends StatelessWidget {
   const BottomSheetShowcasePage({super.key});
 
   void _showStandardSheet(BuildContext context, bool isDark) {
-    showTectaBottomSheet(
+    showTcBottomSheet(
       context,
-      child: TectaBottomSheet(
+      child: TcBottomSheet(
         title: 'Permission Request',
         content: Column(
           mainAxisSize: MainAxisSize.min,
@@ -17,7 +17,7 @@ class BottomSheetShowcasePage extends StatelessWidget {
           children: [
             Text(
               'Allow this app to access your contacts? This helps in finding friends easily.',
-              style: TectaTypography.body2.copyWith(color: isDark ? Colors.white60 : TectaColors.grey600),
+              style: TcTypography.body2.copyWith(color: isDark ? Colors.white60 : TcColors.grey600),
             ),
             const SizedBox(height: 24.0),
             Row(
@@ -28,10 +28,10 @@ class BottomSheetShowcasePage extends StatelessWidget {
                   child: const Text('Deny'),
                 ),
                 const SizedBox(width: 8.0),
-                TectaButton(
+                TcButton(
                   label: 'Allow',
-                  color: TectaColors.primaryMain,
-                  size: TectaButtonSize.small,
+                  color: TcColors.primaryMain,
+                  size: TcButtonSize.small,
                   onPressed: () => Navigator.pop(context),
                 ),
               ],
@@ -43,9 +43,9 @@ class BottomSheetShowcasePage extends StatelessWidget {
   }
 
   void _showListMenuSheet(BuildContext context, bool isDark) {
-    showTectaBottomSheet(
+    showTcBottomSheet(
       context,
-      child: TectaBottomSheet(
+      child: TcBottomSheet(
         title: 'Choose Action',
         content: Column(
           mainAxisSize: MainAxisSize.min,
@@ -63,8 +63,8 @@ class BottomSheetShowcasePage extends StatelessWidget {
             ),
             const Divider(height: 1),
             ListTile(
-              leading: const Icon(Icons.delete_outline_rounded, color: TectaColors.errorMain),
-              title: const Text('Delete File', style: TextStyle(color: TectaColors.errorMain)),
+              leading: const Icon(Icons.delete_outline_rounded, color: TcColors.errorMain),
+              title: const Text('Delete File', style: TextStyle(color: TcColors.errorMain)),
               onTap: () => Navigator.pop(context),
             ),
           ],
@@ -74,9 +74,9 @@ class BottomSheetShowcasePage extends StatelessWidget {
   }
 
   void _showScrollableSheet(BuildContext context) {
-    showTectaBottomSheet(
+    showTcBottomSheet(
       context,
-      child: TectaBottomSheet(
+      child: TcBottomSheet(
         title: 'Available Options',
         content: SizedBox(
           height: 240,
@@ -86,10 +86,10 @@ class BottomSheetShowcasePage extends StatelessWidget {
             itemBuilder: (context, index) {
               return ListTile(
                 leading: CircleAvatar(
-                  backgroundColor: TectaColors.grey200,
+                  backgroundColor: TcColors.grey200,
                   child: Text(
                     '${index + 1}',
-                    style: const TextStyle(color: TectaColors.grey800, fontSize: 13),
+                    style: const TextStyle(color: TcColors.grey800, fontSize: 13),
                   ),
                 ),
                 title: Text('Option Title ${index + 1}'),
@@ -103,7 +103,7 @@ class BottomSheetShowcasePage extends StatelessWidget {
   }
 
   void _showDraggableSheet(BuildContext context) {
-    showTectaBottomSheet(
+    showTcBottomSheet(
       context,
       isScrollControlled: true,
       child: DraggableScrollableSheet(
@@ -112,7 +112,7 @@ class BottomSheetShowcasePage extends StatelessWidget {
         maxChildSize: 0.9,
         expand: false,
         builder: (context, scrollController) {
-          return TectaBottomSheet(
+          return TcBottomSheet(
             title: 'Draggable Sheet',
             content: ListView.separated(
               controller: scrollController,
@@ -121,7 +121,7 @@ class BottomSheetShowcasePage extends StatelessWidget {
               separatorBuilder: (context, index) => const Divider(height: 1),
               itemBuilder: (context, index) {
                 return ListTile(
-                  leading: const Icon(Icons.drag_indicator_rounded, color: TectaColors.grey400),
+                  leading: const Icon(Icons.drag_indicator_rounded, color: TcColors.grey400),
                   title: Text('Scrollable Item ${index + 1}'),
                   onTap: () => Navigator.pop(context),
                 );
@@ -144,8 +144,8 @@ class BottomSheetShowcasePage extends StatelessWidget {
           : AppBar(
               title: Text(
                 'Bottom Sheet',
-                style: TectaTypography.h4.copyWith(
-                  color: isDark ? Colors.white : TectaColors.grey800,
+                style: TcTypography.h4.copyWith(
+                  color: isDark ? Colors.white : TcColors.grey800,
                 ),
               ),
               leading: IconButton(
@@ -164,17 +164,17 @@ class BottomSheetShowcasePage extends StatelessWidget {
         sections: [
           ShowcaseSection(
             title: 'Standard Bottom Sheet',
-            note: 'TectaBottomSheet is anchored to the bottom edge of the viewport. Supports title headers, handle bars, and action parameters.',
-            code: '''showTectaBottomSheet(
+            note: 'TcBottomSheet is anchored to the bottom edge of the viewport. Supports title headers, handle bars, and action parameters.',
+            code: '''showTcBottomSheet(
   context,
-  child: TectaBottomSheet(
+  child: TcBottomSheet(
     title: 'Permission Request',
     content: Column(
       children: [Text('Allow access?')],
     ),
   ),
 )''',
-            overview: TectaButton(
+            overview: TcButton(
               label: 'Trigger Standard Sheet',
               onPressed: () => _showStandardSheet(context, isDark),
             ),
@@ -182,7 +182,7 @@ class BottomSheetShowcasePage extends StatelessWidget {
           ShowcaseSection(
             title: 'List Menu Options',
             note: 'Embed operations menu or action tiles inside the content area of the sheet.',
-            code: '''TectaBottomSheet(
+            code: '''TcBottomSheet(
   title: 'Choose Action',
   content: Column(
     children: [
@@ -190,42 +190,42 @@ class BottomSheetShowcasePage extends StatelessWidget {
     ],
   ),
 )''',
-            overview: TectaButton(
+            overview: TcButton(
               label: 'Trigger List Menu Sheet',
-              color: TectaColors.successMain,
+              color: TcColors.successMain,
               onPressed: () => _showListMenuSheet(context, isDark),
             ),
           ),
           ShowcaseSection(
             title: 'Scrollable Viewport',
             note: 'Add scrolling components inside the content slot. Recommended to wrap in sized constraints boxes.',
-            code: '''TectaBottomSheet(
+            code: '''TcBottomSheet(
   content: SizedBox(
     height: 250,
     child: ListView.builder(...),
   ),
 )''',
-            overview: TectaButton(
+            overview: TcButton(
               label: 'Trigger Scrollable Sheet',
-              color: TectaColors.warningMain,
+              color: TcColors.warningMain,
               onPressed: () => _showScrollableSheet(context),
             ),
           ),
           ShowcaseSection(
             title: 'Draggable Expandable Sheet',
-            note: 'Wrap TectaBottomSheet inside DraggableScrollableSheet to enable swipe-to-expand capabilities.',
-            code: '''showTectaBottomSheet(
+            note: 'Wrap TcBottomSheet inside DraggableScrollableSheet to enable swipe-to-expand capabilities.',
+            code: '''showTcBottomSheet(
   context,
   isScrollControlled: true,
   child: DraggableScrollableSheet(
     builder: (context, controller) {
-      return TectaBottomSheet(
+      return TcBottomSheet(
         content: ListView(controller: controller, ...),
       );
     },
   ),
 )''',
-            overview: TectaButton(
+            overview: TcButton(
               label: 'Trigger Draggable Sheet',
               color: Colors.purple,
               onPressed: () => _showDraggableSheet(context),

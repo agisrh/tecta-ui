@@ -24,10 +24,10 @@ class _PickerPlaygroundState extends State<PickerPlayground> {
 import 'package:flutter/material.dart';
 
 Widget build(BuildContext context) {
-  return TectaButton(
+  return TcButton(
     label: 'Open Date Picker',
     onPressed: () async {
-      final date = await showTectaDatePicker(
+      final date = await showTcDatePicker(
         context: context,
         initialDate: DateTime.now(),
       );
@@ -44,7 +44,7 @@ Widget build(BuildContext context) {
   Future<void> _openPicker() async {
     final now = DateTime.now();
     if (_pickerType == 'date') {
-      final res = await showTectaDatePicker(
+      final res = await showTcDatePicker(
         context: context,
         initialDate: now,
       );
@@ -54,7 +54,7 @@ Widget build(BuildContext context) {
         });
       }
     } else if (_pickerType == 'time') {
-      final res = await showTectaTimePicker(
+      final res = await showTcTimePicker(
         context: context,
         initialTime: TimeOfDay.now(),
       );
@@ -64,7 +64,7 @@ Widget build(BuildContext context) {
         });
       }
     } else if (_pickerType == 'month') {
-      final res = await showTectaMonthPicker(
+      final res = await showTcMonthPicker(
         context: context,
         initialMonth: now.month,
       );
@@ -74,7 +74,7 @@ Widget build(BuildContext context) {
         });
       }
     } else if (_pickerType == 'year') {
-      final res = await showTectaYearPicker(
+      final res = await showTcYearPicker(
         context: context,
         initialYear: now.year,
       );
@@ -97,9 +97,9 @@ Widget build(BuildContext context) {
       preview: Column(
         mainAxisSize: MainAxisSize.min,
         children: [
-          TectaButton(
+          TcButton(
             label: 'Open ${_pickerType.toUpperCase()} Picker',
-            color: TectaColors.primaryMain,
+            color: TcColors.primaryMain,
             onPressed: _openPicker,
           ),
           const SizedBox(height: 24),

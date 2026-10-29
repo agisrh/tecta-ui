@@ -16,8 +16,8 @@ class TimelinePlaygroundDocs extends StatelessWidget {
         border: TableBorder.all(color: const Color(0xFF333333), width: 0.5),
         children: [
           _buildRow('Property', 'Type', 'Description', isHeader: true),
-          _buildRow('indicatorType', 'TectaTimelineIndicatorType', 'Indicator dot style (solid/outlined/soft)'),
-          _buildRow('lineType', 'TectaTimelineLineType', 'Style of vertical path connector (solid/dashed)'),
+          _buildRow('indicatorType', 'TcTimelineIndicatorType', 'Indicator dot style (solid/outlined/soft)'),
+          _buildRow('lineType', 'TcTimelineLineType', 'Style of vertical path connector (solid/dashed)'),
           _buildRow('title', 'String', 'Step event name'),
           _buildRow('time', 'String?', 'Timestamp metadata next to node indicator'),
         ],

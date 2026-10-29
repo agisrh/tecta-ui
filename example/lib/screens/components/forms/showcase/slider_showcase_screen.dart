@@ -25,8 +25,8 @@ class _SliderShowcasePageState extends State<SliderShowcasePage> {
           : AppBar(
               title: Text(
                 'Slider',
-                style: TectaTypography.h4.copyWith(
-                  color: isDark ? Colors.white : TectaColors.grey800,
+                style: TcTypography.h4.copyWith(
+                  color: isDark ? Colors.white : TcColors.grey800,
                 ),
               ),
               leading: IconButton(
@@ -45,8 +45,8 @@ class _SliderShowcasePageState extends State<SliderShowcasePage> {
         sections: [
           ShowcaseSection(
             title: 'Continuous Slider',
-            note: 'Allows selection of values along a continuous line from 0.0 to 1.0. TectaSlider wraps Material Slider styling with customized default track tokens.',
-            code: '''TectaSlider(
+            note: 'Allows selection of values along a continuous line from 0.0 to 1.0. TcSlider wraps Material Slider styling with customized default track tokens.',
+            code: '''TcSlider(
   value: _val1,
   onChanged: (val) {
     setState(() => _val1 = val);
@@ -59,11 +59,11 @@ class _SliderShowcasePageState extends State<SliderShowcasePage> {
                   'Value: ${(_val1 * 100).toStringAsFixed(0)}%',
                   style: TextStyle(
                     fontWeight: FontWeight.bold,
-                    color: isDark ? Colors.white70 : TectaColors.grey700,
+                    color: isDark ? Colors.white70 : TcColors.grey700,
                   ),
                 ),
                 const SizedBox(height: 16),
-                TectaSlider(
+                TcSlider(
                   value: _val1,
                   onChanged: (val) {
                     setState(() {
@@ -77,13 +77,13 @@ class _SliderShowcasePageState extends State<SliderShowcasePage> {
           ShowcaseSection(
             title: 'Discrete Slider',
             note: 'Divides the slider track into equal increments. Displays optional labels above the thumb indicating current selected step.',
-            code: '''TectaSlider(
+            code: '''TcSlider(
   value: _val2,
   min: 1.0,
   max: 5.0,
   divisions: 4,
   label: _val2.toStringAsFixed(0),
-  activeColor: TectaColors.successMain,
+  activeColor: TcColors.successMain,
   onChanged: (val) {
     setState(() => _val2 = val);
   },
@@ -95,17 +95,17 @@ class _SliderShowcasePageState extends State<SliderShowcasePage> {
                   'Value Step: ${_val2.toStringAsFixed(0)}',
                   style: TextStyle(
                     fontWeight: FontWeight.bold,
-                    color: isDark ? Colors.white70 : TectaColors.grey700,
+                    color: isDark ? Colors.white70 : TcColors.grey700,
                   ),
                 ),
                 const SizedBox(height: 16),
-                TectaSlider(
+                TcSlider(
                   value: _val2,
                   min: 1.0,
                   max: 5.0,
                   divisions: 4,
                   label: _val2.toStringAsFixed(0),
-                  activeColor: TectaColors.successMain,
+                  activeColor: TcColors.successMain,
                   onChanged: (val) {
                     setState(() {
                       _val2 = val;

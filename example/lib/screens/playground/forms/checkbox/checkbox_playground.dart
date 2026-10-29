@@ -25,7 +25,7 @@ class _CheckboxPlaygroundState extends State<CheckboxPlayground> {
 import 'package:flutter/material.dart';
 
 Widget build(BuildContext context) {
-  return TectaCheckbox(
+  return TcCheckbox(
     label: 'Subscribe to Newsletter',
     value: true,
     onChanged: (val) {},
@@ -51,7 +51,7 @@ Widget build(BuildContext context) {
       preview: Column(
         mainAxisSize: MainAxisSize.min,
         children: [
-          TectaCheckbox(
+          TcCheckbox(
             label: _labelText,
             value: _checkedValue,
             onChanged: _disabledValue

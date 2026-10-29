@@ -1,11 +1,11 @@
 import 'package:tecta_ui/tecta_ui.dart';
 
 class ButtonPlaygroundParser {
-  static TectaButtonVariant parseVariant(String code, TectaButtonVariant defaultValue) {
-    final match = RegExp(r'TectaButtonVariant\.([a-zA-Z]+)').firstMatch(code);
+  static TcButtonVariant parseVariant(String code, TcButtonVariant defaultValue) {
+    final match = RegExp(r'TcButtonVariant\.([a-zA-Z]+)').firstMatch(code);
     if (match != null) {
       final val = match.group(1);
-      return TectaButtonVariant.values.firstWhere(
+      return TcButtonVariant.values.firstWhere(
         (e) => e.toString().split('.').last == val,
         orElse: () => defaultValue,
       );
@@ -13,11 +13,11 @@ class ButtonPlaygroundParser {
     return defaultValue;
   }
 
-  static TectaButtonSize parseSize(String code, TectaButtonSize defaultValue) {
-    final match = RegExp(r'TectaButtonSize\.([a-zA-Z]+)').firstMatch(code);
+  static TcButtonSize parseSize(String code, TcButtonSize defaultValue) {
+    final match = RegExp(r'TcButtonSize\.([a-zA-Z]+)').firstMatch(code);
     if (match != null) {
       final val = match.group(1);
-      return TectaButtonSize.values.firstWhere(
+      return TcButtonSize.values.firstWhere(
         (e) => e.toString().split('.').last == val,
         orElse: () => defaultValue,
       );

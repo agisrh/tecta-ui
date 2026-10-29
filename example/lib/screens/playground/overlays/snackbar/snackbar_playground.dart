@@ -18,19 +18,19 @@ class SnackbarPlayground extends StatefulWidget {
 
 class _SnackbarPlaygroundState extends State<SnackbarPlayground> {
   String _message = 'Operation successful!';
-  TectaSnackbarVariant _variant = TectaSnackbarVariant.success;
+  TcSnackbarVariant _variant = TcSnackbarVariant.success;
 
   final String _defaultCode = '''import 'package:tecta_ui/tecta_ui.dart';
 import 'package:flutter/material.dart';
 
 Widget build(BuildContext context) {
-  return TectaButton(
+  return TcButton(
     label: 'Show Toast',
     onPressed: () {
-      TectaSnackbar.show(
+      TcSnackbar.show(
         context,
         message: 'Operation successful!',
-        variant: TectaSnackbarVariant.success,
+        variant: TcSnackbarVariant.success,
       );
     },
   );
@@ -39,12 +39,12 @@ Widget build(BuildContext context) {
   void _onCodeChanged(String code) {
     setState(() {
       _message = SnackbarPlaygroundParser.parseMessage(code, 'Operation successful!');
-      _variant = SnackbarPlaygroundParser.parseVariant(code, TectaSnackbarVariant.success);
+      _variant = SnackbarPlaygroundParser.parseVariant(code, TcSnackbarVariant.success);
     });
   }
 
   void _showToast() {
-    TectaSnackbar.show(
+    TcSnackbar.show(
       context,
       message: _message,
       variant: _variant,
@@ -60,9 +60,9 @@ Widget build(BuildContext context) {
       docContent: const SnackbarPlaygroundDocs(),
       onCodeChanged: _onCodeChanged,
       preview: Center(
-        child: TectaButton(
+        child: TcButton(
           label: 'Show Toast',
-          color: TectaColors.primaryMain,
+          color: TcColors.primaryMain,
           onPressed: _showToast,
         ),
       ),

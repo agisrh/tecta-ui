@@ -20,7 +20,7 @@ class _IconsPlaygroundState extends State<IconsPlayground> {
   IconData _iconData = SolarLinearIcons.star;
   double _iconSize = 48.0;
   String _iconName = 'SolarLinearIcons.star';
-  Color _iconColor = TectaColors.primaryMain;
+  Color _iconColor = TcColors.primaryMain;
 
   final String _defaultCode = '''import 'package:tecta_ui/tecta_ui.dart';
 import 'package:flutter/material.dart';
@@ -29,7 +29,7 @@ Widget build(BuildContext context) {
   return Icon(
     SolarLinearIcons.star,
     size: 48,
-    color: TectaColors.primaryMain,
+    color: TcColors.primaryMain,
   );
 }''';
 
@@ -38,7 +38,7 @@ Widget build(BuildContext context) {
       _iconData = IconsPlaygroundParser.parseIcon(code, SolarLinearIcons.star);
       _iconSize = IconsPlaygroundParser.parseSize(code, 48.0);
       _iconName = IconsPlaygroundParser.parseIconName(code, 'SolarLinearIcons.star');
-      _iconColor = IconsPlaygroundParser.parseColor(code, TectaColors.primaryMain);
+      _iconColor = IconsPlaygroundParser.parseColor(code, TcColors.primaryMain);
     });
   }
 

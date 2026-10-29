@@ -27,8 +27,8 @@ class _AccordionShowcasePageState extends State<AccordionShowcasePage> {
           : AppBar(
               title: Text(
                 'Accordion',
-                style: TectaTypography.h4.copyWith(
-                  color: isDark ? Colors.white : TectaColors.grey800,
+                style: TcTypography.h4.copyWith(
+                  color: isDark ? Colors.white : TcColors.grey800,
                 ),
               ),
               leading: IconButton(
@@ -47,8 +47,8 @@ class _AccordionShowcasePageState extends State<AccordionShowcasePage> {
         sections: [
           ShowcaseSection(
             title: 'Simple Accordions',
-            note: 'TectaAccordion displays collapsible content segments. Supports titles, optional helper subtitle texts, and clean icon-rotation animations.',
-            code: '''TectaAccordion(
+            note: 'TcAccordion displays collapsible content segments. Supports titles, optional helper subtitle texts, and clean icon-rotation animations.',
+            code: '''TcAccordion(
   title: 'Basic Settings',
   subtitle: 'Configure details here',
   child: Text('Accordion content body'),
@@ -57,20 +57,20 @@ class _AccordionShowcasePageState extends State<AccordionShowcasePage> {
               width: 540,
               child: Column(
                 children: [
-                  TectaAccordion(
+                  TcAccordion(
                     title: 'Accordion 1',
                     child: Text(
                       'This is the body content of the first simple accordion. It has no leading icons or subtitles, giving a minimal clean look.',
-                      style: TectaTypography.body2.copyWith(color: isDark ? Colors.white60 : TectaColors.grey600),
+                      style: TcTypography.body2.copyWith(color: isDark ? Colors.white60 : TcColors.grey600),
                     ),
                   ),
                   const SizedBox(height: 12),
-                  TectaAccordion(
+                  TcAccordion(
                     title: 'Accordion 2',
                     subtitle: 'With an optional helper subtitle text',
                     child: Text(
                       'This accordion has a title and a subtitle. Subtitles are helpful for providing extra context without cluttering the main header title text.',
-                      style: TectaTypography.body2.copyWith(color: isDark ? Colors.white60 : TectaColors.grey600),
+                      style: TcTypography.body2.copyWith(color: isDark ? Colors.white60 : TcColors.grey600),
                     ),
                   ),
                 ],
@@ -80,22 +80,22 @@ class _AccordionShowcasePageState extends State<AccordionShowcasePage> {
           ShowcaseSection(
             title: 'Interactive Content & Leading Icons',
             note: 'Incorporate complex widget hierarchies (like forms, buttons, or list items) and leading decorative icons.',
-            code: '''TectaAccordion(
+            code: '''TcAccordion(
   title: 'Account Settings',
   leading: Icon(Icons.person),
   child: Column(
-    children: [TectaSwitch(...)],
+    children: [TcSwitch(...)],
   ),
 )''',
             overview: SizedBox(
               width: 540,
               child: Column(
                 children: [
-                  TectaAccordion(
+                  TcAccordion(
                     title: 'General Settings',
                     leading: const Icon(
                       SolarLinearIcons.settings,
-                      color: TectaColors.primaryMain,
+                      color: TcColors.primaryMain,
                       size: 22,
                     ),
                     child: Column(
@@ -103,14 +103,14 @@ class _AccordionShowcasePageState extends State<AccordionShowcasePage> {
                       children: [
                         Text(
                           'Manage your notification and theme preferences dynamically.',
-                          style: TectaTypography.body2.copyWith(color: isDark ? Colors.white60 : TectaColors.grey600),
+                          style: TcTypography.body2.copyWith(color: isDark ? Colors.white60 : TcColors.grey600),
                         ),
                         const SizedBox(height: 16),
                         Row(
                           mainAxisAlignment: MainAxisAlignment.spaceBetween,
                           children: [
-                            Text('Push Notifications', style: TectaTypography.subtitle2.copyWith(color: isDark ? Colors.white : TectaColors.grey800)),
-                            TectaSwitch(
+                            Text('Push Notifications', style: TcTypography.subtitle2.copyWith(color: isDark ? Colors.white : TcColors.grey800)),
+                            TcSwitch(
                               value: _pushNotifications,
                               onChanged: (val) => setState(() => _pushNotifications = val),
                             ),
@@ -120,8 +120,8 @@ class _AccordionShowcasePageState extends State<AccordionShowcasePage> {
                         Row(
                           mainAxisAlignment: MainAxisAlignment.spaceBetween,
                           children: [
-                            Text('Email Reports', style: TectaTypography.subtitle2.copyWith(color: isDark ? Colors.white : TectaColors.grey800)),
-                            TectaSwitch(
+                            Text('Email Reports', style: TcTypography.subtitle2.copyWith(color: isDark ? Colors.white : TcColors.grey800)),
+                            TcSwitch(
                               value: _emailNotifications,
                               onChanged: (val) => setState(() => _emailNotifications = val),
                             ),
@@ -131,12 +131,12 @@ class _AccordionShowcasePageState extends State<AccordionShowcasePage> {
                     ),
                   ),
                   const SizedBox(height: 12),
-                  TectaAccordion(
+                  TcAccordion(
                     title: 'Personal Account',
                     subtitle: 'Secure profile information',
                     leading: Icon(
                       SolarLinearIcons.user,
-                      color: isDark ? Colors.white : TectaColors.grey800,
+                      color: isDark ? Colors.white : TcColors.grey800,
                       size: 22,
                     ),
                     child: Column(
@@ -144,17 +144,17 @@ class _AccordionShowcasePageState extends State<AccordionShowcasePage> {
                       children: [
                         Row(
                           children: [
-                            const TectaAvatar(
+                            const TcAvatar(
                               text: 'JD',
-                              shape: TectaAvatarShape.circle,
+                              shape: TcAvatarShape.circle,
                               size: 44,
                             ),
                             const SizedBox(width: 12),
                             Column(
                               crossAxisAlignment: CrossAxisAlignment.start,
                               children: [
-                                Text('John Doe', style: TectaTypography.subtitle2.copyWith(color: isDark ? Colors.white : TectaColors.grey800)),
-                                Text('john.doe@example.com', style: TectaTypography.caption.copyWith(color: isDark ? Colors.white54 : TectaColors.grey500)),
+                                Text('John Doe', style: TcTypography.subtitle2.copyWith(color: isDark ? Colors.white : TcColors.grey800)),
+                                Text('john.doe@example.com', style: TcTypography.caption.copyWith(color: isDark ? Colors.white54 : TcColors.grey500)),
                               ],
                             ),
                           ],
@@ -162,10 +162,10 @@ class _AccordionShowcasePageState extends State<AccordionShowcasePage> {
                         const SizedBox(height: 16),
                         SizedBox(
                           width: double.infinity,
-                          child: TectaButton(
+                          child: TcButton(
                             label: 'Edit Profile Settings',
-                            variant: TectaButtonVariant.soft,
-                            color: TectaColors.primaryMain,
+                            variant: TcButtonVariant.soft,
+                            color: TcColors.primaryMain,
                             onPressed: () {
                               ScaffoldMessenger.of(context).showSnackBar(
                                 const SnackBar(content: Text('Profile edit clicked')),
@@ -183,7 +183,7 @@ class _AccordionShowcasePageState extends State<AccordionShowcasePage> {
           ShowcaseSection(
             title: 'Accordion Group (Single Expand)',
             note: 'Pass dynamic open indexes down to options to enforce single expand behavior in lists.',
-            code: '''TectaAccordion(
+            code: '''TcAccordion(
   initiallyExpanded: _expandedIndex == index,
   onExpansionChanged: (open) => setState(() => _expandedIndex = open ? index : -1),
 )''',
@@ -195,7 +195,7 @@ class _AccordionShowcasePageState extends State<AccordionShowcasePage> {
                   return Padding(
                     key: ValueKey('group_item_$index'),
                     padding: const EdgeInsets.only(bottom: 12.0),
-                    child: TectaAccordion(
+                    child: TcAccordion(
                       title: 'Group Accordion Item $itemIndex',
                       initiallyExpanded: _expandedIndex == index,
                       onExpansionChanged: (isExpanded) {
@@ -205,7 +205,7 @@ class _AccordionShowcasePageState extends State<AccordionShowcasePage> {
                       },
                       child: Text(
                         'This is group accordion item $itemIndex. Expanding this item will automatically close all other expanded items in the group list.',
-                        style: TectaTypography.body2.copyWith(color: isDark ? Colors.white60 : TectaColors.grey600),
+                        style: TcTypography.body2.copyWith(color: isDark ? Colors.white60 : TcColors.grey600),
                       ),
                     ),
                   );
@@ -216,17 +216,17 @@ class _AccordionShowcasePageState extends State<AccordionShowcasePage> {
           ShowcaseSection(
             title: 'Disabled State',
             note: 'Set isDisabled to true to freeze interactions on the accordion.',
-            code: '''TectaAccordion(
+            code: '''TcAccordion(
   title: 'Disabled Option',
   isDisabled: true,
 )''',
             overview: SizedBox(
               width: 540,
-              child: const TectaAccordion(
+              child: const TcAccordion(
                 title: 'Disabled Accordion',
                 subtitle: 'This accordion cannot be interacted with',
                 isDisabled: true,
-                leading: Icon(SolarLinearIcons.bell, color: TectaColors.grey400, size: 22),
+                leading: Icon(SolarLinearIcons.bell, color: TcColors.grey400, size: 22),
                 child: SizedBox.shrink(),
               ),
             ),

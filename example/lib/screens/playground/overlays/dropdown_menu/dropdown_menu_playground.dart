@@ -23,15 +23,15 @@ class _DropdownMenuPlaygroundState extends State<DropdownMenuPlayground> {
 import 'package:flutter/material.dart';
 
 Widget build(BuildContext context) {
-  return TectaDropdownMenu(
+  return TcDropdownMenu(
     onItemSelected: (index) {},
     items: [
-      TectaDropdownItem(label: 'Edit Profile'),
-      TectaDropdownItem(label: 'Account Settings'),
-      TectaDropdownItem.divider(),
-      TectaDropdownItem(label: 'Logout'),
+      TcDropdownItem(label: 'Edit Profile'),
+      TcDropdownItem(label: 'Account Settings'),
+      TcDropdownItem.divider(),
+      TcDropdownItem(label: 'Logout'),
     ],
-    child: TectaButton(
+    child: TcButton(
       label: 'Click Options',
       onPressed: () {},
     ),
@@ -53,27 +53,27 @@ Widget build(BuildContext context) {
       docContent: const DropdownMenuPlaygroundDocs(),
       onCodeChanged: _onCodeChanged,
       preview: Center(
-        child: TectaDropdownMenu(
+        child: TcDropdownMenu(
           onItemSelected: (index) {},
           items: const [
-            TectaDropdownItem(
+            TcDropdownItem(
               label: 'Edit Profile',
               icon: Icons.person_outline_rounded,
             ),
-            TectaDropdownItem(
+            TcDropdownItem(
               label: 'Account Settings',
               icon: Icons.settings_outlined,
             ),
-            TectaDropdownItem(isDivider: true),
-            TectaDropdownItem(
+            TcDropdownItem(isDivider: true),
+            TcDropdownItem(
               label: 'Logout',
               icon: Icons.logout_rounded,
               isDestructive: true,
             ),
           ],
-          child: TectaButton(
+          child: TcButton(
             label: _triggerLabelText,
-            color: TectaColors.primaryMain,
+            color: TcColors.primaryMain,
             onPressed: () {},
           ),
         ),

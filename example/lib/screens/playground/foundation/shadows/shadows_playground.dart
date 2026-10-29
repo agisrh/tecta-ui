@@ -17,8 +17,8 @@ class ShadowsPlayground extends StatefulWidget {
 }
 
 class _ShadowsPlaygroundState extends State<ShadowsPlayground> {
-  List<BoxShadow> _shadowValue = TectaShadows.z8;
-  String _shadowName = 'TectaShadows.z8';
+  List<BoxShadow> _shadowValue = TcShadows.z8;
+  String _shadowName = 'TcShadows.z8';
 
   final String _defaultCode = '''import 'package:tecta_ui/tecta_ui.dart';
 import 'package:flutter/material.dart';
@@ -30,15 +30,15 @@ Widget build(BuildContext context) {
     decoration: BoxDecoration(
       color: Colors.white,
       borderRadius: BorderRadius.circular(12),
-      boxShadow: TectaShadows.z8,
+      boxShadow: TcShadows.z8,
     ),
   );
 }''';
 
   void _onCodeChanged(String code) {
     setState(() {
-      _shadowValue = ShadowsPlaygroundParser.parseShadow(code, TectaShadows.z8);
-      _shadowName = ShadowsPlaygroundParser.parseShadowName(code, 'TectaShadows.z8');
+      _shadowValue = ShadowsPlaygroundParser.parseShadow(code, TcShadows.z8);
+      _shadowName = ShadowsPlaygroundParser.parseShadowName(code, 'TcShadows.z8');
     });
   }
 

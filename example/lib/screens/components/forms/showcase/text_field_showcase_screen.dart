@@ -23,7 +23,7 @@ class _TextFieldShowcasePageState extends State<TextFieldShowcasePage> {
   @override
   void initState() {
     super.initState();
-    _basicController = TextEditingController(text: 'Tecta UI Input');
+    _basicController = TextEditingController(text: 'Tc UI Input');
     _passwordController = TextEditingController(text: 'supersecret123');
     _helperController = TextEditingController(text: 'User input value');
     _errorController = TextEditingController(text: 'Invalid entry');
@@ -51,8 +51,8 @@ class _TextFieldShowcasePageState extends State<TextFieldShowcasePage> {
           : AppBar(
               title: Text(
                 'TextField',
-                style: TectaTypography.h4.copyWith(
-                  color: isDark ? Colors.white : TectaColors.grey800,
+                style: TcTypography.h4.copyWith(
+                  color: isDark ? Colors.white : TcColors.grey800,
                 ),
               ),
               leading: IconButton(
@@ -71,39 +71,39 @@ class _TextFieldShowcasePageState extends State<TextFieldShowcasePage> {
         sections: [
           ShowcaseSection(
             title: 'Visual Variants',
-            note: 'TectaTextField supports three major design variants: Outlined (default), Filled (subtle background), and Standard (bottom line border).',
+            note: 'TcTextField supports three major design variants: Outlined (default), Filled (subtle background), and Standard (bottom line border).',
             code: '''// Outlined (default)
-TectaTextField(
-  variant: TectaTextFieldVariant.outlined,
+TcTextField(
+  variant: TcTextFieldVariant.outlined,
   placeholder: 'Outlined Variant',
 )
 
 // Filled
-TectaTextField(
-  variant: TectaTextFieldVariant.filled,
+TcTextField(
+  variant: TcTextFieldVariant.filled,
   placeholder: 'Filled Variant',
 )
 
 // Standard
-TectaTextField(
-  variant: TectaTextFieldVariant.standard,
+TcTextField(
+  variant: TcTextFieldVariant.standard,
   placeholder: 'Standard Variant',
 )''',
             overview: Column(
               children: [
-                TectaTextField(
-                  variant: TectaTextFieldVariant.outlined,
+                TcTextField(
+                  variant: TcTextFieldVariant.outlined,
                   placeholder: 'Outlined (Default)',
                   controller: _basicController,
                 ),
                 const SizedBox(height: 20),
-                TectaTextField(
-                  variant: TectaTextFieldVariant.filled,
+                TcTextField(
+                  variant: TcTextFieldVariant.filled,
                   placeholder: 'Filled',
                 ),
                 const SizedBox(height: 20),
-                TectaTextField(
-                  variant: TectaTextFieldVariant.standard,
+                TcTextField(
+                  variant: TcTextFieldVariant.standard,
                   placeholder: 'Standard Bottom Line',
                 ),
               ],
@@ -112,24 +112,24 @@ TectaTextField(
           ShowcaseSection(
             title: 'Helper & Error States',
             note: 'Display support texts below the input boundary or trigger error borders with contextual helper message boxes.',
-            code: '''TectaTextField(
+            code: '''TcTextField(
   label: 'Normal Field',
   helperText: 'Required field indicator',
 )
 
-TectaTextField(
+TcTextField(
   label: 'Error Field',
   errorText: 'The value entered is invalid',
 )''',
             overview: Column(
               children: [
-                TectaTextField(
+                TcTextField(
                   label: 'Account Name',
                   controller: _helperController,
                   helperText: 'Enter your profile organization alias',
                 ),
                 const SizedBox(height: 24),
-                TectaTextField(
+                TcTextField(
                   label: 'Billing Email',
                   controller: _errorController,
                   errorText: 'Please enter a valid email address (e.g. user@domain.com)',
@@ -140,18 +140,18 @@ TectaTextField(
           ShowcaseSection(
             title: 'Adornments (Icons & Prefix/Suffix)',
             note: 'Prepend or append decorative prefix labels, icons, suffix texts, or interactive buttons (like password visibility toggles).',
-            code: '''TectaTextField(
+            code: '''TcTextField(
   prefixIcon: Icon(Icons.search),
   placeholder: 'Search resources...',
 )
 
-TectaTextField(
+TcTextField(
   suffixText: 'kg',
   placeholder: 'Weight metric',
 )
 
 // Password Visibility
-TectaTextField(
+TcTextField(
   obscureText: _isObscured,
   suffixIcon: IconButton(
     icon: Icon(_isObscured ? Icons.visibility_off : Icons.visibility),
@@ -160,18 +160,18 @@ TectaTextField(
 )''',
             overview: Column(
               children: [
-                const TectaTextField(
+                const TcTextField(
                   prefixIcon: Icon(Icons.search_rounded),
                   placeholder: 'Search across workspace projects...',
                 ),
                 const SizedBox(height: 20),
-                const TectaTextField(
+                const TcTextField(
                   label: 'Storage Capacity',
                   suffixText: 'GB',
                   placeholder: '50',
                 ),
                 const SizedBox(height: 20),
-                TectaTextField(
+                TcTextField(
                   label: 'Secure Password',
                   obscureText: _isPasswordObscured,
                   controller: _passwordController,
@@ -186,20 +186,20 @@ TectaTextField(
           ),
           ShowcaseSection(
             title: 'Sizes & Dimensions',
-            note: 'TectaTextField supports medium (default) and small density layout options.',
-            code: '''TectaTextField(
-  size: TectaTextFieldSize.small,
+            note: 'TcTextField supports medium (default) and small density layout options.',
+            code: '''TcTextField(
+  size: TcTextFieldSize.small,
   placeholder: 'Small variant',
 )''',
             overview: Column(
               children: [
-                const TectaTextField(
-                  size: TectaTextFieldSize.small,
+                const TcTextField(
+                  size: TcTextFieldSize.small,
                   placeholder: 'Small Density input',
                 ),
                 const SizedBox(height: 20),
-                TectaTextField(
-                  size: TectaTextFieldSize.medium,
+                TcTextField(
+                  size: TcTextFieldSize.medium,
                   placeholder: 'Medium Density input (Default)',
                   controller: _basicController,
                 ),
@@ -208,8 +208,8 @@ TectaTextField(
           ),
           ShowcaseSection(
             title: 'Dropdown Select Option',
-            note: 'Transform TectaTextField into a drop-down menu selector by passing values, callback listeners, and a collection of DropdownMenuItem items.',
-            code: '''TectaTextField<String>(
+            note: 'Transform TcTextField into a drop-down menu selector by passing values, callback listeners, and a collection of DropdownMenuItem items.',
+            code: '''TcTextField<String>(
   label: 'Choose Currency',
   selectedValue: _selectedValue,
   onSelectChanged: (val) => setState(() => _selectedValue = val!),
@@ -218,7 +218,7 @@ TectaTextField(
     DropdownMenuItem(value: 'EUR', child: Text('EUR (€)')),
   ],
 )''',
-            overview: TectaTextField<String>(
+            overview: TcTextField<String>(
               label: 'Default Currency',
               selectedValue: _selectedValue,
               onSelectChanged: (val) {
@@ -238,19 +238,19 @@ TectaTextField(
           ShowcaseSection(
             title: 'Multiline Inputs',
             note: 'Configure custom row heights or dynamic auto-sizing boxes using maxLines parameter.',
-            code: '''TectaTextField(
+            code: '''TcTextField(
   label: 'Notes',
   maxLines: null, // Auto-expand
 )''',
             overview: Column(
               children: [
-                TectaTextField(
+                TcTextField(
                   label: 'Project Summary (Auto-expand)',
                   maxLines: null,
                   controller: _multilineController,
                 ),
                 const SizedBox(height: 20),
-                const TectaTextField(
+                const TcTextField(
                   placeholder: 'Enter descriptions (Fixed 3 rows max)...',
                   maxLines: 3,
                 ),

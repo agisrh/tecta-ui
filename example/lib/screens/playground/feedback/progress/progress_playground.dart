@@ -24,7 +24,7 @@ class _ProgressPlaygroundState extends State<ProgressPlayground> {
 import 'package:flutter/material.dart';
 
 Widget build(BuildContext context) {
-  return TectaLinearProgress(
+  return TcLinearProgress(
     value: 0.6,
   );
 }''';
@@ -50,8 +50,8 @@ Widget build(BuildContext context) {
           Padding(
             padding: const EdgeInsets.symmetric(horizontal: 24.0),
             child: _progressType == 'linear'
-                ? TectaLinearProgress(value: _progressValue)
-                : TectaCircularProgress(value: _progressValue),
+                ? TcLinearProgress(value: _progressValue)
+                : TcCircularProgress(value: _progressValue),
           ),
           const SizedBox(height: 24),
           Container(

@@ -1,11 +1,11 @@
-# Tecta
+# Tc
 
 [![pub package](https://img.shields.io/pub/v/tecta_ui.svg)](https://pub.dev/packages/tecta_ui)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 A sleek, premium, and highly-customizable Flutter UI design system inspired by the modern **MUI (Material UI)** and **Minimals** design language. 
 
-Tecta provides a complete set of visually stunning, flexible, and robust components designed to speed up development while offering custom theme structures (typography, shadow depths, and curated HSL palettes).
+Tc provides a complete set of visually stunning, flexible, and robust components designed to speed up development while offering custom theme structures (typography, shadow depths, and curated HSL palettes).
 
 ---
 
@@ -21,13 +21,13 @@ Tecta provides a complete set of visually stunning, flexible, and robust compone
 
 ## 🤖 AI & Agent Ready
 
-Tecta is built to be easily understood and integrated by AI coding assistants (such as Copilot, Cursor, Gemini, and GPT). We provide a single-file, structured API specification that you can feed directly to your AI agents:
+Tc is built to be easily understood and integrated by AI coding assistants (such as Copilot, Cursor, Gemini, and GPT). We provide a single-file, structured API specification that you can feed directly to your AI agents:
 
 *   **[TECTA_SPECS.md](TECTA_SPECS.md)**: A complete, structured cheatsheet containing all design tokens, signatures, constructor parameters, and code snippets for our 23+ components.
 
 ### How to use with AI:
 When prompting your coding assistant, simply reference `@TECTA_SPECS.md` in your IDE context window (or copy its content to the system prompt) and say:
-> *"Create a page using Tecta components. Refer to TECTA_SPECS.md for accurate widget signatures."*
+> *"Create a page using Tc components. Refer to TECTA_SPECS.md for accurate widget signatures."*
 
 ---
 
@@ -35,13 +35,13 @@ When prompting your coding assistant, simply reference `@TECTA_SPECS.md` in your
 
 | Category | Components |
 |---|---|
-| **Foundation** | `TectaColors`, `TectaTypography`, `TectaShadows` |
-| **Buttons** | `TectaButton`, `TectaIconButton`, `TectaFab` (Outlined, Soft, Contained) |
-| **Inputs** | `TectaTextField` (Text & Selection), `TectaCheckbox`, `TectaRadio`, `TectaSwitch`, `TectaUpload` (Box & Avatar Upload zones) |
-| **Data Display** | `TectaCard` (with compartment zones & hover lift animations), `TectaAccordion`, `TectaAvatar`, `TectaAvatarGroup`, `TectaBadge`, `TectaChip` (Tag style), `TectaLabel` (Status chips), `TectaTimeline` (Solid & dashed step paths) |
-| **Feedback & Modal** | `TectaAlert`, `TectaSnackbar` (Toasts), `TectaDialog`, `TectaBottomSheet` (Scrollable / Draggable layout) |
-| **Overlays & Controls** | `TectaTooltip` (4-direction overlays), `TectaRating` (half/full stars), `TectaSlider`, `TectaTabs` (Line, Pill, Contained) |
-| **Loading & Placeholders** | `TectaSkeleton` (pulsing shimmers), `TectaEmptyState` (clean placeholder layout screens) |
+| **Foundation** | `TcColors`, `TcTypography`, `TcShadows` |
+| **Buttons** | `TcButton`, `TcIconButton`, `TcFab` (Outlined, Soft, Contained) |
+| **Inputs** | `TcTextField` (Text & Selection), `TcCheckbox`, `TcRadio`, `TcSwitch`, `TcUpload` (Box & Avatar Upload zones) |
+| **Data Display** | `TcCard` (with compartment zones & hover lift animations), `TcAccordion`, `TcAvatar`, `TcAvatarGroup`, `TcBadge`, `TcChip` (Tag style), `TcLabel` (Status chips), `TcTimeline` (Solid & dashed step paths) |
+| **Feedback & Modal** | `TcAlert`, `TcSnackbar` (Toasts), `TcDialog`, `TcBottomSheet` (Scrollable / Draggable layout) |
+| **Overlays & Controls** | `TcTooltip` (4-direction overlays), `TcRating` (half/full stars), `TcSlider`, `TcTabs` (Line, Pill, Contained) |
+| **Loading & Placeholders** | `TcSkeleton` (pulsing shimmers), `TcEmptyState` (clean placeholder layout screens) |
 
 ---
 
@@ -55,7 +55,7 @@ Add `tecta_ui` to your `pubspec.yaml` file:
 dependencies:
   flutter:
     sdk: flutter
-  tecta_ui: ^0.0.6 # Or latest version from pub.dev
+  tecta_ui: ^0.1.0 # Or latest version from pub.dev
 ```
 
 Or run this command in your terminal:
@@ -78,9 +78,9 @@ import 'package:tecta_ui/tecta_ui.dart';
 
 ### 1. Primary Button
 ```dart
-TectaButton(
+TcButton(
   label: 'Get Started',
-  variant: TectaButtonVariant.contained,
+  variant: TcButtonVariant.contained,
   onPressed: () {
     print('Button Pressed!');
   },
@@ -89,13 +89,13 @@ TectaButton(
 
 ### 2. Contained Segmented Tabs (iOS/macOS Control Style)
 ```dart
-TectaTabs(
+TcTabs(
   selectedIndex: _activeIndex,
-  variant: TectaTabsVariant.contained,
+  variant: TcTabsVariant.contained,
   tabs: const [
-    TectaTab(label: 'Daily'),
-    TectaTab(label: 'Weekly'),
-    TectaTab(label: 'Monthly'),
+    TcTab(label: 'Daily'),
+    TcTab(label: 'Weekly'),
+    TcTab(label: 'Monthly'),
   ],
   onTabChanged: (index) {
     setState(() => _activeIndex = index);
@@ -105,21 +105,21 @@ TectaTabs(
 
 ### 3. Google-Style Multi-Color Progress Spinner
 ```dart
-TectaCircularProgress(
+TcCircularProgress(
   size: 40.0,
   strokeWidth: 4.0,
   colors: [
-    TectaColors.infoMain,
-    TectaColors.errorMain,
-    TectaColors.warningMain,
-    TectaColors.successMain,
+    TcColors.infoMain,
+    TcColors.errorMain,
+    TcColors.warningMain,
+    TcColors.successMain,
   ],
 )
 ```
 
 ### 4. Interactive Rating Star Bar
 ```dart
-TectaRating(
+TcRating(
   rating: 3.5,
   allowHalfRating: true,
   onRatingChanged: (newRating) {
@@ -130,11 +130,11 @@ TectaRating(
 
 ### 5. Premium Empty State Screen
 ```dart
-TectaEmptyState(
+TcEmptyState(
   title: 'No Mail Found',
   description: 'Your inbox is clear! Check back later for incoming messages.',
   iconData: Icons.folder_off_outlined,
-  action: TectaButton(
+  action: TcButton(
     label: 'Refresh Inbox',
     onPressed: () => refresh(),
   ),
@@ -145,7 +145,7 @@ TectaEmptyState(
 
 ## 🎨 Theme Customization
 
-Tecta UI components support dynamic brand colors. By default, components will look up and inherit colors from `Theme.of(context).colorScheme.primary` and `secondary`.
+Tc UI components support dynamic brand colors. By default, components will look up and inherit colors from `Theme.of(context).colorScheme.primary` and `secondary`.
 
 ### 1. Standard ThemeData Customization
 If you use standard Flutter themes, components automatically adjust to the active colors:
@@ -163,16 +163,16 @@ MaterialApp(
 );
 ```
 
-### 2. Custom TectaTheme Builder
-Alternatively, use the custom `TectaTheme` builder from the package to preserve MUI/Minimals styled radius, elevation, and fonts while applying custom colors:
+### 2. Custom TcTheme Builder
+Alternatively, use the custom `TcTheme` builder from the package to preserve MUI/Minimals styled radius, elevation, and fonts while applying custom colors:
 ```dart
 MaterialApp(
-  theme: TectaTheme.buildTheme(
+  theme: TcTheme.buildTheme(
     brightness: Brightness.light,
     primaryColor: Colors.teal,
     secondaryColor: Colors.pink,
   ),
-  darkTheme: TectaTheme.buildTheme(
+  darkTheme: TcTheme.buildTheme(
     brightness: Brightness.dark,
     primaryColor: Colors.tealAccent,
     secondaryColor: Colors.pinkAccent,

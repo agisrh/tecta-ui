@@ -23,12 +23,12 @@ class _SegmentedControlPlaygroundState extends State<SegmentedControlPlayground>
 import 'package:flutter/material.dart';
 
 Widget build(BuildContext context) {
-  return TectaSegmentedControl(
+  return TcSegmentedControl(
     selectedIndex: 0,
     options: [
-      TectaSegmentedOption(label: 'Weekly'),
-      TectaSegmentedOption(label: 'Monthly'),
-      TectaSegmentedOption(label: 'Yearly'),
+      TcSegmentedOption(label: 'Weekly'),
+      TcSegmentedOption(label: 'Monthly'),
+      TcSegmentedOption(label: 'Yearly'),
     ],
     onValueChanged: (index) {},
   );
@@ -51,12 +51,12 @@ Widget build(BuildContext context) {
       preview: Column(
         mainAxisSize: MainAxisSize.min,
         children: [
-          TectaSegmentedControl(
+          TcSegmentedControl(
             selectedIndex: _selectedIndex,
             options: const [
-              TectaSegmentedOption(label: 'Weekly'),
-              TectaSegmentedOption(label: 'Monthly'),
-              TectaSegmentedOption(label: 'Yearly'),
+              TcSegmentedOption(label: 'Weekly'),
+              TcSegmentedOption(label: 'Monthly'),
+              TcSegmentedOption(label: 'Yearly'),
             ],
             onValueChanged: (index) {
               setState(() {

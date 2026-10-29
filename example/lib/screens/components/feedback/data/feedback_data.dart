@@ -17,7 +17,7 @@ ShowcaseCategory buildFeedbackCategory() {
         description:
             'Prominent contextual messages used to inform users about important status updates, warnings, or system outcomes.',
         icon: Icons.info_outline,
-        iconColor: TectaColors.infoMain,
+        iconColor: TcColors.infoMain,
         builder: (context) => const AlertShowcasePage(),
       ),
       ShowcaseItem(
@@ -25,7 +25,7 @@ ShowcaseCategory buildFeedbackCategory() {
         description:
             'Visual representations of users or entities, supporting images, initials, or fallback icons in various sizes.',
         icon: Icons.account_circle_outlined,
-        iconColor: TectaColors.primaryMain,
+        iconColor: TcColors.primaryMain,
         builder: (context) => const AvatarShowcasePage(),
       ),
       ShowcaseItem(
@@ -33,7 +33,7 @@ ShowcaseCategory buildFeedbackCategory() {
         description:
             'Small indicator overlays attached to elements to display unread counts, status dots, or live notifications.',
         icon: Icons.notifications_active_outlined,
-        iconColor: TectaColors.errorMain,
+        iconColor: TcColors.errorMain,
         builder: (context) => const BadgeShowcasePage(),
       ),
       ShowcaseItem(
@@ -41,7 +41,7 @@ ShowcaseCategory buildFeedbackCategory() {
         description:
             'Shimmering placeholder shapes that mimic layout structure during asynchronous content loading to reduce perceived latency.',
         icon: Icons.hourglass_empty_rounded,
-        iconColor: TectaColors.grey400,
+        iconColor: TcColors.grey400,
         builder: (context) => const SkeletonShowcasePage(),
       ),
       ShowcaseItem(
@@ -49,7 +49,7 @@ ShowcaseCategory buildFeedbackCategory() {
         description:
             'Informative screens or components displayed when no data is available, guiding users on next actions or clear states.',
         icon: Icons.inbox_outlined,
-        iconColor: TectaColors.errorMain,
+        iconColor: TcColors.errorMain,
         builder: (context) => const EmptyStateShowcasePage(),
       ),
       ShowcaseItem(
@@ -57,7 +57,7 @@ ShowcaseCategory buildFeedbackCategory() {
         description:
             'Linear and circular indicators used to communicate ongoing background tasks, loading states, or completion percentages.',
         icon: Icons.rotate_right_rounded,
-        iconColor: TectaColors.primaryMain,
+        iconColor: TcColors.primaryMain,
         builder: (context) => const ProgressShowcasePage(),
       ),
     ],

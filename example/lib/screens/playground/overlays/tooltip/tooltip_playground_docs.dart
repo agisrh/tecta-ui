@@ -17,7 +17,7 @@ class TooltipPlaygroundDocs extends StatelessWidget {
         children: [
           _buildRow('Property', 'Type', 'Description', isHeader: true),
           _buildRow('message', 'String', 'The tooltip text popped up on hovering/pressing'),
-          _buildRow('position', 'TectaTooltipPosition', 'Direction overlay alignment (top/bottom/left/right)'),
+          _buildRow('position', 'TcTooltipPosition', 'Direction overlay alignment (top/bottom/left/right)'),
           _buildRow('child', 'Widget', 'The target child element wrapped to trigger the overlay'),
         ],
       ),

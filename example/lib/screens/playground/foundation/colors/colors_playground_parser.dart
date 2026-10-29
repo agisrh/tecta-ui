@@ -27,7 +27,7 @@ class ColorsPlaygroundParser {
   }
 
   static String parseColorName(String code, String defaultValue) {
-    final match = RegExp(r'TectaColors\.([a-zA-Z0-9]+)').firstMatch(code);
+    final match = RegExp(r'TcColors\.([a-zA-Z0-9]+)').firstMatch(code);
     if (match != null) {
       return match.group(1) ?? defaultValue;
     }
@@ -36,37 +36,37 @@ class ColorsPlaygroundParser {
 
   static Color getColorFromName(String name) {
     switch (name) {
-      case 'primaryLighter': return TectaColors.primaryLighter;
-      case 'primaryLight': return TectaColors.primaryLight;
-      case 'primaryMain': return TectaColors.primaryMain;
-      case 'primaryDark': return TectaColors.primaryDark;
-      case 'primaryDarker': return TectaColors.primaryDarker;
-      case 'secondaryLighter': return TectaColors.secondaryLighter;
-      case 'secondaryLight': return TectaColors.secondaryLight;
-      case 'secondaryMain': return TectaColors.secondaryMain;
-      case 'secondaryDark': return TectaColors.secondaryDark;
-      case 'secondaryDarker': return TectaColors.secondaryDarker;
-      case 'infoLighter': return TectaColors.infoLighter;
-      case 'infoLight': return TectaColors.infoLight;
-      case 'infoMain': return TectaColors.infoMain;
-      case 'infoDark': return TectaColors.infoDark;
-      case 'infoDarker': return TectaColors.infoDarker;
-      case 'successLighter': return TectaColors.successLighter;
-      case 'successLight': return TectaColors.successLight;
-      case 'successMain': return TectaColors.successMain;
-      case 'successDark': return TectaColors.successDark;
-      case 'successDarker': return TectaColors.successDarker;
-      case 'warningLighter': return TectaColors.warningLighter;
-      case 'warningLight': return TectaColors.warningLight;
-      case 'warningMain': return TectaColors.warningMain;
-      case 'warningDark': return TectaColors.warningDark;
-      case 'warningDarker': return TectaColors.warningDarker;
-      case 'errorLighter': return TectaColors.errorLighter;
-      case 'errorLight': return TectaColors.errorLight;
-      case 'errorMain': return TectaColors.errorMain;
-      case 'errorDark': return TectaColors.errorDark;
-      case 'errorDarker': return TectaColors.errorDarker;
-      default: return TectaColors.primaryMain;
+      case 'primaryLighter': return TcColors.primaryLighter;
+      case 'primaryLight': return TcColors.primaryLight;
+      case 'primaryMain': return TcColors.primaryMain;
+      case 'primaryDark': return TcColors.primaryDark;
+      case 'primaryDarker': return TcColors.primaryDarker;
+      case 'secondaryLighter': return TcColors.secondaryLighter;
+      case 'secondaryLight': return TcColors.secondaryLight;
+      case 'secondaryMain': return TcColors.secondaryMain;
+      case 'secondaryDark': return TcColors.secondaryDark;
+      case 'secondaryDarker': return TcColors.secondaryDarker;
+      case 'infoLighter': return TcColors.infoLighter;
+      case 'infoLight': return TcColors.infoLight;
+      case 'infoMain': return TcColors.infoMain;
+      case 'infoDark': return TcColors.infoDark;
+      case 'infoDarker': return TcColors.infoDarker;
+      case 'successLighter': return TcColors.successLighter;
+      case 'successLight': return TcColors.successLight;
+      case 'successMain': return TcColors.successMain;
+      case 'successDark': return TcColors.successDark;
+      case 'successDarker': return TcColors.successDarker;
+      case 'warningLighter': return TcColors.warningLighter;
+      case 'warningLight': return TcColors.warningLight;
+      case 'warningMain': return TcColors.warningMain;
+      case 'warningDark': return TcColors.warningDark;
+      case 'warningDarker': return TcColors.warningDarker;
+      case 'errorLighter': return TcColors.errorLighter;
+      case 'errorLight': return TcColors.errorLight;
+      case 'errorMain': return TcColors.errorMain;
+      case 'errorDark': return TcColors.errorDark;
+      case 'errorDarker': return TcColors.errorDarker;
+      default: return TcColors.primaryMain;
     }
   }
 }

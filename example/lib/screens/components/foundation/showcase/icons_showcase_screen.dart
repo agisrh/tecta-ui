@@ -37,7 +37,7 @@ class IconsShowcasePage extends StatelessWidget {
       appBar: MediaQuery.of(context).size.width >= 1024 ? null : AppBar(
         title: Text(
           'Icons',
-          style: TectaTypography.h4.copyWith(color: TectaColors.grey800),
+          style: TcTypography.h4.copyWith(color: TcColors.grey800),
         ),
         leading: IconButton(
           icon: const Icon(Icons.arrow_back),
@@ -55,7 +55,7 @@ class IconsShowcasePage extends StatelessWidget {
             note: 'Linear solar icons are standard outline representation vector glyphs optimized for secondary action tags, inputs, and regular app navigations.',
             code: '''Icon(
   SolarLinearIcons.home,
-  color: TectaColors.secondaryMain,
+  color: TcColors.secondaryMain,
 )''',
             overview: Column(
               children: [
@@ -65,12 +65,12 @@ class IconsShowcasePage extends StatelessWidget {
                   decoration: BoxDecoration(
                     color: theme.brightness == Brightness.dark
                         ? Colors.white.withValues(alpha: 0.05)
-                        : TectaColors.primaryLighter.withValues(alpha: 0.3),
+                        : TcColors.primaryLighter.withValues(alpha: 0.3),
                     borderRadius: BorderRadius.circular(12.0),
                     border: Border.all(
                       color: theme.brightness == Brightness.dark
                           ? Colors.white.withValues(alpha: 0.1)
-                          : TectaColors.primaryLighter,
+                          : TcColors.primaryLighter,
                     ),
                   ),
                   child: Column(
@@ -78,27 +78,27 @@ class IconsShowcasePage extends StatelessWidget {
                     children: [
                       Text(
                         'Note:',
-                        style: TectaTypography.subtitle2.copyWith(
+                        style: TcTypography.subtitle2.copyWith(
                           fontWeight: FontWeight.bold,
                           color: theme.brightness == Brightness.dark
                               ? Colors.white
-                              : TectaColors.primaryDark,
+                              : TcColors.primaryDark,
                         ),
                       ),
                       const SizedBox(height: 4),
                       Text(
                         'A standardized set of visual symbols designed to clarify meaning, speed up navigation, and provide immediate context for actions or information without relying solely on text. The icons are based on Solar Icon Set from Figma Community:',
-                        style: TectaTypography.body2.copyWith(
+                        style: TcTypography.body2.copyWith(
                           color: theme.brightness == Brightness.dark
                               ? Colors.white60
-                              : TectaColors.grey700,
+                              : TcColors.grey700,
                         ),
                       ),
                       const SizedBox(height: 8),
                       Text(
                         'https://www.figma.com/community/file/1396367368966571051',
-                        style: TectaTypography.body2.copyWith(
-                          color: TectaColors.primaryMain,
+                        style: TcTypography.body2.copyWith(
+                          color: TcColors.primaryMain,
                           fontWeight: FontWeight.w600,
                           decoration: TextDecoration.underline,
                         ),
@@ -116,7 +116,7 @@ class IconsShowcasePage extends StatelessWidget {
             note: 'Bold filled solar icons represent active states, primary selections, or emphasized alerts.',
             code: '''Icon(
   SolarBoldIcons.home,
-  color: TectaColors.secondaryMain,
+  color: TcColors.secondaryMain,
 )''',
             overview: _buildIconsGrid(context, boldIcons),
           ),
@@ -164,14 +164,14 @@ class IconsShowcasePage extends StatelessWidget {
               child: Column(
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
-                  Icon(item.iconData, size: 28, color: TectaColors.secondaryMain),
+                  Icon(item.iconData, size: 28, color: TcColors.secondaryMain),
                   const SizedBox(height: 12),
                   Text(
                     item.name,
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
-                    style: (theme.textTheme.labelMedium ?? TectaTypography.subtitle2).copyWith(
-                      color: TectaColors.grey800,
+                    style: (theme.textTheme.labelMedium ?? TcTypography.subtitle2).copyWith(
+                      color: TcColors.grey800,
                       fontWeight: FontWeight.w600,
                       fontSize: 12,
                     ),

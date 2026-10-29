@@ -25,7 +25,7 @@ class _SkeletonPlaygroundState extends State<SkeletonPlayground> {
 import 'package:flutter/material.dart';
 
 Widget build(BuildContext context) {
-  return TectaSkeleton(
+  return TcSkeleton(
     width: 150,
     height: 150,
     shape: BoxShape.rectangle,
@@ -49,7 +49,7 @@ Widget build(BuildContext context) {
       docContent: const SkeletonPlaygroundDocs(),
       onCodeChanged: _onCodeChanged,
       preview: Center(
-        child: TectaSkeleton(
+        child: TcSkeleton(
           width: _skeletonWidth,
           height: _skeletonHeight,
           shape: _skeletonShape,

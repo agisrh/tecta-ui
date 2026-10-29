@@ -9,8 +9,8 @@ class ButtonPlaygroundDocs extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         _buildDocRow('label', 'String', 'Button text label'),
-        _buildDocRow('variant', 'TectaButtonVariant', 'contained, outlined, soft, text'),
-        _buildDocRow('size', 'TectaButtonSize', 'small, medium, large, xLarge'),
+        _buildDocRow('variant', 'TcButtonVariant', 'contained, outlined, soft, text'),
+        _buildDocRow('size', 'TcButtonSize', 'small, medium, large, xLarge'),
         _buildDocRow('loading', 'bool', 'If true, replaces content with spinner'),
         _buildDocRow('hasIcon', 'bool', 'Prepends a mock letter icon inside the action'),
       ],

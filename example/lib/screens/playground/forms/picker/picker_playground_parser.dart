@@ -1,9 +1,9 @@
 class PickerPlaygroundParser {
   static String parsePickerType(String code, String defaultType) {
-    if (code.contains('showTectaDatePicker')) return 'date';
-    if (code.contains('showTectaTimePicker')) return 'time';
-    if (code.contains('showTectaMonthPicker')) return 'month';
-    if (code.contains('showTectaYearPicker')) return 'year';
+    if (code.contains('showTcDatePicker')) return 'date';
+    if (code.contains('showTcTimePicker')) return 'time';
+    if (code.contains('showTcMonthPicker')) return 'month';
+    if (code.contains('showTcYearPicker')) return 'year';
     return defaultType;
   }
 

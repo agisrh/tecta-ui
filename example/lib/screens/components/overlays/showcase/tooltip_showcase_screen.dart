@@ -17,8 +17,8 @@ class TooltipShowcasePage extends StatelessWidget {
           : AppBar(
               title: Text(
                 'Tooltip',
-                style: TectaTypography.h4.copyWith(
-                  color: isDark ? Colors.white : TectaColors.grey800,
+                style: TcTypography.h4.copyWith(
+                  color: isDark ? Colors.white : TcColors.grey800,
                 ),
               ),
               leading: IconButton(
@@ -37,10 +37,10 @@ class TooltipShowcasePage extends StatelessWidget {
         sections: [
           ShowcaseSection(
             title: 'Tooltip Positions & Triggers',
-            note: 'TectaTooltip wraps target child elements to display helper texts on hover/long-press. Supports top, bottom, left, right directions.',
-            code: '''TectaTooltip(
+            note: 'TcTooltip wraps target child elements to display helper texts on hover/long-press. Supports top, bottom, left, right directions.',
+            code: '''TcTooltip(
   message: 'Top validation hint',
-  position: TectaTooltipPosition.top,
+  position: TcTooltipPosition.top,
   child: Icon(Icons.vpn_key),
 )''',
             overview: SizedBox(
@@ -50,16 +50,16 @@ class TooltipShowcasePage extends StatelessWidget {
                   ListTile(
                     title: const Text('Tooltip Top'),
                     subtitle: const Text('Hover/long-press key icon'),
-                    trailing: TectaTooltip(
+                    trailing: TcTooltip(
                       message: 'Secure account key validation hint',
-                      position: TectaTooltipPosition.top,
+                      position: TcTooltipPosition.top,
                       child: Container(
                         padding: const EdgeInsets.all(8.0),
                         decoration: BoxDecoration(
-                          color: TectaColors.primaryMain.withValues(alpha: 0.1),
+                          color: TcColors.primaryMain.withValues(alpha: 0.1),
                           shape: BoxShape.circle,
                         ),
-                        child: const Icon(Icons.vpn_key_outlined, color: TectaColors.primaryMain),
+                        child: const Icon(Icons.vpn_key_outlined, color: TcColors.primaryMain),
                       ),
                     ),
                   ),
@@ -67,16 +67,16 @@ class TooltipShowcasePage extends StatelessWidget {
                   ListTile(
                     title: const Text('Tooltip Bottom'),
                     subtitle: const Text('Hover/long-press settings icon'),
-                    trailing: TectaTooltip(
+                    trailing: TcTooltip(
                       message: 'System configure preferences panel',
-                      position: TectaTooltipPosition.bottom,
+                      position: TcTooltipPosition.bottom,
                       child: Container(
                         padding: const EdgeInsets.all(8.0),
                         decoration: BoxDecoration(
-                          color: TectaColors.successMain.withValues(alpha: 0.1),
+                          color: TcColors.successMain.withValues(alpha: 0.1),
                           shape: BoxShape.circle,
                         ),
-                        child: const Icon(Icons.settings_outlined, color: TectaColors.successMain),
+                        child: const Icon(Icons.settings_outlined, color: TcColors.successMain),
                       ),
                     ),
                   ),
@@ -84,16 +84,16 @@ class TooltipShowcasePage extends StatelessWidget {
                   ListTile(
                     title: const Text('Tooltip Left'),
                     subtitle: const Text('Hover/long-press info icon'),
-                    trailing: TectaTooltip(
+                    trailing: TcTooltip(
                       message: 'Left positioned details note',
-                      position: TectaTooltipPosition.left,
+                      position: TcTooltipPosition.left,
                       child: Container(
                         padding: const EdgeInsets.all(8.0),
                         decoration: BoxDecoration(
-                          color: TectaColors.infoMain.withValues(alpha: 0.1),
+                          color: TcColors.infoMain.withValues(alpha: 0.1),
                           shape: BoxShape.circle,
                         ),
-                        child: const Icon(Icons.info_outline, color: TectaColors.infoMain),
+                        child: const Icon(Icons.info_outline, color: TcColors.infoMain),
                       ),
                     ),
                   ),
@@ -104,7 +104,7 @@ class TooltipShowcasePage extends StatelessWidget {
           ShowcaseSection(
             title: 'Tap Toggle & Visibility Durations',
             note: 'Set triggerOnTap to true to display the tooltip on single click, and custom displayDuration to set auto-hide delays.',
-            code: '''TectaTooltip(
+            code: '''TcTooltip(
   message: 'Click trigger active',
   triggerOnTap: true,
   displayDuration: Duration(seconds: 4),
@@ -117,17 +117,17 @@ class TooltipShowcasePage extends StatelessWidget {
                   ListTile(
                     title: const Text('Tap to Toggle Tooltip'),
                     subtitle: const Text('Tap icon to toggle tooltip, tap outside to close'),
-                    trailing: TectaTooltip(
+                    trailing: TcTooltip(
                       message: 'Single tap trigger mode activated!',
                       triggerOnTap: true,
-                      position: TectaTooltipPosition.top,
+                      position: TcTooltipPosition.top,
                       child: Container(
                         padding: const EdgeInsets.all(8.0),
                         decoration: BoxDecoration(
-                          color: TectaColors.warningMain.withValues(alpha: 0.1),
+                          color: TcColors.warningMain.withValues(alpha: 0.1),
                           shape: BoxShape.circle,
                         ),
-                        child: const Icon(Icons.touch_app_outlined, color: TectaColors.warningMain),
+                        child: const Icon(Icons.touch_app_outlined, color: TcColors.warningMain),
                       ),
                     ),
                   ),
@@ -135,18 +135,18 @@ class TooltipShowcasePage extends StatelessWidget {
                   ListTile(
                     title: const Text('Tap Trigger with Custom Duration'),
                     subtitle: const Text('Auto hides after 5 seconds'),
-                    trailing: TectaTooltip(
+                    trailing: TcTooltip(
                       message: 'Stays visible for 5s or until tapped outside',
-                      trigger: TectaTooltipTrigger.tap,
+                      trigger: TcTooltipTrigger.tap,
                       displayDuration: const Duration(seconds: 5),
-                      position: TectaTooltipPosition.bottom,
+                      position: TcTooltipPosition.bottom,
                       child: Container(
                         padding: const EdgeInsets.all(8.0),
                         decoration: BoxDecoration(
-                          color: TectaColors.secondaryMain.withValues(alpha: 0.1),
+                          color: TcColors.secondaryMain.withValues(alpha: 0.1),
                           shape: BoxShape.circle,
                         ),
-                        child: const Icon(Icons.timer_outlined, color: TectaColors.secondaryMain),
+                        child: const Icon(Icons.timer_outlined, color: TcColors.secondaryMain),
                       ),
                     ),
                   ),
