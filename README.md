@@ -1,11 +1,11 @@
-# Tc
+# Tecta UI
 
 [![pub package](https://img.shields.io/pub/v/tecta_ui.svg)](https://pub.dev/packages/tecta_ui)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 A sleek, premium, and highly-customizable Flutter UI design system inspired by the modern **MUI (Material UI)** and **Minimals** design language. 
 
-Tc provides a complete set of visually stunning, flexible, and robust components designed to speed up development while offering custom theme structures (typography, shadow depths, and curated HSL palettes).
+Tecta UI provides a complete set of visually stunning, flexible, and robust components designed to speed up development while offering custom theme structures (typography, shadow depths, and curated HSL palettes). All widgets use the short `Tc` prefix (for example `TcButton`).
 
 ---
 
@@ -21,9 +21,9 @@ Tc provides a complete set of visually stunning, flexible, and robust components
 
 ## 🤖 AI & Agent Ready
 
-Tc is built to be easily understood and integrated by AI coding assistants (such as Copilot, Cursor, Gemini, and GPT). We provide a single-file, structured API specification that you can feed directly to your AI agents:
+Tecta UI is built to be easily understood and integrated by AI coding assistants (such as Copilot, Cursor, Gemini, and GPT). We provide a single-file, structured API specification that you can feed directly to your AI agents:
 
-*   **[TECTA_SPECS.md](TECTA_SPECS.md)**: A complete, structured cheatsheet containing all design tokens, signatures, constructor parameters, and code snippets for our 23+ components.
+*   **[TECTA_SPECS.md](TECTA_SPECS.md)**: A complete, structured cheatsheet containing all design tokens, signatures, constructor parameters, and code snippets for our 33+ components.
 
 ### How to use with AI:
 When prompting your coding assistant, simply reference `@TECTA_SPECS.md` in your IDE context window (or copy its content to the system prompt) and say:
@@ -37,11 +37,12 @@ When prompting your coding assistant, simply reference `@TECTA_SPECS.md` in your
 |---|---|
 | **Foundation** | `TcColors`, `TcTypography`, `TcShadows` |
 | **Buttons** | `TcButton`, `TcIconButton`, `TcFab` (Outlined, Soft, Contained) |
-| **Inputs** | `TcTextField` (Text & Selection), `TcCheckbox`, `TcRadio`, `TcSwitch`, `TcUpload` (Box & Avatar Upload zones) |
-| **Data Display** | `TcCard` (with compartment zones & hover lift animations), `TcAccordion`, `TcAvatar`, `TcAvatarGroup`, `TcBadge`, `TcChip` (Tag style), `TcLabel` (Status chips), `TcTimeline` (Solid & dashed step paths) |
+| **Inputs** | `TcTextField` (Text & Selection), `TcCheckbox`, `TcRadio`, `TcSwitch`, `TcUploadBox` & `TcUploadAvatar` (Upload zones) |
+| **Date & Time** | `TcCalendar`, `TcDateTimePicker`, `TcTimePicker`, `TcMonthPicker`, `TcYearPicker` |
+| **Data Display** | `TcCard` (with compartment zones & hover lift animations), `TcAccordion`, `TcAvatar`, `TcAvatarGroup`, `TcBadge`, `TcChip` (Tag style), `TcChoiceChip`, `TcLabel` (Status chips), `TcDivider`, `TcGradientText`, `TcTimeline` (Solid & dashed step paths) |
 | **Feedback & Modal** | `TcAlert`, `TcSnackbar` (Toasts), `TcDialog`, `TcBottomSheet` (Scrollable / Draggable layout) |
-| **Overlays & Controls** | `TcTooltip` (4-direction overlays), `TcRating` (half/full stars), `TcSlider`, `TcTabs` (Line, Pill, Contained) |
-| **Loading & Placeholders** | `TcSkeleton` (pulsing shimmers), `TcEmptyState` (clean placeholder layout screens) |
+| **Overlays & Controls** | `TcTooltip` (4-direction overlays), `TcRating` (half/full stars), `TcSlider`, `TcTabs` (Line, Pill, Contained), `TcSegmentedControl`, `TcDropdownMenu` |
+| **Loading & Placeholders** | `TcLinearProgress`, `TcCircularProgress`, `TcSkeleton` (pulsing shimmers), `TcEmptyState` (clean placeholder layout screens) |
 
 ---
 
@@ -145,7 +146,7 @@ TcEmptyState(
 
 ## 🎨 Theme Customization
 
-Tc UI components support dynamic brand colors. By default, components will look up and inherit colors from `Theme.of(context).colorScheme.primary` and `secondary`.
+Tecta UI components support dynamic brand colors. By default, components will look up and inherit colors from `Theme.of(context).colorScheme.primary` and `secondary`.
 
 ### 1. Standard ThemeData Customization
 If you use standard Flutter themes, components automatically adjust to the active colors:
